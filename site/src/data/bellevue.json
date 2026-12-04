@@ -1,7 +1,7 @@
 {
  "slug": "bellevue",
  "name": "Bellevue",
- "generated_at": "2026-12-03T07:49:23Z",
+ "generated_at": "2026-12-04T07:40:11Z",
  "boundary": {
   "source": "ANC single-member districts 8D01, 8D03, 8D05, 8D06, 8E07, 8E08 and 8E09, the homes in DC's BELLEVUE planning area (Open Data DC). 8D04 is left out: it is mostly the empty land at DC's southern tip.",
   "rings": [
@@ -8259,6 +8259,19 @@
  },
  "permits": [
   {
+   "id": "E2702125",
+   "issued": "2026-12-01T05:00:00Z",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "ELECTRICAL",
+   "address": "88 DARRINGTON ST SW 20032",
+   "work": "",
+   "zoning": "R-2",
+   "lat": 38.82682,
+   "lon": -77.0097,
+   "smd": "8D06"
+  },
+  {
    "id": "EH2700928",
    "issued": "2026-11-24T05:00:00Z",
    "group": "Minor work",
@@ -8298,16 +8311,16 @@
    "smd": "8D06"
   },
   {
-   "id": "P2701625",
+   "id": "E2701796",
    "issued": "2026-11-18T05:00:00Z",
    "group": "Electrical, plumbing & mechanical",
    "type": "SUPPLEMENTAL",
-   "subtype": "PLUMBING AND GAS",
-   "address": "819 H R DR SE 20032",
+   "subtype": "ELECTRICAL",
+   "address": "843 MONTERIA CT SE 20032",
    "work": "",
    "zoning": "RF-1",
-   "lat": 38.82984,
-   "lon": -76.99277,
+   "lat": 38.83027,
+   "lon": -76.99107,
    "smd": "8E08"
   },
   {
@@ -8324,16 +8337,16 @@
    "smd": "8E08"
   },
   {
-   "id": "E2701796",
+   "id": "P2701625",
    "issued": "2026-11-18T05:00:00Z",
    "group": "Electrical, plumbing & mechanical",
    "type": "SUPPLEMENTAL",
-   "subtype": "ELECTRICAL",
-   "address": "843 MONTERIA CT SE 20032",
+   "subtype": "PLUMBING AND GAS",
+   "address": "819 H R DR SE 20032",
    "work": "",
    "zoning": "RF-1",
-   "lat": 38.83027,
-   "lon": -76.99107,
+   "lat": 38.82984,
+   "lon": -76.99277,
    "smd": "8E08"
   },
   {
@@ -8363,11 +8376,11 @@
    "smd": "8D01"
   },
   {
-   "id": "BP2700662",
+   "id": "E2701424",
    "issued": "2026-11-10T05:00:00Z",
-   "group": "Minor work",
-   "type": "POST CARD",
-   "subtype": "BUILDING",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "ELECTRICAL",
    "address": "159 FORRESTER ST SW 20032",
    "work": "",
    "zoning": "R-2",
@@ -8376,11 +8389,11 @@
    "smd": "8D06"
   },
   {
-   "id": "E2701424",
+   "id": "BP2700662",
    "issued": "2026-11-10T05:00:00Z",
-   "group": "Electrical, plumbing & mechanical",
-   "type": "SUPPLEMENTAL",
-   "subtype": "ELECTRICAL",
+   "group": "Minor work",
+   "type": "POST CARD",
+   "subtype": "BUILDING",
    "address": "159 FORRESTER ST SW 20032",
    "work": "",
    "zoning": "R-2",
@@ -8452,59 +8465,46 @@
    "lat": 38.82682,
    "lon": -77.0097,
    "smd": "8D06"
-  },
-  {
-   "id": "F2700038",
-   "issued": "2026-11-04T05:00:00Z",
-   "group": "Renovation & repair",
-   "type": "CONSTRUCTION",
-   "subtype": "FENCE",
-   "address": "623 ELMIRA ST SE 20032",
-   "work": "INSTALL FENCE W/ GATES",
-   "zoning": "R-3",
-   "lat": 38.82535,
-   "lon": -76.9978,
-   "smd": "8E09"
   }
  ],
  "requests": {
-  "total": 409,
+  "total": 423,
   "previous_total": 376,
   "by_type": [
    {
     "type": "DOEE - LIHEAP",
-    "count": 103,
-    "previous": 73
+    "count": 107,
+    "previous": 74
    },
    {
     "type": "Bulk Collection",
-    "count": 71,
-    "previous": 61
+    "count": 70,
+    "previous": 62
    },
    {
     "type": "Parking Enforcement",
-    "count": 51,
-    "previous": 47
+    "count": 57,
+    "previous": 46
    },
    {
     "type": "Scheduled Yard Waste",
     "count": 22,
-    "previous": 16
+    "previous": 15
    },
    {
     "type": "Illegal Dumping",
-    "count": 18,
-    "previous": 20
+    "count": 20,
+    "previous": 19
+   },
+   {
+    "type": "Abandoned Vehicle - On Public Property",
+    "count": 19,
+    "previous": 11
    },
    {
     "type": "Sanitation Enforcement",
     "count": 18,
-    "previous": 22
-   },
-   {
-    "type": "Abandoned Vehicle - On Public Property",
-    "count": 18,
-    "previous": 11
+    "previous": 21
    },
    {
     "type": "Trash Collection - Missed",
@@ -8522,9 +8522,9 @@
     "previous": 10
    },
    {
-    "type": "Supercan - Delivery",
+    "type": "Leaf  Collection Missed",
     "count": 6,
-    "previous": 5
+    "previous": 0
    },
    {
     "type": "Residential Parking Permit Violation",
@@ -8532,24 +8532,19 @@
     "previous": 10
    },
    {
-    "type": "DMV - Drivers License/ID Issues",
-    "count": 5,
-    "previous": 10
-   },
-   {
-    "type": "Leaf  Collection Missed",
-    "count": 5,
-    "previous": 0
-   },
-   {
     "type": "DC Health Rodent & Vector Control",
-    "count": 5,
+    "count": 6,
     "previous": 2
    },
    {
     "type": "DC Government Information",
-    "count": 4,
+    "count": 5,
     "previous": 16
+   },
+   {
+    "type": "Supercan - Delivery",
+    "count": 5,
+    "previous": 6
    },
    {
     "type": "Streetlight Repair Investigation",
@@ -8557,9 +8552,14 @@
     "previous": 1
    },
    {
-    "type": "Roadway Signs",
+    "type": "DMV - Drivers License/ID Issues",
+    "count": 4,
+    "previous": 11
+   },
+   {
+    "type": "DMV - Vehicle Registration Issues",
     "count": 3,
-    "previous": 4
+    "previous": 2
    },
    {
     "type": "Container Removal",
@@ -8570,11 +8570,6 @@
     "type": "DOB - Vacant Private Property Inspection",
     "count": 3,
     "previous": 4
-   },
-   {
-    "type": "Public Space Litter Can-Collection",
-    "count": 2,
-    "previous": 2
    },
    {
     "type": "Pothole",
@@ -8588,11 +8583,6 @@
    },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
-    "count": 2,
-    "previous": 3
-   },
-   {
-    "type": "DMV - Vehicle Registration Issues",
     "count": 2,
     "previous": 2
    },
@@ -8624,6 +8614,11 @@
    {
     "type": "Tree Inspection",
     "count": 2,
+    "previous": 4
+   },
+   {
+    "type": "Roadway Signs",
+    "count": 2,
     "previous": 5
    },
    {
@@ -8635,6 +8630,11 @@
     "type": "DMV - Driver and Vehicle Services Refund",
     "count": 1,
     "previous": 1
+   },
+   {
+    "type": "Public Space Litter Can-Collection",
+    "count": 1,
+    "previous": 3
    },
    {
     "type": "Recycling Cart - Repair",
@@ -8675,10 +8675,240 @@
     "type": "Abandoned Vehicle - On Private Property",
     "count": 1,
     "previous": 5
+   },
+   {
+    "type": "Recycling Collection - Missed",
+    "count": 1,
+    "previous": 8
+   },
+   {
+    "type": "Tree Pruning",
+    "count": 1,
+    "previous": 3
    }
   ],
-  "open": 74,
+  "open": 76,
   "recent": [
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-04T04:33:38Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "4600 block of 6TH STREET SE",
+    "lat": 38.823,
+    "lon": -77.0
+   },
+   {
+    "type": "DC Health Rodent & Vector Control",
+    "agency": "DOH",
+    "added": "2026-12-03T23:34:11Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "4600 block of MARTIN LUTHER KING JR AVENUE SW",
+    "lat": 38.822,
+    "lon": -77.01
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-03T21:37:06Z",
+    "resolved": "2026-12-03T22:39:06Z",
+    "status": "Closed",
+    "block": "100 block of DARRINGTON STREET SW",
+    "lat": 38.827,
+    "lon": -77.012
+   },
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2026-12-03T19:51:27Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "4100 block of MARTIN LUTHER KING JR AVENUE SW",
+    "lat": 38.829,
+    "lon": -77.012
+   },
+   {
+    "type": "Illegal Dumping",
+    "agency": "DPW",
+    "added": "2026-12-03T19:45:24Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "800 block of H R DRIVE SE",
+    "lat": 38.83,
+    "lon": -76.993
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-03T19:24:38Z",
+    "resolved": "2026-12-03T20:27:05Z",
+    "status": "Closed",
+    "block": "4200 block of 4TH STREET SE",
+    "lat": 38.828,
+    "lon": -77.0
+   },
+   {
+    "type": "Leaf  Collection Missed",
+    "agency": "DPW",
+    "added": "2026-12-03T19:16:34Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "4100 block of LIVINGSTON ROAD SE",
+    "lat": 38.826,
+    "lon": -77.004
+   },
+   {
+    "type": "Tree Pruning",
+    "agency": "DDOT",
+    "added": "2026-12-03T18:02:26Z",
+    "resolved": null,
+    "status": "In-Progress",
+    "block": "4100 block of 1ST STREET SE",
+    "lat": 38.83,
+    "lon": -77.006
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-03T17:05:19Z",
+    "resolved": "2026-12-03T17:05:19Z",
+    "status": "Closed",
+    "block": "4300 block of 3RD STREET SE",
+    "lat": 38.829,
+    "lon": -77.002
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-03T16:55:44Z",
+    "resolved": "2026-12-03T16:55:44Z",
+    "status": "Closed",
+    "block": "4600 block of MARTIN LUTHER KING JR AVENUE SW",
+    "lat": 38.822,
+    "lon": -77.01
+   },
+   {
+    "type": "DMV - Vehicle Registration Issues",
+    "agency": "DMV",
+    "added": "2026-12-03T16:31:39Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "800 block of BARNABY STREET SE",
+    "lat": 38.83,
+    "lon": -76.993
+   },
+   {
+    "type": "Recycling Collection - Missed",
+    "agency": "DPW",
+    "added": "2026-12-03T15:52:50Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "800 block of CHESAPEAKE STREET SE",
+    "lat": 38.829,
+    "lon": -76.994
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-03T15:51:02Z",
+    "resolved": "2026-12-03T17:39:05Z",
+    "status": "Closed",
+    "block": "800 block of CHESAPEAKE STREET SE",
+    "lat": 38.829,
+    "lon": -76.994
+   },
+   {
+    "type": "Abandoned Vehicle - On Public Property",
+    "agency": "DPW",
+    "added": "2026-12-03T15:19:15Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "BARNABY STREET SE AND CHESAPEAKE STREET SE",
+    "lat": 38.829,
+    "lon": -76.995
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-03T15:18:55Z",
+    "resolved": "2026-12-03T15:18:55Z",
+    "status": "Closed",
+    "block": "4300 block of 4TH STREET SE",
+    "lat": 38.828,
+    "lon": -77.001
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-03T15:16:53Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "8TH STREET SE AND CHESAPEAKE STREET SE",
+    "lat": 38.829,
+    "lon": -76.994
+   },
+   {
+    "type": "DC Government Information",
+    "agency": "OUC",
+    "added": "2026-12-03T15:06:52Z",
+    "resolved": "2026-12-03T15:06:52Z",
+    "status": "Closed",
+    "block": "800 block of H R DRIVE SE",
+    "lat": 38.83,
+    "lon": -76.991
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-03T15:06:24Z",
+    "resolved": "2026-12-03T15:06:24Z",
+    "status": "Closed",
+    "block": "Unit block of GALVESTON STREET SW",
+    "lat": 38.824,
+    "lon": -77.01
+   },
+   {
+    "type": "Illegal Dumping",
+    "agency": "DPW",
+    "added": "2026-12-03T13:45:34Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "Unit block of GALVESTON PLACE SW",
+    "lat": 38.824,
+    "lon": -77.008
+   },
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2026-12-03T13:02:26Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "700 block of BONINI ROAD SE",
+    "lat": 38.826,
+    "lon": -76.997
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-03T13:01:16Z",
+    "resolved": "2026-12-03T13:01:16Z",
+    "status": "Closed",
+    "block": "4300 block of 3RD STREET SE",
+    "lat": 38.83,
+    "lon": -77.002
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-03T11:25:23Z",
+    "resolved": "2026-12-03T12:30:05Z",
+    "status": "Closed",
+    "block": "Unit block of MISSISSIPPI AVENUE SE",
+    "lat": 38.832,
+    "lon": -77.007
+   },
    {
     "type": "Dead Animal Collection",
     "agency": "DPW",
@@ -8903,8 +9133,8 @@
     "type": "Pothole",
     "agency": "DDOT",
     "added": "2026-12-01T17:53:11Z",
-    "resolved": null,
-    "status": "In-Progress",
+    "resolved": "2026-12-03T19:26:23Z",
+    "status": "Closed",
     "block": "9TH STREET SE AND BELLEVUE STREET SE",
     "lat": 38.832,
     "lon": -76.99
@@ -8913,8 +9143,8 @@
     "type": "Sanitation Enforcement",
     "agency": "DPW",
     "added": "2026-12-01T17:28:44Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-03T13:45:05Z",
+    "status": "Closed",
     "block": "Unit block of GALVESTON PLACE SW",
     "lat": 38.824,
     "lon": -77.008
@@ -8943,8 +9173,8 @@
     "type": "Abandoned Vehicle - On Public Property",
     "agency": "DPW",
     "added": "2026-12-01T15:05:47Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-03T16:12:05Z",
+    "status": "Closed",
     "block": "100 block of DARRINGTON STREET SW",
     "lat": 38.827,
     "lon": -77.012
@@ -8958,243 +9188,27 @@
     "block": "600 block of GALVESTON STREET SE",
     "lat": 38.823,
     "lon": -76.999
-   },
-   {
-    "type": "Sanitation Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-01T14:14:17Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "3900 block of 1ST STREET SW",
-    "lat": 38.834,
-    "lon": -77.009
-   },
-   {
-    "type": "Bulk Collection",
-    "agency": "DPW",
-    "added": "2026-12-01T14:04:18Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "4200 block of SOUTH CAPITOL TERRACE SW",
-    "lat": 38.827,
-    "lon": -77.008
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-12-01T13:27:18Z",
-    "resolved": "2026-12-01T13:27:18Z",
-    "status": "Closed",
-    "block": "4200 block of 4TH STREET SE",
-    "lat": 38.828,
-    "lon": -77.0
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-12-01T12:38:15Z",
-    "resolved": "2026-12-01T12:38:15Z",
-    "status": "Closed",
-    "block": "4200 block of 6TH STREET SE",
-    "lat": 38.828,
-    "lon": -76.998
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-01T12:37:52Z",
-    "resolved": "2026-12-01T15:58:25Z",
-    "status": "Closed",
-    "block": "4000 block of SOUTH CAPITOL STREET SE",
-    "lat": 38.831,
-    "lon": -77.007
-   },
-   {
-    "type": "Scheduled Yard Waste",
-    "agency": "DPW",
-    "added": "2026-12-01T01:00:16Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "600 block of DARRINGTON STREET SE",
-    "lat": 38.826,
-    "lon": -76.998
-   },
-   {
-    "type": "Bulk Collection",
-    "agency": "DPW",
-    "added": "2026-11-30T22:08:25Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "4000 block of 1ST STREET SW",
-    "lat": 38.832,
-    "lon": -77.011
-   },
-   {
-    "type": "Bulk Collection",
-    "agency": "DPW",
-    "added": "2026-11-30T20:14:11Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "100 block of ELMIRA STREET SW",
-    "lat": 38.826,
-    "lon": -77.01
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-11-30T19:43:30Z",
-    "resolved": "2026-11-30T19:43:30Z",
-    "status": "Closed",
-    "block": "4600 block of LIVINGSTON ROAD SE",
-    "lat": 38.823,
-    "lon": -77.001
-   },
-   {
-    "type": "Bulk Collection",
-    "agency": "DPW",
-    "added": "2026-11-30T19:25:21Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "Unit block of FORRESTER STREET SW",
-    "lat": 38.825,
-    "lon": -77.01
-   },
-   {
-    "type": "Bulk Collection",
-    "agency": "DPW",
-    "added": "2026-11-30T19:05:31Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "Unit block of GALVESTON PLACE SW",
-    "lat": 38.824,
-    "lon": -77.011
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-11-30T18:38:34Z",
-    "resolved": "2026-11-30T19:30:05Z",
-    "status": "Closed",
-    "block": "4200 block of SOUTH CAPITOL TERRACE SW",
-    "lat": 38.828,
-    "lon": -77.008
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-11-30T18:33:02Z",
-    "resolved": "2026-11-30T18:33:02Z",
-    "status": "Closed",
-    "block": "4000 block of SOUTH CAPITOL STREET SW",
-    "lat": 38.831,
-    "lon": -77.008
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-11-30T18:28:58Z",
-    "resolved": "2026-11-30T18:28:58Z",
-    "status": "Closed",
-    "block": "4600 block of MARTIN LUTHER KING JR AVENUE SW",
-    "lat": 38.822,
-    "lon": -77.01
-   },
-   {
-    "type": "Scheduled Yard Waste",
-    "agency": "DPW",
-    "added": "2026-11-30T18:18:21Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "Unit block of ELMIRA STREET SW",
-    "lat": 38.826,
-    "lon": -77.009
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-11-30T18:14:36Z",
-    "resolved": "2026-11-30T18:14:36Z",
-    "status": "Closed",
-    "block": "4500 block of 3RD STREET SE",
-    "lat": 38.824,
-    "lon": -77.002
-   },
-   {
-    "type": "Scheduled Yard Waste",
-    "agency": "DPW",
-    "added": "2026-11-30T17:22:15Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "4000 block of MARTIN LUTHER KING JR AVENUE SW",
-    "lat": 38.831,
-    "lon": -77.011
-   },
-   {
-    "type": "Illegal Dumping",
-    "agency": "DPW",
-    "added": "2026-11-30T15:19:18Z",
-    "resolved": "2026-11-30T18:54:16Z",
-    "status": "Closed",
-    "block": "Unit block of GALVESTON PLACE SW",
-    "lat": 38.824,
-    "lon": -77.009
-   },
-   {
-    "type": "DC Health Rodent & Vector Control",
-    "agency": "DOH",
-    "added": "2026-11-30T14:54:37Z",
-    "resolved": "2026-12-01T12:54:56Z",
-    "status": "Closed",
-    "block": "3700 block of MARTIN LUTHER KING JR AVENUE SE",
-    "lat": 38.836,
-    "lon": -77.007
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-11-30T14:22:44Z",
-    "resolved": "2026-11-30T14:22:44Z",
-    "status": "Closed",
-    "block": "Unit block of MISSISSIPPI AVENUE SE",
-    "lat": 38.832,
-    "lon": -77.007
-   },
-   {
-    "type": "Supercan - Delivery",
-    "agency": "DPW",
-    "added": "2026-11-30T14:18:11Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "700 block of BONINI ROAD SE",
-    "lat": 38.825,
-    "lon": -76.996
-   },
-   {
-    "type": "Bulk Collection",
-    "agency": "DPW",
-    "added": "2026-11-30T14:09:30Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "600 block of GALVESTON STREET SE",
-    "lat": 38.823,
-    "lon": -76.999
    }
   ],
   "mapped": {
    "types": [
-    "Dead Animal Collection",
-    "Bulk Collection",
-    "DOEE - LIHEAP",
-    "Leaf  Collection Missed",
     "Parking Enforcement",
     "DC Health Rodent & Vector Control",
+    "Bulk Collection",
+    "Illegal Dumping",
+    "Leaf  Collection Missed",
+    "Tree Pruning",
+    "DOEE - LIHEAP",
+    "DMV - Vehicle Registration Issues",
+    "Recycling Collection - Missed",
+    "Abandoned Vehicle - On Public Property",
+    "DC Government Information",
+    "Dead Animal Collection",
     "Scheduled Yard Waste",
     "Sidewalk Repair",
     "Streetlight Repair Investigation",
-    "Illegal Dumping",
     "Pothole",
     "Sanitation Enforcement",
-    "Abandoned Vehicle - On Public Property",
     "Supercan - Delivery",
     "Traffic Lights and Pedestrian Walk Signals",
     "Trash Collection - Missed",
@@ -9212,12 +9226,10 @@
     "Public Space Inspection",
     "Roadway Repair",
     "Trash Cart - Delivery",
-    "DMV - Vehicle Registration Issues",
     "Traffic Safety Input",
     "Roadway Markings / Pylons",
     "DMV - Forms, Applications, and Manuals Request",
     "DMV - Drivers License/ID Issues",
-    "DC Government Information",
     "Supercan - Repair",
     "Recycling Cart - Repair",
     "Public Space Litter Can-Collection",
@@ -9226,683 +9238,129 @@
    ],
    "blocks": [
     {
-     "block": "4500 block of 3RD STREET SE",
-     "lat": 38.825,
-     "lon": -77.001,
-     "r": [
-      [
-       0,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       12,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of ELMIRA STREET SW",
-     "lat": 38.826,
-     "lon": -77.011,
-     "r": [
-      [
-       1,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-25",
-       null,
-       1
-      ],
-      [
-       0,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       1,
-       "2026-11-07",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of FORRESTER STREET SE",
-     "lat": 38.825,
-     "lon": -76.999,
-     "r": [
-      [
-       2,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       2,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       2,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of SOUTH CAPITOL STREET SW",
-     "lat": 38.831,
-     "lon": -77.008,
-     "r": [
-      [
-       2,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       2,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       2,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       2,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       2,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       2,
-       "2026-11-05",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of BRANDYWINE STREET SW",
-     "lat": 38.829,
-     "lon": -77.01,
-     "r": [
-      [
-       3,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-23",
-       "2026-11-30",
-       0
-      ],
-      [
-       1,
-       "2026-11-18",
-       "2026-11-30",
-       0
-      ],
-      [
-       1,
-       "2026-11-15",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of BONINI ROAD SE",
-     "lat": 38.826,
-     "lon": -76.997,
-     "r": [
-      [
-       4,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       4,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3700 block of MARTIN LUTHER KING JR AVENUE SE",
-     "lat": 38.836,
-     "lon": -77.007,
-     "r": [
-      [
-       5,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       5,
-       "2026-11-30",
-       "2026-12-01",
-       0
-      ],
-      [
-       11,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       5,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       21,
-       "2026-11-23",
-       "2026-11-24",
-       0
-      ],
-      [
-       11,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of GALVESTON PLACE SE",
-     "lat": 38.824,
-     "lon": -76.998,
-     "r": [
-      [
-       6,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       6,
-       "2026-11-18",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-18",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4400 block of 3RD STREET SE",
-     "lat": 38.825,
-     "lon": -77.002,
-     "r": [
-      [
-       4,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       12,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       12,
-       "2026-11-12",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 2ND STREET SW",
-     "lat": 38.832,
-     "lon": -77.012,
-     "r": [
-      [
-       1,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       13,
-       "2026-11-19",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 2ND STREET SW",
-     "lat": 38.834,
-     "lon": -77.01,
-     "r": [
-      [
-       7,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       8,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       12,
-       "2026-11-12",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of SOUTH CAPITOL TERRACE SW",
-     "lat": 38.828,
-     "lon": -77.008,
-     "r": [
-      [
-       9,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       4,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       4,
-       "2026-11-29",
-       "2026-11-29",
-       0
-      ],
-      [
-       4,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of MISSISSIPPI AVENUE SE",
-     "lat": 38.832,
-     "lon": -77.007,
-     "r": [
-      [
-       4,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ],
-      [
-       2,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       4,
-       "2026-11-28",
-       "2026-11-28",
-       0
-      ],
-      [
-       4,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       2,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       12,
-       "2026-11-17",
-       "2026-11-18",
-       0
-      ],
-      [
-       2,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       4,
-       "2026-11-15",
-       "2026-11-18",
-       0
-      ],
-      [
-       0,
-       "2026-11-14",
-       "2026-11-16",
-       0
-      ],
-      [
-       2,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ],
-      [
-       4,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ],
-      [
-       2,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ],
-      [
-       4,
-       "2026-11-05",
-       "2026-11-05",
-       0
-      ],
-      [
-       2,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ],
-      [
-       4,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of 4TH STREET SE",
-     "lat": 38.827,
-     "lon": -77.001,
-     "r": [
-      [
-       2,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of GALVESTON PLACE SW",
-     "lat": 38.825,
-     "lon": -77.008,
-     "r": [
-      [
-       2,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ],
-      [
-       9,
-       "2026-11-29",
-       null,
-       1
-      ],
-      [
-       16,
-       "2026-11-26",
-       "2026-11-27",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of 1ST PLACE SW",
-     "lat": 38.83,
-     "lon": -77.01,
-     "r": [
-      [
-       1,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-18",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4600 block of LIVINGSTON ROAD SE",
+     "block": "4600 block of 6TH STREET SE",
      "lat": 38.823,
-     "lon": -77.001,
+     "lon": -77.0,
      "r": [
       [
-       2,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ],
-      [
-       2,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       2,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       2,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 6TH STREET SE",
-     "lat": 38.828,
-     "lon": -76.998,
-     "r": [
-      [
-       9,
-       "2026-12-01",
+       0,
+       "2026-12-04",
        null,
        1
-      ],
-      [
-       2,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ],
-      [
-       21,
-       "2026-11-17",
-       "2026-11-24",
-       0
-      ],
-      [
-       11,
-       "2026-11-14",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "9TH STREET SE AND BELLEVUE STREET SE",
-     "lat": 38.832,
-     "lon": -76.99,
-     "r": [
-      [
-       10,
-       "2026-12-01",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of GALVESTON PLACE SW",
-     "lat": 38.824,
-     "lon": -77.008,
-     "r": [
-      [
-       11,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       2,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       5,
-       "2026-11-23",
-       "2026-11-24",
-       0
       ],
       [
        26,
-       "2026-11-20",
        "2026-11-23",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of GALVESTON PLACE SW",
-     "lat": 38.824,
-     "lon": -77.009,
-     "r": [
-      [
-       9,
-       "2026-12-01",
        null,
        1
       ],
       [
-       9,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       9,
+       27,
        "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       11,
-       "2026-11-16",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.831,
-     "lon": -77.011,
-     "r": [
-      [
-       3,
-       "2026-12-01",
        null,
        1
       ],
       [
        6,
-       "2026-11-30",
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ],
+      [
+       6,
+       "2026-11-06",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4600 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.822,
+     "lon": -77.01,
+     "r": [
+      [
+       1,
+       "2026-12-03",
        null,
        1
       ],
       [
-       1,
+       6,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ],
+      [
+       6,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       6,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       11,
        "2026-11-29",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-23",
        "2026-11-30",
        0
       ],
       [
-       1,
-       "2026-11-13",
-       "2026-11-16",
+       6,
+       "2026-11-24",
+       "2026-11-24",
        0
       ],
       [
-       15,
+       6,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       6,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       6,
        "2026-11-09",
-       "2026-11-10",
+       "2026-11-09",
        0
       ],
       [
-       34,
-       "2026-11-03",
-       "2026-11-13",
+       0,
+       "2026-11-08",
+       "2026-11-08",
+       0
+      ],
+      [
+       41,
+       "2026-11-06",
+       "2026-11-18",
+       0
+      ],
+      [
+       6,
+       "2026-11-04",
+       "2026-11-04",
        0
       ]
      ]
@@ -9913,2701 +9371,21 @@
      "lon": -77.012,
      "r": [
       [
-       12,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-17",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of GALVESTON STREET SE",
-     "lat": 38.823,
-     "lon": -76.999,
-     "r": [
-      [
-       9,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-30",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 1ST STREET SW",
-     "lat": 38.834,
-     "lon": -77.009,
-     "r": [
-      [
-       11,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       15,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of SOUTH CAPITOL TERRACE SW",
-     "lat": 38.827,
-     "lon": -77.008,
-     "r": [
-      [
-       1,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-24",
-       "2026-11-30",
-       0
-      ],
-      [
-       4,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 4TH STREET SE",
-     "lat": 38.828,
-     "lon": -77.0,
-     "r": [
-      [
-       2,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ],
-      [
-       2,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       2,
-       "2026-11-24",
-       "2026-11-24",
-       0
-      ],
-      [
-       2,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       2,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       2,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       35,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of SOUTH CAPITOL STREET SE",
-     "lat": 38.831,
-     "lon": -77.007,
-     "r": [
-      [
-       4,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of DARRINGTON STREET SE",
-     "lat": 38.826,
-     "lon": -76.998,
-     "r": [
-      [
-       6,
-       "2026-12-01",
-       null,
-       1
-      ],
-      [
-       2,
-       "2026-11-27",
-       "2026-11-27",
-       0
-      ],
-      [
-       2,
-       "2026-11-24",
-       "2026-11-24",
-       0
-      ],
-      [
-       6,
-       "2026-11-24",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-23",
-       "2026-11-30",
-       0
-      ],
-      [
-       6,
-       "2026-11-12",
-       "2026-11-19",
-       0
-      ],
-      [
-       6,
-       "2026-11-11",
-       "2026-11-19",
-       0
-      ],
-      [
-       1,
-       "2026-11-05",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of 1ST STREET SW",
-     "lat": 38.832,
-     "lon": -77.011,
-     "r": [
-      [
-       1,
-       "2026-11-30",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-04",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of ELMIRA STREET SW",
-     "lat": 38.826,
-     "lon": -77.01,
-     "r": [
-      [
-       1,
-       "2026-11-30",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of FORRESTER STREET SW",
-     "lat": 38.825,
-     "lon": -77.01,
-     "r": [
-      [
-       1,
-       "2026-11-30",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-18",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of GALVESTON PLACE SW",
-     "lat": 38.824,
-     "lon": -77.011,
-     "r": [
-      [
-       1,
-       "2026-11-30",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "4600 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.822,
-     "lon": -77.01,
-     "r": [
-      [
-       2,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       2,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
        0,
-       "2026-11-29",
-       "2026-11-30",
-       0
-      ],
-      [
-       2,
-       "2026-11-24",
-       "2026-11-24",
-       0
-      ],
-      [
-       2,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       2,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       2,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ],
-      [
-       4,
-       "2026-11-08",
-       "2026-11-08",
-       0
-      ],
-      [
-       39,
-       "2026-11-06",
-       "2026-11-18",
-       0
-      ],
-      [
-       2,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of ELMIRA STREET SW",
-     "lat": 38.826,
-     "lon": -77.009,
-     "r": [
-      [
-       6,
-       "2026-11-30",
-       null,
-       1
-      ],
-      [
-       6,
-       "2026-11-29",
-       null,
-       1
-      ],
-      [
-       6,
-       "2026-11-09",
-       "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4500 block of 3RD STREET SE",
-     "lat": 38.824,
-     "lon": -77.002,
-     "r": [
-      [
-       2,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of BONINI ROAD SE",
-     "lat": 38.825,
-     "lon": -76.996,
-     "r": [
-      [
-       13,
-       "2026-11-30",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of SOUTH CAPITOL STREET SE",
-     "lat": 38.828,
-     "lon": -77.007,
-     "r": [
-      [
-       4,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of SOUTH CAPITOL STREET SE",
-     "lat": 38.827,
-     "lon": -77.007,
-     "r": [
-      [
-       4,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       4,
-       "2026-11-24",
-       "2026-11-24",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of CHESAPEAKE STREET SE",
-     "lat": 38.829,
-     "lon": -76.996,
-     "r": [
-      [
-       1,
-       "2026-11-29",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-23",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "1ST STREET SE AND ATLANTIC STREET SE",
-     "lat": 38.831,
-     "lon": -77.006,
-     "r": [
-      [
-       14,
-       "2026-11-29",
-       "2026-11-29",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of BELLEVUE STREET SE",
-     "lat": 38.831,
-     "lon": -76.99,
-     "r": [
-      [
-       6,
-       "2026-11-29",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "500 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -76.999,
-     "r": [
-      [
-       15,
-       "2026-11-29",
-       "2026-11-30",
-       0
-      ],
-      [
-       1,
-       "2026-11-28",
-       null,
-       1
-      ],
-      [
-       6,
-       "2026-11-19",
-       null,
-       1
-      ],
-      [
-       6,
-       "2026-11-15",
-       "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of H R DRIVE SE",
-     "lat": 38.83,
-     "lon": -76.993,
-     "r": [
-      [
-       1,
-       "2026-11-27",
-       null,
-       1
-      ],
-      [
-       9,
-       "2026-11-04",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of GALVESTON STREET SE",
-     "lat": 38.824,
-     "lon": -76.999,
-     "r": [
-      [
-       1,
-       "2026-11-27",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-12",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of 1ST STREET SW",
-     "lat": 38.831,
-     "lon": -77.012,
-     "r": [
-      [
-       2,
-       "2026-11-27",
-       "2026-11-27",
-       0
-      ],
-      [
-       25,
-       "2026-11-21",
-       "2026-12-02",
-       0
-      ],
-      [
-       2,
-       "2026-11-11",
-       "2026-11-11",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.83,
-     "lon": -77.011,
-     "r": [
-      [
-       17,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3600 block of BROTHERS PLACE SE",
-     "lat": 38.839,
-     "lon": -77.006,
-     "r": [
-      [
-       4,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       1,
-       "2026-11-21",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -76.996,
-     "r": [
-      [
-       18,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       18,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       18,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       18,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of GALVESTON PLACE SE",
-     "lat": 38.824,
-     "lon": -76.999,
-     "r": [
-      [
-       1,
-       "2026-11-24",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 1ST STREET SW",
-     "lat": 38.834,
-     "lon": -77.01,
-     "r": [
-      [
-       3,
-       "2026-11-24",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "100 block of DANBURY STREET SW",
-     "lat": 38.828,
-     "lon": -77.011,
-     "r": [
-      [
-       19,
-       "2026-11-24",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of BARNABY STREET SE",
-     "lat": 38.83,
-     "lon": -76.993,
-     "r": [
-      [
-       20,
-       "2026-11-24",
-       "2026-11-25",
-       0
-      ],
-      [
-       31,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       8,
-       "2026-11-16",
-       "2026-11-18",
-       0
-      ],
-      [
-       12,
-       "2026-11-06",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of BRANDYWINE PLACE SW",
-     "lat": 38.83,
-     "lon": -77.013,
-     "r": [
-      [
-       6,
-       "2026-11-23",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-16",
-       "2026-11-20",
-       0
-      ],
-      [
-       8,
-       "2026-11-10",
-       "2026-11-13",
-       0
-      ],
-      [
-       3,
-       "2026-11-05",
-       "2026-11-06",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of H R DRIVE SE",
-     "lat": 38.83,
-     "lon": -76.992,
-     "r": [
-      [
-       1,
-       "2026-11-23",
-       "2026-11-30",
-       0
-      ],
-      [
-       1,
-       "2026-11-18",
-       "2026-11-20",
-       0
-      ],
-      [
-       4,
-       "2026-11-14",
-       "2026-11-14",
-       0
-      ],
-      [
-       4,
-       "2026-11-14",
-       "2026-11-14",
-       0
-      ],
-      [
-       1,
-       "2026-11-10",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of CHESAPEAKE STREET SE",
-     "lat": 38.829,
-     "lon": -76.997,
-     "r": [
-      [
-       9,
-       "2026-11-23",
-       "2026-11-30",
-       0
-      ],
-      [
-       17,
-       "2026-11-19",
-       null,
-       1
-      ],
-      [
-       11,
-       "2026-11-16",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of BONINI ROAD SE",
-     "lat": 38.825,
-     "lon": -76.997,
-     "r": [
-      [
-       1,
-       "2026-11-23",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4700 block of SOUTH CAPITOL TERRACE SW",
-     "lat": 38.821,
-     "lon": -77.007,
-     "r": [
-      [
-       1,
-       "2026-11-23",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4600 block of 6TH STREET SE",
-     "lat": 38.823,
-     "lon": -77.0,
-     "r": [
-      [
-       22,
-       "2026-11-23",
-       null,
-       1
-      ],
-      [
-       23,
-       "2026-11-23",
-       null,
-       1
-      ],
-      [
-       2,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ],
-      [
-       2,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ],
-      [
-       1,
-       "2026-11-03",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of 1ST STREET SE",
-     "lat": 38.831,
-     "lon": -77.006,
-     "r": [
-      [
-       2,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of LIVINGSTON ROAD SE",
-     "lat": 38.83,
-     "lon": -77.003,
-     "r": [
-      [
-       9,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       12,
-       "2026-11-19",
-       "2026-11-23",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3800 block of HALLEY TERRACE SE",
-     "lat": 38.834,
-     "lon": -77.007,
-     "r": [
-      [
-       20,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       24,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       20,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       20,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       13,
-       "2026-11-15",
-       null,
-       1
-      ],
-      [
-       11,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ],
-      [
-       1,
-       "2026-11-10",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -76.996,
-     "r": [
-      [
-       4,
-       "2026-11-23",
-       "2026-11-23",
-       0
-      ],
-      [
-       18,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -76.997,
-     "r": [
-      [
-       4,
-       "2026-11-22",
-       "2026-11-22",
-       0
-      ],
-      [
-       11,
-       "2026-11-22",
-       "2026-11-23",
-       0
-      ],
-      [
-       1,
-       "2026-11-20",
-       "2026-11-30",
-       0
-      ],
-      [
-       8,
-       "2026-11-19",
-       "2026-11-20",
-       0
-      ],
-      [
-       1,
-       "2026-11-18",
-       "2026-11-30",
-       0
-      ],
-      [
-       6,
-       "2026-11-17",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-15",
-       "2026-11-20",
-       0
-      ],
-      [
-       4,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ],
-      [
-       15,
-       "2026-11-11",
-       "2026-11-13",
-       0
-      ],
-      [
-       15,
-       "2026-11-07",
-       "2026-11-10",
-       0
-      ],
-      [
-       4,
-       "2026-11-05",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of ELMIRA STREET SE",
-     "lat": 38.825,
-     "lon": -76.998,
-     "r": [
-      [
-       1,
-       "2026-11-22",
-       "2026-11-30",
-       0
-      ],
-      [
-       13,
-       "2026-11-11",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "800 block of H R DRIVE SE",
-     "lat": 38.83,
-     "lon": -76.991,
-     "r": [
-      [
-       6,
-       "2026-11-22",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of DARRINGTON STREET SW",
-     "lat": 38.827,
-     "lon": -77.009,
-     "r": [
-      [
-       5,
-       "2026-11-22",
-       "2026-11-23",
-       0
-      ],
-      [
-       1,
-       "2026-11-13",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.828,
-     "lon": -77.012,
-     "r": [
-      [
-       1,
-       "2026-11-21",
-       "2026-11-30",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4600 block of LIVINGSTON ROAD SE",
-     "lat": 38.824,
-     "lon": -77.002,
-     "r": [
-      [
-       2,
-       "2026-11-21",
-       "2026-11-21",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -76.998,
-     "r": [
-      [
-       15,
-       "2026-11-20",
-       "2026-11-24",
-       0
-      ],
-      [
-       15,
-       "2026-11-09",
-       "2026-11-10",
-       0
-      ],
-      [
-       15,
-       "2026-11-06",
-       "2026-11-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "400 block of ATLANTIC STREET SE",
-     "lat": 38.831,
-     "lon": -77.0,
-     "r": [
-      [
-       15,
-       "2026-11-20",
-       "2026-11-24",
-       0
-      ],
-      [
-       21,
-       "2026-11-17",
-       "2026-11-24",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 1ST STREET SE",
-     "lat": 38.828,
-     "lon": -77.006,
-     "r": [
-      [
-       2,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "SOUTH CAPITOL STREET AND HALLEY PLACE SE",
-     "lat": 38.836,
-     "lon": -77.008,
-     "r": [
-      [
-       27,
-       "2026-11-20",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.827,
-     "lon": -77.012,
-     "r": [
-      [
-       4,
-       "2026-11-19",
-       "2026-11-20",
-       0
-      ],
-      [
-       20,
-       "2026-11-19",
-       "2026-11-20",
-       0
-      ],
-      [
-       20,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of 4TH STREET SE",
-     "lat": 38.828,
-     "lon": -77.002,
-     "r": [
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of GALVESTON STREET SW",
-     "lat": 38.822,
-     "lon": -77.008,
-     "r": [
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of CHESAPEAKE STREET SE",
-     "lat": 38.829,
-     "lon": -76.992,
-     "r": [
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       2,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ],
-      [
-       2,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of HALLEY PLACE SE",
-     "lat": 38.835,
-     "lon": -77.007,
-     "r": [
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       3,
-       "2026-11-18",
-       "2026-12-02",
-       0
-      ],
-      [
-       19,
-       "2026-11-13",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of IVANHOE STREET SW",
-     "lat": 38.822,
-     "lon": -77.008,
-     "r": [
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 6TH STREET SE",
-     "lat": 38.827,
-     "lon": -76.998,
-     "r": [
-      [
-       9,
-       "2026-11-19",
-       null,
-       1
-      ],
-      [
-       11,
-       "2026-11-14",
-       "2026-11-17",
+       "2026-12-03",
+       "2026-12-03",
        0
       ],
       [
        9,
-       "2026-11-08",
-       "2026-11-10",
-       0
-      ],
-      [
-       15,
-       "2026-11-06",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of BARNABY ROAD SE",
-     "lat": 38.829,
-     "lon": -76.995,
-     "r": [
-      [
-       11,
-       "2026-11-19",
-       "2026-11-25",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of SOUTHERN AVENUE SE",
-     "lat": 38.827,
-     "lon": -76.994,
-     "r": [
-      [
-       12,
-       "2026-11-19",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of SOUTH CAPITOL STREET",
-     "lat": 38.831,
-     "lon": -77.008,
-     "r": [
-      [
-       28,
-       "2026-11-19",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of DANBURY STREET SW",
-     "lat": 38.828,
-     "lon": -77.01,
-     "r": [
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       2,
-       "2026-11-18",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4100 block of 4TH STREET SE",
-     "lat": 38.83,
-     "lon": -77.001,
-     "r": [
-      [
-       29,
-       "2026-11-19",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-19",
        "2026-12-01",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 1ST STREET SW",
-     "lat": 38.832,
-     "lon": -77.011,
-     "r": [
-      [
-       6,
-       "2026-11-19",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of ELMIRA STREET SE",
-     "lat": 38.826,
-     "lon": -77.006,
-     "r": [
-      [
-       2,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of FORRESTER STREET SW",
-     "lat": 38.825,
-     "lon": -77.01,
-     "r": [
-      [
-       1,
-       "2026-11-19",
-       "2026-11-30",
+       "2026-12-03",
        0
       ],
-      [
-       1,
-       "2026-11-13",
-       "2026-11-16",
-       0
-      ],
-      [
-       1,
-       "2026-11-05",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3600 block of MARTIN LUTHER KING JR AVENUE SE",
-     "lat": 38.839,
-     "lon": -77.005,
-     "r": [
-      [
-       16,
-       "2026-11-19",
-       "2026-11-21",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of GALVESTON PLACE SW",
-     "lat": 38.824,
-     "lon": -77.012,
-     "r": [
-      [
-       2,
-       "2026-11-18",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of HALLEY TERRACE SE",
-     "lat": 38.827,
-     "lon": -77.007,
-     "r": [
-      [
-       30,
-       "2026-11-18",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 1ST STREET SE",
-     "lat": 38.829,
-     "lon": -77.006,
-     "r": [
-      [
-       2,
-       "2026-11-18",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of BARNABY STREET SE",
-     "lat": 38.83,
-     "lon": -76.994,
-     "r": [
-      [
-       9,
-       "2026-11-18",
-       "2026-11-24",
-       0
-      ],
-      [
-       12,
-       "2026-11-09",
-       "2026-11-12",
-       0
-      ],
-      [
-       7,
-       "2026-11-05",
-       "2026-11-16",
-       0
-      ],
-      [
-       6,
-       "2026-11-05",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of CHESAPEAKE STREET SW",
-     "lat": 38.828,
-     "lon": -77.009,
-     "r": [
-      [
-       2,
-       "2026-11-18",
-       "2026-11-18",
-       0
-      ],
-      [
-       2,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 2ND STREET SW",
-     "lat": 38.833,
-     "lon": -77.011,
-     "r": [
-      [
-       6,
-       "2026-11-18",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "600 block of FORRESTER STREET SE",
-     "lat": 38.825,
-     "lon": -76.998,
-     "r": [
-      [
-       1,
-       "2026-11-18",
-       "2026-11-30",
-       0
-      ],
-      [
-       20,
-       "2026-11-09",
-       "2026-11-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 4TH STREET SE",
-     "lat": 38.827,
-     "lon": -76.999,
-     "r": [
-      [
-       4,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ],
-      [
-       4,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       1
-      ],
-      [
-       4,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       4,
-       "2026-11-11",
-       "2026-11-11",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of ATLANTIC STREET SE",
-     "lat": 38.831,
-     "lon": -77.006,
-     "r": [
-      [
-       2,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ],
-      [
-       2,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of 1ST PLACE SW",
-     "lat": 38.831,
-     "lon": -77.01,
-     "r": [
-      [
-       1,
-       "2026-11-17",
-       "2026-11-20",
-       0
-      ],
-      [
-       1,
-       "2026-11-11",
-       "2026-11-12",
-       1
-      ],
-      [
-       1,
-       "2026-11-10",
-       "2026-11-12",
-       0
-      ],
-      [
-       1,
-       "2026-11-06",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 4TH STREET SE",
-     "lat": 38.829,
-     "lon": -77.0,
-     "r": [
-      [
-       28,
-       "2026-11-17",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "800 block of BARNABY STREET SE",
-     "lat": 38.831,
-     "lon": -76.993,
-     "r": [
-      [
-       11,
-       "2026-11-17",
-       "2026-11-18",
-       0
-      ],
-      [
-       1,
-       "2026-11-10",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of BARNABY STREET SE",
-     "lat": 38.829,
-     "lon": -76.995,
-     "r": [
-      [
-       11,
-       "2026-11-17",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3800 block of SOUTH CAPITOL STREET SE",
-     "lat": 38.835,
-     "lon": -77.008,
-     "r": [
-      [
-       11,
-       "2026-11-17",
-       "2026-11-18",
-       0
-      ],
-      [
-       11,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ],
-      [
-       14,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -76.994,
-     "r": [
       [
        2,
        "2026-11-17",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4100 block of LIVINGSTON ROAD SE",
-     "lat": 38.828,
-     "lon": -77.003,
-     "r": [
-      [
-       2,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "500 block of CHESAPEAKE STREET SE",
-     "lat": 38.829,
-     "lon": -76.999,
-     "r": [
-      [
-       2,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       1,
-       "2026-11-04",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "DANBURY STREET SW AND MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.828,
-     "lon": -77.013,
-     "r": [
-      [
-       32,
-       "2026-11-16",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "100 block of CHESAPEAKE STREET SW",
-     "lat": 38.828,
-     "lon": -77.012,
-     "r": [
-      [
-       32,
-       "2026-11-16",
-       null,
-       1
-      ],
-      [
-       2,
-       "2026-11-03",
-       "2026-11-03",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.831,
-     "lon": -77.01,
-     "r": [
-      [
-       15,
-       "2026-11-16",
-       "2026-11-17",
-       0
-      ],
-      [
-       1,
-       "2026-11-04",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of 2ND STREET SW",
-     "lat": 38.832,
-     "lon": -77.012,
-     "r": [
-      [
-       33,
-       "2026-11-16",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of 3RD STREET SE",
-     "lat": 38.829,
-     "lon": -77.002,
-     "r": [
-      [
-       2,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       35,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       35,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of LIVINGSTON ROAD SE",
-     "lat": 38.828,
-     "lon": -77.003,
-     "r": [
-      [
-       15,
-       "2026-11-16",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of CHESAPEAKE STREET SE",
-     "lat": 38.829,
-     "lon": -76.993,
-     "r": [
-      [
-       9,
-       "2026-11-16",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 1ST STREET SE",
-     "lat": 38.832,
-     "lon": -77.006,
-     "r": [
-      [
-       0,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of 1ST STREET SW",
-     "lat": 38.833,
-     "lon": -77.01,
-     "r": [
-      [
-       1,
-       "2026-11-15",
        "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "MARTIN LUTHER KING JR AVENUE SE AND SOUTH CAPITOL STREET",
-     "lat": 38.836,
-     "lon": -77.008,
-     "r": [
-      [
-       4,
-       "2026-11-15",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of BRANDYWINE STREET SW",
-     "lat": 38.829,
-     "lon": -77.011,
-     "r": [
-      [
-       1,
-       "2026-11-14",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "400 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -76.999,
-     "r": [
-      [
-       12,
-       "2026-11-13",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4400 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.826,
-     "lon": -77.012,
-     "r": [
-      [
-       15,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ],
-      [
-       25,
-       "2026-11-10",
-       "2026-12-02",
-       0
-      ],
-      [
-       13,
-       "2026-11-09",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4100 block of 1ST STREET SE",
-     "lat": 38.83,
-     "lon": -77.006,
-     "r": [
-      [
-       15,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ],
-      [
-       0,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "400 block of CONDON TERRACE SE",
-     "lat": 38.831,
-     "lon": -77.0,
-     "r": [
-      [
-       11,
-       "2026-11-13",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "300 block of LIVINGSTON TERRACE SE",
-     "lat": 38.826,
-     "lon": -77.002,
-     "r": [
-      [
-       34,
-       "2026-11-13",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of SOUTHERN AVENUE SE",
-     "lat": 38.828,
-     "lon": -76.994,
-     "r": [
-      [
-       34,
-       "2026-11-13",
-       "2026-11-20",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of 3RD STREET SE",
-     "lat": 38.83,
-     "lon": -77.003,
-     "r": [
-      [
-       2,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of 6TH STREET SE",
-     "lat": 38.83,
-     "lon": -76.998,
-     "r": [
-      [
-       34,
-       "2026-11-12",
-       "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4400 block of BARNABY ROAD SE",
-     "lat": 38.825,
-     "lon": -76.997,
-     "r": [
-      [
-       36,
-       "2026-11-12",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "100 block of GALVESTON STREET SW",
-     "lat": 38.822,
-     "lon": -77.009,
-     "r": [
-      [
-       34,
-       "2026-11-12",
-       "2026-11-18",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 6TH STREET SE",
-     "lat": 38.826,
-     "lon": -76.999,
-     "r": [
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ],
-      [
-       2,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ],
-      [
-       2,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.833,
-     "lon": -77.009,
-     "r": [
-      [
-       9,
-       "2026-11-12",
-       "2026-11-16",
-       0
-      ],
-      [
-       27,
-       "2026-11-10",
-       "2026-11-23",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3800 block of 1ST STREET SE",
-     "lat": 38.834,
-     "lon": -77.006,
-     "r": [
-      [
-       37,
-       "2026-11-12",
-       null,
-       1
-      ],
-      [
-       36,
-       "2026-11-12",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "600 block of ATLANTIC STREET SE",
-     "lat": 38.831,
-     "lon": -76.998,
-     "r": [
-      [
-       25,
-       "2026-11-12",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of DANBURY STREET SW",
-     "lat": 38.828,
-     "lon": -77.009,
-     "r": [
-      [
-       4,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of HALLEY TERRACE SE",
-     "lat": 38.827,
-     "lon": -77.006,
-     "r": [
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-11",
-       "2026-11-11",
-       0
-      ],
-      [
-       2,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ],
-      [
-       2,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ],
-      [
-       2,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "8TH STREET SE AND ATLANTIC STREET SE",
-     "lat": 38.831,
-     "lon": -76.995,
-     "r": [
-      [
-       38,
-       "2026-11-12",
-       "2026-11-13",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of 4TH STREET SE",
-     "lat": 38.828,
-     "lon": -77.001,
-     "r": [
-      [
-       2,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 4TH STREET SE",
-     "lat": 38.826,
-     "lon": -77.0,
-     "r": [
-      [
-       12,
-       "2026-11-12",
-       "2026-11-16",
-       0
-      ],
-      [
-       12,
-       "2026-11-12",
-       "2026-11-24",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4400 block of 3RD STREET SE",
-     "lat": 38.825,
-     "lon": -77.001,
-     "r": [
-      [
-       12,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4500 block of 3RD STREET SE",
-     "lat": 38.825,
-     "lon": -77.002,
-     "r": [
-      [
-       12,
-       "2026-11-11",
-       "2026-11-12",
-       0
-      ],
-      [
-       2,
-       "2026-11-05",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of CHESAPEAKE STREET SW",
-     "lat": 38.829,
-     "lon": -77.01,
-     "r": [
-      [
-       1,
-       "2026-11-11",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4100 block of LIVINGSTON ROAD SE",
-     "lat": 38.829,
-     "lon": -77.003,
-     "r": [
-      [
-       2,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ],
-      [
-       40,
-       "2026-11-05",
-       "2026-11-13",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of ELMIRA STREET SE",
-     "lat": 38.826,
-     "lon": -76.998,
-     "r": [
-      [
-       2,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ],
-      [
-       18,
-       "2026-11-05",
-       "2026-11-06",
-       0
-      ],
-      [
-       17,
-       "2026-11-03",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "100 block of FORRESTER STREET SW",
-     "lat": 38.825,
-     "lon": -77.012,
-     "r": [
-      [
-       1,
-       "2026-11-10",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 4TH STREET SE",
-     "lat": 38.827,
-     "lon": -77.0,
-     "r": [
-      [
-       4,
-       "2026-11-10",
-       "2026-11-11",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of IVANHOE STREET SW",
-     "lat": 38.821,
-     "lon": -77.01,
-     "r": [
-      [
-       2,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3900 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.832,
-     "lon": -77.009,
-     "r": [
-      [
-       11,
-       "2026-11-10",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of ATLANTIC STREET SW",
-     "lat": 38.831,
-     "lon": -77.009,
-     "r": [
-      [
-       4,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ],
-      [
-       4,
-       "2026-11-04",
-       "2026-11-04",
-       1
-      ],
-      [
-       4,
-       "2026-11-04",
-       "2026-11-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3600 block of BROTHERS PLACE SE",
-     "lat": 38.84,
-     "lon": -77.006,
-     "r": [
-      [
-       9,
-       "2026-11-10",
-       "2026-11-12",
-       0
-      ],
-      [
-       1,
-       "2026-11-06",
-       "2026-11-09",
-       0
-      ],
-      [
-       9,
-       "2026-11-04",
-       "2026-11-06",
-       0
-      ],
-      [
-       1,
-       "2026-11-03",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4600 block of 6TH STREET SE",
-     "lat": 38.823,
-     "lon": -76.999,
-     "r": [
-      [
-       2,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "600 block of ATLANTIC STREET SE",
-     "lat": 38.831,
-     "lon": -76.997,
-     "r": [
-      [
-       4,
-       "2026-11-10",
-       "2026-11-10",
-       0
-      ],
-      [
-       0,
-       "2026-11-06",
-       "2026-11-10",
-       0
-      ],
-      [
-       0,
-       "2026-11-04",
-       "2026-11-06",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4200 block of 6TH STREET SE",
-     "lat": 38.827,
-     "lon": -76.999,
-     "r": [
-      [
-       1,
-       "2026-11-09",
-       "2026-11-16",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4100 block of 2ND STREET SW",
-     "lat": 38.83,
-     "lon": -77.013,
-     "r": [
-      [
-       4,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of CHESAPEAKE STREET SE",
-     "lat": 38.829,
-     "lon": -76.994,
-     "r": [
-      [
-       2,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ],
-      [
-       1,
-       "2026-11-03",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "SOUTH CAPITOL STREET AND OVERLOOK AVENUE SW",
-     "lat": 38.84,
-     "lon": -77.009,
-     "r": [
-      [
-       0,
-       "2026-11-08",
-       "2026-11-13",
        0
       ]
      ]
@@ -12618,13 +9396,19 @@
      "lon": -77.012,
      "r": [
       [
-       6,
+       2,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       12,
        "2026-11-08",
        "2026-11-12",
        0
       ],
       [
-       6,
+       12,
        "2026-11-04",
        "2026-11-12",
        0
@@ -12632,31 +9416,227 @@
      ]
     },
     {
-     "block": "100 block of CHESAPEAKE STREET SW",
-     "lat": 38.828,
-     "lon": -77.011,
+     "block": "800 block of H R DRIVE SE",
+     "lat": 38.83,
+     "lon": -76.993,
      "r": [
       [
+       3,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-27",
+       null,
+       1
+      ],
+      [
+       3,
+       "2026-11-04",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 4TH STREET SE",
+     "lat": 38.828,
+     "lon": -77.0,
+     "r": [
+      [
+       0,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ],
+      [
        6,
-       "2026-11-07",
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ],
+      [
+       6,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       6,
+       "2026-11-24",
+       "2026-11-24",
+       0
+      ],
+      [
+       6,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       6,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       6,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       10,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
        "2026-11-12",
        0
       ]
      ]
     },
     {
-     "block": "100 block of DARRINGTON STREET SW",
-     "lat": 38.827,
-     "lon": -77.011,
+     "block": "4100 block of LIVINGSTON ROAD SE",
+     "lat": 38.826,
+     "lon": -77.004,
      "r": [
       [
-       30,
+       4,
+       "2026-12-03",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "4100 block of 1ST STREET SE",
+     "lat": 38.83,
+     "lon": -77.006,
+     "r": [
+      [
+       5,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       19,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ],
+      [
+       11,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of 3RD STREET SE",
+     "lat": 38.829,
+     "lon": -77.002,
+     "r": [
+      [
+       6,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ],
+      [
+       6,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       10,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       10,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
        "2026-11-06",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of BARNABY STREET SE",
+     "lat": 38.83,
+     "lon": -76.993,
+     "r": [
+      [
+       7,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       24,
+       "2026-11-24",
+       "2026-11-25",
+       0
+      ],
+      [
+       34,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       14,
+       "2026-11-16",
        "2026-11-18",
        0
       ],
       [
-       1,
+       9,
        "2026-11-06",
        "2026-11-09",
        0
@@ -12664,128 +9644,62 @@
      ]
     },
     {
-     "block": "400 block of BRANDYWINE STREET SE",
-     "lat": 38.83,
-     "lon": -77.0,
+     "block": "800 block of CHESAPEAKE STREET SE",
+     "lat": 38.829,
+     "lon": -76.994,
      "r": [
       [
-       1,
-       "2026-11-05",
-       "2026-11-09",
+       8,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-12-03",
+       "2026-12-03",
        0
       ],
       [
-       12,
-       "2026-11-04",
-       "2026-11-04",
+       6,
+       "2026-11-09",
+       "2026-11-09",
        0
       ]
      ]
     },
     {
-     "block": "4300 block of 3RD STREET SE",
-     "lat": 38.827,
-     "lon": -77.003,
-     "r": [
-      [
-       2,
-       "2026-11-05",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3700 block of MARTIN LUTHER KING JR AVENUE SE",
-     "lat": 38.837,
-     "lon": -77.007,
+     "block": "BARNABY STREET SE AND CHESAPEAKE STREET SE",
+     "lat": 38.829,
+     "lon": -76.995,
      "r": [
       [
        9,
-       "2026-11-05",
-       "2026-11-06",
-       0
+       "2026-12-03",
+       null,
+       1
       ]
      ]
     },
     {
-     "block": "Unit block of ATLANTIC STREET SW",
-     "lat": 38.832,
-     "lon": -77.008,
-     "r": [
-      [
-       0,
-       "2026-11-05",
-       "2026-11-06",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of MONTERIA COURT SE",
-     "lat": 38.83,
-     "lon": -76.991,
-     "r": [
-      [
-       35,
-       "2026-11-05",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of SOUTHERN AVENUE SE",
+     "block": "4300 block of 4TH STREET SE",
      "lat": 38.828,
-     "lon": -76.993,
+     "lon": -77.001,
      "r": [
       [
-       2,
-       "2026-11-05",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of MARTIN LUTHER KING JR AVENUE SW",
-     "lat": 38.826,
-     "lon": -77.012,
-     "r": [
-      [
-       1,
-       "2026-11-05",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "100 block of DARRINGTON STREET SW",
-     "lat": 38.827,
-     "lon": -77.01,
-     "r": [
-      [
-       20,
-       "2026-11-04",
-       "2026-11-05",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4300 block of 3RD STREET SE",
-     "lat": 38.828,
-     "lon": -77.003,
-     "r": [
-      [
-       2,
-       "2026-11-04",
-       "2026-11-04",
+       6,
+       "2026-12-03",
+       "2026-12-03",
        0
       ],
       [
-       2,
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
        "2026-11-04",
        "2026-11-04",
        0
@@ -12798,9 +9712,3231 @@
      "lon": -76.994,
      "r": [
       [
-       12,
+       0,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       9,
        "2026-11-04",
        "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of H R DRIVE SE",
+     "lat": 38.83,
+     "lon": -76.991,
+     "r": [
+      [
+       10,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ],
+      [
+       12,
+       "2026-11-22",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of GALVESTON STREET SW",
+     "lat": 38.824,
+     "lon": -77.01,
+     "r": [
+      [
+       6,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of GALVESTON PLACE SW",
+     "lat": 38.824,
+     "lon": -77.008,
+     "r": [
+      [
+       3,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       16,
+       "2026-12-01",
+       "2026-12-03",
+       0
+      ],
+      [
+       6,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       1,
+       "2026-11-23",
+       "2026-11-24",
+       0
+      ],
+      [
+       30,
+       "2026-11-20",
+       "2026-11-23",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of BONINI ROAD SE",
+     "lat": 38.826,
+     "lon": -76.997,
+     "r": [
+      [
+       2,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ],
+      [
+       0,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of 3RD STREET SE",
+     "lat": 38.83,
+     "lon": -77.002,
+     "r": [
+      [
+       6,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of MISSISSIPPI AVENUE SE",
+     "lat": 38.832,
+     "lon": -77.007,
+     "r": [
+      [
+       0,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ],
+      [
+       0,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ],
+      [
+       6,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       0,
+       "2026-11-28",
+       "2026-11-28",
+       0
+      ],
+      [
+       0,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       6,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       9,
+       "2026-11-17",
+       "2026-11-18",
+       0
+      ],
+      [
+       6,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       0,
+       "2026-11-15",
+       "2026-11-18",
+       0
+      ],
+      [
+       11,
+       "2026-11-14",
+       "2026-11-16",
+       0
+      ],
+      [
+       6,
+       "2026-11-09",
+       "2026-11-09",
+       0
+      ],
+      [
+       0,
+       "2026-11-06",
+       "2026-11-06",
+       0
+      ],
+      [
+       6,
+       "2026-11-06",
+       "2026-11-06",
+       0
+      ],
+      [
+       0,
+       "2026-11-05",
+       "2026-11-05",
+       0
+      ],
+      [
+       6,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ],
+      [
+       0,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4500 block of 3RD STREET SE",
+     "lat": 38.825,
+     "lon": -77.001,
+     "r": [
+      [
+       11,
+       "2026-12-02",
+       null,
+       1
+      ],
+      [
+       9,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of ELMIRA STREET SW",
+     "lat": 38.826,
+     "lon": -77.011,
+     "r": [
+      [
+       2,
+       "2026-12-02",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-25",
+       null,
+       1
+      ],
+      [
+       11,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       2,
+       "2026-11-07",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of FORRESTER STREET SE",
+     "lat": 38.825,
+     "lon": -76.999,
+     "r": [
+      [
+       6,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ],
+      [
+       6,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ],
+      [
+       6,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of SOUTH CAPITOL STREET SW",
+     "lat": 38.831,
+     "lon": -77.008,
+     "r": [
+      [
+       6,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ],
+      [
+       6,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       6,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       6,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       6,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       6,
+       "2026-11-05",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of BRANDYWINE STREET SW",
+     "lat": 38.829,
+     "lon": -77.01,
+     "r": [
+      [
+       4,
+       "2026-12-02",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ],
+      [
+       2,
+       "2026-11-18",
+       "2026-11-30",
+       0
+      ],
+      [
+       2,
+       "2026-11-15",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3700 block of MARTIN LUTHER KING JR AVENUE SE",
+     "lat": 38.836,
+     "lon": -77.007,
+     "r": [
+      [
+       1,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ],
+      [
+       1,
+       "2026-11-30",
+       "2026-12-01",
+       0
+      ],
+      [
+       16,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       1,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       25,
+       "2026-11-23",
+       "2026-11-24",
+       0
+      ],
+      [
+       16,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of GALVESTON PLACE SE",
+     "lat": 38.824,
+     "lon": -76.998,
+     "r": [
+      [
+       12,
+       "2026-12-02",
+       null,
+       1
+      ],
+      [
+       12,
+       "2026-11-18",
+       "2026-12-03",
+       0
+      ],
+      [
+       2,
+       "2026-11-18",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4400 block of 3RD STREET SE",
+     "lat": 38.825,
+     "lon": -77.002,
+     "r": [
+      [
+       0,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ],
+      [
+       9,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       9,
+       "2026-11-12",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 2ND STREET SW",
+     "lat": 38.832,
+     "lon": -77.012,
+     "r": [
+      [
+       2,
+       "2026-12-02",
+       null,
+       1
+      ],
+      [
+       17,
+       "2026-11-19",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 2ND STREET SW",
+     "lat": 38.834,
+     "lon": -77.01,
+     "r": [
+      [
+       13,
+       "2026-12-02",
+       null,
+       1
+      ],
+      [
+       14,
+       "2026-12-02",
+       "2026-12-02",
+       0
+      ],
+      [
+       9,
+       "2026-11-12",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of SOUTH CAPITOL TERRACE SW",
+     "lat": 38.828,
+     "lon": -77.008,
+     "r": [
+      [
+       3,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       0,
+       "2026-11-29",
+       "2026-11-29",
+       0
+      ],
+      [
+       0,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of 4TH STREET SE",
+     "lat": 38.827,
+     "lon": -77.001,
+     "r": [
+      [
+       6,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of GALVESTON PLACE SW",
+     "lat": 38.825,
+     "lon": -77.008,
+     "r": [
+      [
+       6,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ],
+      [
+       3,
+       "2026-11-29",
+       null,
+       1
+      ],
+      [
+       20,
+       "2026-11-26",
+       "2026-11-27",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of 1ST PLACE SW",
+     "lat": 38.83,
+     "lon": -77.01,
+     "r": [
+      [
+       2,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-18",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4600 block of LIVINGSTON ROAD SE",
+     "lat": 38.823,
+     "lon": -77.001,
+     "r": [
+      [
+       6,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ],
+      [
+       6,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       6,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       6,
+       "2026-11-09",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 6TH STREET SE",
+     "lat": 38.828,
+     "lon": -76.998,
+     "r": [
+      [
+       3,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       6,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ],
+      [
+       25,
+       "2026-11-17",
+       "2026-11-24",
+       0
+      ],
+      [
+       16,
+       "2026-11-14",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "9TH STREET SE AND BELLEVUE STREET SE",
+     "lat": 38.832,
+     "lon": -76.99,
+     "r": [
+      [
+       15,
+       "2026-12-01",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of GALVESTON PLACE SW",
+     "lat": 38.824,
+     "lon": -77.009,
+     "r": [
+      [
+       3,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       3,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       3,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       16,
+       "2026-11-16",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.831,
+     "lon": -77.011,
+     "r": [
+      [
+       4,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       12,
+       "2026-11-30",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-29",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ],
+      [
+       2,
+       "2026-11-13",
+       "2026-11-16",
+       0
+      ],
+      [
+       19,
+       "2026-11-09",
+       "2026-11-10",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of GALVESTON STREET SE",
+     "lat": 38.823,
+     "lon": -76.999,
+     "r": [
+      [
+       3,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-30",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 1ST STREET SW",
+     "lat": 38.834,
+     "lon": -77.009,
+     "r": [
+      [
+       16,
+       "2026-12-01",
+       "2026-12-03",
+       0
+      ],
+      [
+       19,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of SOUTH CAPITOL TERRACE SW",
+     "lat": 38.827,
+     "lon": -77.008,
+     "r": [
+      [
+       2,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-24",
+       "2026-11-30",
+       0
+      ],
+      [
+       0,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of SOUTH CAPITOL STREET SE",
+     "lat": 38.831,
+     "lon": -77.007,
+     "r": [
+      [
+       0,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of DARRINGTON STREET SE",
+     "lat": 38.826,
+     "lon": -76.998,
+     "r": [
+      [
+       12,
+       "2026-12-01",
+       null,
+       1
+      ],
+      [
+       6,
+       "2026-11-27",
+       "2026-11-27",
+       0
+      ],
+      [
+       6,
+       "2026-11-24",
+       "2026-11-24",
+       0
+      ],
+      [
+       12,
+       "2026-11-24",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ],
+      [
+       12,
+       "2026-11-12",
+       "2026-11-19",
+       0
+      ],
+      [
+       12,
+       "2026-11-11",
+       "2026-11-19",
+       0
+      ],
+      [
+       2,
+       "2026-11-05",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of 1ST STREET SW",
+     "lat": 38.832,
+     "lon": -77.011,
+     "r": [
+      [
+       2,
+       "2026-11-30",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-04",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of ELMIRA STREET SW",
+     "lat": 38.826,
+     "lon": -77.01,
+     "r": [
+      [
+       2,
+       "2026-11-30",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of FORRESTER STREET SW",
+     "lat": 38.825,
+     "lon": -77.01,
+     "r": [
+      [
+       2,
+       "2026-11-30",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-18",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of GALVESTON PLACE SW",
+     "lat": 38.824,
+     "lon": -77.011,
+     "r": [
+      [
+       2,
+       "2026-11-30",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of ELMIRA STREET SW",
+     "lat": 38.826,
+     "lon": -77.009,
+     "r": [
+      [
+       12,
+       "2026-11-30",
+       null,
+       1
+      ],
+      [
+       12,
+       "2026-11-29",
+       null,
+       1
+      ],
+      [
+       12,
+       "2026-11-09",
+       "2026-11-19",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4500 block of 3RD STREET SE",
+     "lat": 38.824,
+     "lon": -77.002,
+     "r": [
+      [
+       6,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of BONINI ROAD SE",
+     "lat": 38.825,
+     "lon": -76.996,
+     "r": [
+      [
+       17,
+       "2026-11-30",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of SOUTH CAPITOL STREET SE",
+     "lat": 38.828,
+     "lon": -77.007,
+     "r": [
+      [
+       0,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of SOUTH CAPITOL STREET SE",
+     "lat": 38.827,
+     "lon": -77.007,
+     "r": [
+      [
+       0,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       0,
+       "2026-11-24",
+       "2026-11-24",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of CHESAPEAKE STREET SE",
+     "lat": 38.829,
+     "lon": -76.996,
+     "r": [
+      [
+       2,
+       "2026-11-29",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "1ST STREET SE AND ATLANTIC STREET SE",
+     "lat": 38.831,
+     "lon": -77.006,
+     "r": [
+      [
+       18,
+       "2026-11-29",
+       "2026-11-29",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of BELLEVUE STREET SE",
+     "lat": 38.831,
+     "lon": -76.99,
+     "r": [
+      [
+       12,
+       "2026-11-29",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "500 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -76.999,
+     "r": [
+      [
+       19,
+       "2026-11-29",
+       "2026-11-30",
+       0
+      ],
+      [
+       2,
+       "2026-11-28",
+       null,
+       1
+      ],
+      [
+       12,
+       "2026-11-19",
+       "2026-12-03",
+       0
+      ],
+      [
+       12,
+       "2026-11-15",
+       "2026-11-19",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of GALVESTON STREET SE",
+     "lat": 38.824,
+     "lon": -76.999,
+     "r": [
+      [
+       2,
+       "2026-11-27",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-12",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of 1ST STREET SW",
+     "lat": 38.831,
+     "lon": -77.012,
+     "r": [
+      [
+       6,
+       "2026-11-27",
+       "2026-11-27",
+       0
+      ],
+      [
+       29,
+       "2026-11-21",
+       "2026-12-02",
+       0
+      ],
+      [
+       6,
+       "2026-11-11",
+       "2026-11-11",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.83,
+     "lon": -77.011,
+     "r": [
+      [
+       21,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3600 block of BROTHERS PLACE SE",
+     "lat": 38.839,
+     "lon": -77.006,
+     "r": [
+      [
+       0,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       2,
+       "2026-11-21",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -76.996,
+     "r": [
+      [
+       22,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       22,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       22,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       22,
+       "2026-11-06",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of GALVESTON PLACE SE",
+     "lat": 38.824,
+     "lon": -76.999,
+     "r": [
+      [
+       2,
+       "2026-11-24",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 1ST STREET SW",
+     "lat": 38.834,
+     "lon": -77.01,
+     "r": [
+      [
+       4,
+       "2026-11-24",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "100 block of DANBURY STREET SW",
+     "lat": 38.828,
+     "lon": -77.011,
+     "r": [
+      [
+       23,
+       "2026-11-24",
+       "2026-12-02",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of BRANDYWINE PLACE SW",
+     "lat": 38.83,
+     "lon": -77.013,
+     "r": [
+      [
+       12,
+       "2026-11-23",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-16",
+       "2026-11-20",
+       0
+      ],
+      [
+       14,
+       "2026-11-10",
+       "2026-11-13",
+       0
+      ],
+      [
+       4,
+       "2026-11-05",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of H R DRIVE SE",
+     "lat": 38.83,
+     "lon": -76.992,
+     "r": [
+      [
+       2,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ],
+      [
+       2,
+       "2026-11-18",
+       "2026-11-20",
+       0
+      ],
+      [
+       0,
+       "2026-11-14",
+       "2026-11-14",
+       0
+      ],
+      [
+       0,
+       "2026-11-14",
+       "2026-11-14",
+       0
+      ],
+      [
+       2,
+       "2026-11-10",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of CHESAPEAKE STREET SE",
+     "lat": 38.829,
+     "lon": -76.997,
+     "r": [
+      [
+       3,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ],
+      [
+       21,
+       "2026-11-19",
+       null,
+       1
+      ],
+      [
+       16,
+       "2026-11-16",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of BONINI ROAD SE",
+     "lat": 38.825,
+     "lon": -76.997,
+     "r": [
+      [
+       2,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4700 block of SOUTH CAPITOL TERRACE SW",
+     "lat": 38.821,
+     "lon": -77.007,
+     "r": [
+      [
+       2,
+       "2026-11-23",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of 1ST STREET SE",
+     "lat": 38.831,
+     "lon": -77.006,
+     "r": [
+      [
+       6,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of LIVINGSTON ROAD SE",
+     "lat": 38.83,
+     "lon": -77.003,
+     "r": [
+      [
+       3,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       9,
+       "2026-11-19",
+       "2026-11-23",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3800 block of HALLEY TERRACE SE",
+     "lat": 38.834,
+     "lon": -77.007,
+     "r": [
+      [
+       24,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       28,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       24,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       24,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       17,
+       "2026-11-15",
+       null,
+       1
+      ],
+      [
+       16,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ],
+      [
+       2,
+       "2026-11-10",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -76.996,
+     "r": [
+      [
+       0,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ],
+      [
+       22,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -76.997,
+     "r": [
+      [
+       0,
+       "2026-11-22",
+       "2026-11-22",
+       0
+      ],
+      [
+       16,
+       "2026-11-22",
+       "2026-11-23",
+       0
+      ],
+      [
+       2,
+       "2026-11-20",
+       "2026-11-30",
+       0
+      ],
+      [
+       14,
+       "2026-11-19",
+       "2026-11-20",
+       0
+      ],
+      [
+       2,
+       "2026-11-18",
+       "2026-11-30",
+       0
+      ],
+      [
+       12,
+       "2026-11-17",
+       "2026-12-03",
+       0
+      ],
+      [
+       2,
+       "2026-11-15",
+       "2026-11-20",
+       0
+      ],
+      [
+       0,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ],
+      [
+       19,
+       "2026-11-11",
+       "2026-11-13",
+       0
+      ],
+      [
+       19,
+       "2026-11-07",
+       "2026-11-10",
+       0
+      ],
+      [
+       0,
+       "2026-11-05",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of ELMIRA STREET SE",
+     "lat": 38.825,
+     "lon": -76.998,
+     "r": [
+      [
+       2,
+       "2026-11-22",
+       "2026-11-30",
+       0
+      ],
+      [
+       17,
+       "2026-11-11",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of DARRINGTON STREET SW",
+     "lat": 38.827,
+     "lon": -77.009,
+     "r": [
+      [
+       1,
+       "2026-11-22",
+       "2026-11-23",
+       0
+      ],
+      [
+       2,
+       "2026-11-13",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.828,
+     "lon": -77.012,
+     "r": [
+      [
+       2,
+       "2026-11-21",
+       "2026-11-30",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4600 block of LIVINGSTON ROAD SE",
+     "lat": 38.824,
+     "lon": -77.002,
+     "r": [
+      [
+       6,
+       "2026-11-21",
+       "2026-11-21",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -76.998,
+     "r": [
+      [
+       19,
+       "2026-11-20",
+       "2026-11-24",
+       0
+      ],
+      [
+       19,
+       "2026-11-09",
+       "2026-11-10",
+       0
+      ],
+      [
+       19,
+       "2026-11-06",
+       "2026-11-10",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "400 block of ATLANTIC STREET SE",
+     "lat": 38.831,
+     "lon": -77.0,
+     "r": [
+      [
+       19,
+       "2026-11-20",
+       "2026-11-24",
+       0
+      ],
+      [
+       25,
+       "2026-11-17",
+       "2026-11-24",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 1ST STREET SE",
+     "lat": 38.828,
+     "lon": -77.006,
+     "r": [
+      [
+       6,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "SOUTH CAPITOL STREET AND HALLEY PLACE SE",
+     "lat": 38.836,
+     "lon": -77.008,
+     "r": [
+      [
+       31,
+       "2026-11-20",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.827,
+     "lon": -77.012,
+     "r": [
+      [
+       0,
+       "2026-11-19",
+       "2026-11-20",
+       0
+      ],
+      [
+       24,
+       "2026-11-19",
+       "2026-11-20",
+       0
+      ],
+      [
+       24,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of 4TH STREET SE",
+     "lat": 38.828,
+     "lon": -77.002,
+     "r": [
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of GALVESTON STREET SW",
+     "lat": 38.822,
+     "lon": -77.008,
+     "r": [
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of CHESAPEAKE STREET SE",
+     "lat": 38.829,
+     "lon": -76.992,
+     "r": [
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       6,
+       "2026-11-09",
+       "2026-11-09",
+       0
+      ],
+      [
+       6,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of HALLEY PLACE SE",
+     "lat": 38.835,
+     "lon": -77.007,
+     "r": [
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       4,
+       "2026-11-18",
+       "2026-12-02",
+       0
+      ],
+      [
+       23,
+       "2026-11-13",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of IVANHOE STREET SW",
+     "lat": 38.822,
+     "lon": -77.008,
+     "r": [
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 6TH STREET SE",
+     "lat": 38.827,
+     "lon": -76.998,
+     "r": [
+      [
+       3,
+       "2026-11-19",
+       null,
+       1
+      ],
+      [
+       16,
+       "2026-11-14",
+       "2026-11-17",
+       0
+      ],
+      [
+       3,
+       "2026-11-08",
+       "2026-11-10",
+       0
+      ],
+      [
+       19,
+       "2026-11-06",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of BARNABY ROAD SE",
+     "lat": 38.829,
+     "lon": -76.995,
+     "r": [
+      [
+       16,
+       "2026-11-19",
+       "2026-11-25",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of SOUTHERN AVENUE SE",
+     "lat": 38.827,
+     "lon": -76.994,
+     "r": [
+      [
+       9,
+       "2026-11-19",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of SOUTH CAPITOL STREET",
+     "lat": 38.831,
+     "lon": -77.008,
+     "r": [
+      [
+       32,
+       "2026-11-19",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of DANBURY STREET SW",
+     "lat": 38.828,
+     "lon": -77.01,
+     "r": [
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       6,
+       "2026-11-18",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4100 block of 4TH STREET SE",
+     "lat": 38.83,
+     "lon": -77.001,
+     "r": [
+      [
+       33,
+       "2026-11-19",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-19",
+       "2026-12-01",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 1ST STREET SW",
+     "lat": 38.832,
+     "lon": -77.011,
+     "r": [
+      [
+       12,
+       "2026-11-19",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of ELMIRA STREET SE",
+     "lat": 38.826,
+     "lon": -77.006,
+     "r": [
+      [
+       6,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of FORRESTER STREET SW",
+     "lat": 38.825,
+     "lon": -77.01,
+     "r": [
+      [
+       2,
+       "2026-11-19",
+       "2026-11-30",
+       0
+      ],
+      [
+       2,
+       "2026-11-13",
+       "2026-11-16",
+       0
+      ],
+      [
+       2,
+       "2026-11-05",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3600 block of MARTIN LUTHER KING JR AVENUE SE",
+     "lat": 38.839,
+     "lon": -77.005,
+     "r": [
+      [
+       20,
+       "2026-11-19",
+       "2026-11-21",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of GALVESTON PLACE SW",
+     "lat": 38.824,
+     "lon": -77.012,
+     "r": [
+      [
+       6,
+       "2026-11-18",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of HALLEY TERRACE SE",
+     "lat": 38.827,
+     "lon": -77.007,
+     "r": [
+      [
+       7,
+       "2026-11-18",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 1ST STREET SE",
+     "lat": 38.829,
+     "lon": -77.006,
+     "r": [
+      [
+       6,
+       "2026-11-18",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of BARNABY STREET SE",
+     "lat": 38.83,
+     "lon": -76.994,
+     "r": [
+      [
+       3,
+       "2026-11-18",
+       "2026-11-24",
+       0
+      ],
+      [
+       9,
+       "2026-11-09",
+       "2026-11-12",
+       0
+      ],
+      [
+       13,
+       "2026-11-05",
+       "2026-11-16",
+       0
+      ],
+      [
+       12,
+       "2026-11-05",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of CHESAPEAKE STREET SW",
+     "lat": 38.828,
+     "lon": -77.009,
+     "r": [
+      [
+       6,
+       "2026-11-18",
+       "2026-11-18",
+       0
+      ],
+      [
+       6,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 2ND STREET SW",
+     "lat": 38.833,
+     "lon": -77.011,
+     "r": [
+      [
+       12,
+       "2026-11-18",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of FORRESTER STREET SE",
+     "lat": 38.825,
+     "lon": -76.998,
+     "r": [
+      [
+       2,
+       "2026-11-18",
+       "2026-11-30",
+       0
+      ],
+      [
+       24,
+       "2026-11-09",
+       "2026-11-10",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 4TH STREET SE",
+     "lat": 38.827,
+     "lon": -76.999,
+     "r": [
+      [
+       0,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       0,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       1
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       0,
+       "2026-11-11",
+       "2026-11-11",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of ATLANTIC STREET SE",
+     "lat": 38.831,
+     "lon": -77.006,
+     "r": [
+      [
+       6,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       6,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of 1ST PLACE SW",
+     "lat": 38.831,
+     "lon": -77.01,
+     "r": [
+      [
+       2,
+       "2026-11-17",
+       "2026-11-20",
+       0
+      ],
+      [
+       2,
+       "2026-11-11",
+       "2026-11-12",
+       1
+      ],
+      [
+       2,
+       "2026-11-10",
+       "2026-11-12",
+       0
+      ],
+      [
+       2,
+       "2026-11-06",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 4TH STREET SE",
+     "lat": 38.829,
+     "lon": -77.0,
+     "r": [
+      [
+       32,
+       "2026-11-17",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "800 block of BARNABY STREET SE",
+     "lat": 38.831,
+     "lon": -76.993,
+     "r": [
+      [
+       16,
+       "2026-11-17",
+       "2026-11-18",
+       0
+      ],
+      [
+       2,
+       "2026-11-10",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of BARNABY STREET SE",
+     "lat": 38.829,
+     "lon": -76.995,
+     "r": [
+      [
+       16,
+       "2026-11-17",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3800 block of SOUTH CAPITOL STREET SE",
+     "lat": 38.835,
+     "lon": -77.008,
+     "r": [
+      [
+       16,
+       "2026-11-17",
+       "2026-11-18",
+       0
+      ],
+      [
+       16,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ],
+      [
+       18,
+       "2026-11-06",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "700 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -76.994,
+     "r": [
+      [
+       6,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4100 block of LIVINGSTON ROAD SE",
+     "lat": 38.828,
+     "lon": -77.003,
+     "r": [
+      [
+       6,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "500 block of CHESAPEAKE STREET SE",
+     "lat": 38.829,
+     "lon": -76.999,
+     "r": [
+      [
+       6,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       2,
+       "2026-11-04",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "DANBURY STREET SW AND MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.828,
+     "lon": -77.013,
+     "r": [
+      [
+       35,
+       "2026-11-16",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "100 block of CHESAPEAKE STREET SW",
+     "lat": 38.828,
+     "lon": -77.012,
+     "r": [
+      [
+       35,
+       "2026-11-16",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.831,
+     "lon": -77.01,
+     "r": [
+      [
+       19,
+       "2026-11-16",
+       "2026-11-17",
+       0
+      ],
+      [
+       2,
+       "2026-11-04",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of 2ND STREET SW",
+     "lat": 38.832,
+     "lon": -77.012,
+     "r": [
+      [
+       36,
+       "2026-11-16",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of LIVINGSTON ROAD SE",
+     "lat": 38.828,
+     "lon": -77.003,
+     "r": [
+      [
+       19,
+       "2026-11-16",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of CHESAPEAKE STREET SE",
+     "lat": 38.829,
+     "lon": -76.993,
+     "r": [
+      [
+       3,
+       "2026-11-16",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 1ST STREET SE",
+     "lat": 38.832,
+     "lon": -77.006,
+     "r": [
+      [
+       11,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of 1ST STREET SW",
+     "lat": 38.833,
+     "lon": -77.01,
+     "r": [
+      [
+       2,
+       "2026-11-15",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "MARTIN LUTHER KING JR AVENUE SE AND SOUTH CAPITOL STREET",
+     "lat": 38.836,
+     "lon": -77.008,
+     "r": [
+      [
+       0,
+       "2026-11-15",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of BRANDYWINE STREET SW",
+     "lat": 38.829,
+     "lon": -77.011,
+     "r": [
+      [
+       2,
+       "2026-11-14",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "400 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -76.999,
+     "r": [
+      [
+       9,
+       "2026-11-13",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4400 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.826,
+     "lon": -77.012,
+     "r": [
+      [
+       19,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ],
+      [
+       29,
+       "2026-11-10",
+       "2026-12-02",
+       0
+      ],
+      [
+       17,
+       "2026-11-09",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "400 block of CONDON TERRACE SE",
+     "lat": 38.831,
+     "lon": -77.0,
+     "r": [
+      [
+       16,
+       "2026-11-13",
+       "2026-11-17",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "300 block of LIVINGSTON TERRACE SE",
+     "lat": 38.826,
+     "lon": -77.002,
+     "r": [
+      [
+       37,
+       "2026-11-13",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of SOUTHERN AVENUE SE",
+     "lat": 38.828,
+     "lon": -76.994,
+     "r": [
+      [
+       37,
+       "2026-11-13",
+       "2026-11-20",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of 3RD STREET SE",
+     "lat": 38.83,
+     "lon": -77.003,
+     "r": [
+      [
+       6,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4000 block of 6TH STREET SE",
+     "lat": 38.83,
+     "lon": -76.998,
+     "r": [
+      [
+       37,
+       "2026-11-12",
+       "2026-11-19",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4400 block of BARNABY ROAD SE",
+     "lat": 38.825,
+     "lon": -76.997,
+     "r": [
+      [
+       38,
+       "2026-11-12",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "100 block of GALVESTON STREET SW",
+     "lat": 38.822,
+     "lon": -77.009,
+     "r": [
+      [
+       37,
+       "2026-11-12",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 6TH STREET SE",
+     "lat": 38.826,
+     "lon": -76.999,
+     "r": [
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ],
+      [
+       6,
+       "2026-11-06",
+       "2026-11-06",
+       0
+      ],
+      [
+       6,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.833,
+     "lon": -77.009,
+     "r": [
+      [
+       3,
+       "2026-11-12",
+       "2026-11-16",
+       0
+      ],
+      [
+       31,
+       "2026-11-10",
+       "2026-11-23",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3800 block of 1ST STREET SE",
+     "lat": 38.834,
+     "lon": -77.006,
+     "r": [
+      [
+       39,
+       "2026-11-12",
+       null,
+       1
+      ],
+      [
+       38,
+       "2026-11-12",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "600 block of ATLANTIC STREET SE",
+     "lat": 38.831,
+     "lon": -76.998,
+     "r": [
+      [
+       29,
+       "2026-11-12",
+       "2026-12-02",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of DANBURY STREET SW",
+     "lat": 38.828,
+     "lon": -77.009,
+     "r": [
+      [
+       0,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of HALLEY TERRACE SE",
+     "lat": 38.827,
+     "lon": -77.006,
+     "r": [
+      [
+       6,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-11",
+       "2026-11-11",
+       0
+      ],
+      [
+       6,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ],
+      [
+       6,
+       "2026-11-09",
+       "2026-11-09",
+       0
+      ],
+      [
+       6,
+       "2026-11-09",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "8TH STREET SE AND ATLANTIC STREET SE",
+     "lat": 38.831,
+     "lon": -76.995,
+     "r": [
+      [
+       40,
+       "2026-11-12",
+       "2026-11-13",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 4TH STREET SE",
+     "lat": 38.826,
+     "lon": -77.0,
+     "r": [
+      [
+       9,
+       "2026-11-12",
+       "2026-11-16",
+       0
+      ],
+      [
+       9,
+       "2026-11-12",
+       "2026-11-24",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4400 block of 3RD STREET SE",
+     "lat": 38.825,
+     "lon": -77.001,
+     "r": [
+      [
+       9,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4500 block of 3RD STREET SE",
+     "lat": 38.825,
+     "lon": -77.002,
+     "r": [
+      [
+       9,
+       "2026-11-11",
+       "2026-11-12",
+       0
+      ],
+      [
+       6,
+       "2026-11-05",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of CHESAPEAKE STREET SW",
+     "lat": 38.829,
+     "lon": -77.01,
+     "r": [
+      [
+       2,
+       "2026-11-11",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4100 block of LIVINGSTON ROAD SE",
+     "lat": 38.829,
+     "lon": -77.003,
+     "r": [
+      [
+       6,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ],
+      [
+       42,
+       "2026-11-05",
+       "2026-11-13",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of ELMIRA STREET SE",
+     "lat": 38.826,
+     "lon": -76.998,
+     "r": [
+      [
+       6,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ],
+      [
+       22,
+       "2026-11-05",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of FORRESTER STREET SW",
+     "lat": 38.825,
+     "lon": -77.012,
+     "r": [
+      [
+       2,
+       "2026-11-10",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 4TH STREET SE",
+     "lat": 38.827,
+     "lon": -77.0,
+     "r": [
+      [
+       0,
+       "2026-11-10",
+       "2026-11-11",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of IVANHOE STREET SW",
+     "lat": 38.821,
+     "lon": -77.01,
+     "r": [
+      [
+       6,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3900 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.832,
+     "lon": -77.009,
+     "r": [
+      [
+       16,
+       "2026-11-10",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of ATLANTIC STREET SW",
+     "lat": 38.831,
+     "lon": -77.009,
+     "r": [
+      [
+       0,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ],
+      [
+       0,
+       "2026-11-04",
+       "2026-11-04",
+       1
+      ],
+      [
+       0,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3600 block of BROTHERS PLACE SE",
+     "lat": 38.84,
+     "lon": -77.006,
+     "r": [
+      [
+       3,
+       "2026-11-10",
+       "2026-11-12",
+       0
+      ],
+      [
+       2,
+       "2026-11-06",
+       "2026-11-09",
+       0
+      ],
+      [
+       3,
+       "2026-11-04",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4600 block of 6TH STREET SE",
+     "lat": 38.823,
+     "lon": -76.999,
+     "r": [
+      [
+       6,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "600 block of ATLANTIC STREET SE",
+     "lat": 38.831,
+     "lon": -76.997,
+     "r": [
+      [
+       0,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ],
+      [
+       11,
+       "2026-11-06",
+       "2026-11-10",
+       0
+      ],
+      [
+       11,
+       "2026-11-04",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of 6TH STREET SE",
+     "lat": 38.827,
+     "lon": -76.999,
+     "r": [
+      [
+       2,
+       "2026-11-09",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4100 block of 2ND STREET SW",
+     "lat": 38.83,
+     "lon": -77.013,
+     "r": [
+      [
+       0,
+       "2026-11-09",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "SOUTH CAPITOL STREET AND OVERLOOK AVENUE SW",
+     "lat": 38.84,
+     "lon": -77.009,
+     "r": [
+      [
+       11,
+       "2026-11-08",
+       "2026-11-13",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of CHESAPEAKE STREET SW",
+     "lat": 38.828,
+     "lon": -77.011,
+     "r": [
+      [
+       12,
+       "2026-11-07",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of DARRINGTON STREET SW",
+     "lat": 38.827,
+     "lon": -77.011,
+     "r": [
+      [
+       7,
+       "2026-11-06",
+       "2026-11-18",
+       0
+      ],
+      [
+       2,
+       "2026-11-06",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "400 block of BRANDYWINE STREET SE",
+     "lat": 38.83,
+     "lon": -77.0,
+     "r": [
+      [
+       2,
+       "2026-11-05",
+       "2026-11-09",
+       0
+      ],
+      [
+       9,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of 3RD STREET SE",
+     "lat": 38.827,
+     "lon": -77.003,
+     "r": [
+      [
+       6,
+       "2026-11-05",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3700 block of MARTIN LUTHER KING JR AVENUE SE",
+     "lat": 38.837,
+     "lon": -77.007,
+     "r": [
+      [
+       3,
+       "2026-11-05",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of ATLANTIC STREET SW",
+     "lat": 38.832,
+     "lon": -77.008,
+     "r": [
+      [
+       11,
+       "2026-11-05",
+       "2026-11-06",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of MONTERIA COURT SE",
+     "lat": 38.83,
+     "lon": -76.991,
+     "r": [
+      [
+       10,
+       "2026-11-05",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of SOUTHERN AVENUE SE",
+     "lat": 38.828,
+     "lon": -76.993,
+     "r": [
+      [
+       6,
+       "2026-11-05",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of MARTIN LUTHER KING JR AVENUE SW",
+     "lat": 38.826,
+     "lon": -77.012,
+     "r": [
+      [
+       2,
+       "2026-11-05",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "100 block of DARRINGTON STREET SW",
+     "lat": 38.827,
+     "lon": -77.01,
+     "r": [
+      [
+       24,
+       "2026-11-04",
+       "2026-11-05",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of 3RD STREET SE",
+     "lat": 38.828,
+     "lon": -77.003,
+     "r": [
+      [
+       6,
+       "2026-11-04",
+       "2026-11-04",
+       0
+      ],
+      [
+       6,
+       "2026-11-04",
+       "2026-11-04",
        0
       ]
      ]
@@ -12811,7 +12947,7 @@
      "lon": -77.001,
      "r": [
       [
-       10,
+       15,
        "2026-11-04",
        "2026-11-05",
        0
@@ -12824,7 +12960,7 @@
      "lon": -77.002,
      "r": [
       [
-       12,
+       9,
        "2026-11-04",
        "2026-11-04",
        0
@@ -12837,7 +12973,7 @@
      "lon": -76.997,
      "r": [
       [
-       11,
+       16,
        "2026-11-04",
        "2026-11-06",
        0
@@ -12850,35 +12986,9 @@
      "lon": -77.009,
      "r": [
       [
-       1,
+       2,
        "2026-11-04",
        "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of GALVESTON PLACE SW",
-     "lat": 38.824,
-     "lon": -77.01,
-     "r": [
-      [
-       13,
-       "2026-11-03",
-       "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of DANBURY STREET SW",
-     "lat": 38.828,
-     "lon": -77.008,
-     "r": [
-      [
-       38,
-       "2026-11-03",
-       "2026-11-04",
        0
       ]
      ]
@@ -12887,13 +12997,13 @@
   }
  },
  "crime": {
-  "total": 27,
-  "previous_total": 38,
+  "total": 29,
+  "previous_total": 37,
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
-    "count": 8,
-    "previous": 9
+    "count": 9,
+    "previous": 10
    },
    {
     "offense": "ASSAULT W/DANGEROUS WEAPON",
@@ -12901,9 +13011,9 @@
     "previous": 6
    },
    {
-    "offense": "MOTOR VEHICLE THEFT",
-    "count": 3,
-    "previous": 3
+    "offense": "THEFT F/AUTO",
+    "count": 4,
+    "previous": 12
    },
    {
     "offense": "ROBBERY",
@@ -12911,14 +13021,14 @@
     "previous": 2
    },
    {
-    "offense": "THEFT F/AUTO",
+    "offense": "MOTOR VEHICLE THEFT",
     "count": 3,
-    "previous": 13
+    "previous": 3
    },
    {
     "offense": "BURGLARY",
     "count": 2,
-    "previous": 4
+    "previous": 3
    },
    {
     "offense": "SEX ABUSE",
@@ -12980,7 +13090,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-03T07:49:23Z",
+  "generated_at": "2026-12-04T07:40:11Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -12995,7 +13105,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Bellevue through OTR assessment sub-areas Congress Heights A and C in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Bellevue boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-03): 64% of the 2,419 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 79% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Bellevue through OTR assessment sub-areas Congress Heights A and C in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Bellevue boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-04): 64% of the 2,419 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 79% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -13012,7 +13122,7 @@
    "area_parcels": 2419,
    "area_share_inside": 0.64,
    "boundary_share_in_area": 0.791,
-   "measured": "2026-12-03"
+   "measured": "2026-12-04"
   },
   "primary": "house",
   "house": {
@@ -13158,7 +13268,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-03T07:49:23Z",
+  "generated_at": "2026-12-04T07:40:11Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -13178,11 +13288,11 @@
    }
   ],
   "curb": {
-   "active_this_week": 45,
+   "active_this_week": 43,
    "starting_next_7d": 11,
-   "reserved_ft": 5214,
+   "reserved_ft": 4796,
    "long_running_90d": 20,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-03: newest permit issued 2026-12-02, newest record update 2026-12-02, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-04: newest permit issued 2026-12-03, newest record update 2026-12-03, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -13190,7 +13300,7 @@
     },
     {
      "type": "Lead pipe replacement",
-     "count": 5
+     "count": 3
     },
     {
      "type": "Utility & DDOT work",
@@ -13370,13 +13480,13 @@
     "type": "Bulk Collection",
     "median_days": 6.67,
     "city_median_days": 6.91,
-    "closed_n": 831
+    "closed_n": 826
    },
    {
     "type": "Parking Enforcement",
     "median_days": 0.04,
     "city_median_days": 0.05,
-    "closed_n": 636
+    "closed_n": 635
    },
    {
     "type": "DC Government Information",
@@ -13392,33 +13502,33 @@
    },
    {
     "type": "Sanitation Enforcement",
-    "median_days": 1.83,
-    "city_median_days": 1.11,
-    "closed_n": 226
+    "median_days": 1.84,
+    "city_median_days": 1.1,
+    "closed_n": 228
    },
    {
     "type": "DOEE - LIHEAP",
     "median_days": 0.0,
     "city_median_days": 0.0,
-    "closed_n": 218
+    "closed_n": 223
    },
    {
     "type": "Illegal Dumping",
     "median_days": 3.93,
-    "city_median_days": 3.9,
+    "city_median_days": 3.89,
     "closed_n": 206
    },
    {
     "type": "Abandoned Vehicle - On Public Property",
     "median_days": 2.99,
     "city_median_days": 2.99,
-    "closed_n": 205
+    "closed_n": 206
    }
   ],
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-03T07:49:23Z",
+  "generated_at": "2026-12-04T07:40:11Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -13541,7 +13651,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-03T07:49:23Z",
+  "generated_at": "2026-12-04T07:40:11Z",
   "archive_days": 180,
   "sources": [
    {
@@ -13746,8 +13856,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-03T07:49:23Z",
-  "today": "2026-12-03",
+  "generated_at": "2026-12-04T07:40:11Z",
+  "today": "2026-12-04",
   "days_ahead": 30,
   "sources": [
    {
@@ -13802,7 +13912,7 @@
   ]
  },
  "blocks": {
-  "generated_at": "2026-12-03T07:49:23Z",
+  "generated_at": "2026-12-04T07:40:11Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -25962,7 +26072,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_315",
      "middle": "dcps_413",
@@ -26005,7 +26115,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -26048,7 +26158,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -26091,7 +26201,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -26134,7 +26244,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -26177,7 +26287,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -26435,7 +26545,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_249",
      "middle": "dcps_413",
@@ -27123,7 +27233,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -28105,7 +28215,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -28320,7 +28430,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_266",
      "middle": "dcps_413",
@@ -28578,7 +28688,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -28707,7 +28817,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -28965,7 +29075,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -29137,7 +29247,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -29223,7 +29333,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -29266,7 +29376,7 @@
     "trash_day": null,
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_249",
      "middle": "dcps_413",
@@ -29309,7 +29419,7 @@
     "trash_day": null,
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -29352,7 +29462,7 @@
     "trash_day": null,
     "recycling_day": null,
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_294",
      "middle": "dcps_413",
@@ -29395,7 +29505,7 @@
     "trash_day": null,
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_249",
      "middle": "dcps_413",
@@ -29880,7 +29990,7 @@
     "trash_day": "Friday",
     "recycling_day": "Friday",
     "leaf_zone": "8C",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_249",
      "middle": "dcps_413",
@@ -30899,7 +31009,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-03T07:49:23Z",
+  "generated_at": "2026-12-04T07:40:11Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
