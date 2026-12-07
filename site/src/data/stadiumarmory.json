@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-06T07:39:25Z",
+ "generated_at": "2026-12-07T07:40:51Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1075,7 +1075,7 @@
  ],
  "requests": {
   "total": 39,
-  "previous_total": 28,
+  "previous_total": 29,
   "by_type": [
    {
     "type": "Parking Enforcement",
@@ -1101,11 +1101,6 @@
     "type": "Illegal Dumping",
     "count": 2,
     "previous": 3
-   },
-   {
-    "type": "DMV - Online Processing Issues",
-    "count": 1,
-    "previous": 0
    },
    {
     "type": "DOB - Illegal Construction",
@@ -1151,10 +1146,25 @@
     "type": "Dead Animal Collection",
     "count": 1,
     "previous": 0
+   },
+   {
+    "type": "Bulk Collection",
+    "count": 1,
+    "previous": 2
    }
   ],
-  "open": 5,
+  "open": 6,
   "recent": [
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2026-12-06T20:21:01Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "1900 block of C STREET SE",
+    "lat": 38.885,
+    "lon": -76.977
+   },
    {
     "type": "Pothole",
     "agency": "DDOT",
@@ -1534,20 +1544,11 @@
     "block": "1900 block of C STREET SE",
     "lat": 38.885,
     "lon": -76.977
-   },
-   {
-    "type": "DMV - Online Processing Issues",
-    "agency": "DMV",
-    "added": "2026-11-06T20:37:51Z",
-    "resolved": "2026-11-18T20:48:18Z",
-    "status": "Closed",
-    "block": "1900 block of C STREET SE",
-    "lat": 38.885,
-    "lon": -76.977
    }
   ],
   "mapped": {
    "types": [
+    "Bulk Collection",
     "Pothole",
     "DOEE - LIHEAP",
     "Dead Animal Collection",
@@ -1561,75 +1562,74 @@
     "DC How Am I Driving?",
     "Residential Parking Permit Violation",
     "Trash Collection - Missed",
-    "DOB - Illegal Construction",
-    "DMV - Online Processing Issues"
+    "DOB - Illegal Construction"
    ],
    "blocks": [
-    {
-     "block": "1700 block of POTOMAC AVENUE SE",
-     "lat": 38.883,
-     "lon": -76.98,
-     "r": [
-      [
-       0,
-       "2026-12-04",
-       null,
-       1
-      ]
-     ]
-    },
     {
      "block": "1900 block of C STREET SE",
      "lat": 38.885,
      "lon": -76.977,
      "r": [
       [
-       1,
+       0,
+       "2026-12-06",
+       null,
+       1
+      ],
+      [
+       2,
        "2026-12-04",
        "2026-12-04",
        0
       ],
       [
-       3,
+       4,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       1,
+       2,
        "2026-11-30",
        "2026-11-30",
        0
       ],
       [
-       1,
+       2,
        "2026-11-25",
        "2026-11-25",
        0
       ],
       [
-       3,
+       4,
        "2026-11-15",
        "2026-11-15",
        0
       ],
       [
-       13,
+       14,
        "2026-11-11",
        "2026-11-24",
        0
       ],
       [
-       3,
+       4,
        "2026-11-11",
        "2026-11-11",
        0
-      ],
+      ]
+     ]
+    },
+    {
+     "block": "1700 block of POTOMAC AVENUE SE",
+     "lat": 38.883,
+     "lon": -76.98,
+     "r": [
       [
-       14,
-       "2026-11-06",
-       "2026-11-18",
-       0
+       1,
+       "2026-12-04",
+       null,
+       1
       ]
      ]
     },
@@ -1639,55 +1639,55 @@
      "lon": -76.973,
      "r": [
       [
-       2,
+       3,
        "2026-12-03",
        "2026-12-05",
        0
       ],
       [
-       3,
+       4,
        "2026-12-03",
        "2026-12-03",
        0
       ],
       [
-       3,
+       4,
        "2026-11-24",
        "2026-11-24",
        0
       ],
       [
-       3,
+       4,
        "2026-11-20",
        "2026-11-20",
        0
       ],
       [
-       3,
+       4,
        "2026-11-18",
        "2026-11-18",
        0
       ],
       [
-       3,
+       4,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       3,
+       4,
        "2026-11-16",
        "2026-11-16",
        0
       ],
       [
-       3,
+       4,
        "2026-11-12",
        "2026-11-12",
        1
       ],
       [
-       3,
+       4,
        "2026-11-12",
        "2026-11-12",
        0
@@ -1700,7 +1700,7 @@
      "lon": -76.968,
      "r": [
       [
-       3,
+       4,
        "2026-12-03",
        "2026-12-04",
        0
@@ -1713,13 +1713,13 @@
      "lon": -76.977,
      "r": [
       [
-       4,
+       5,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       9,
+       10,
        "2026-11-20",
        null,
        1
@@ -1732,7 +1732,7 @@
      "lon": -76.976,
      "r": [
       [
-       3,
+       4,
        "2026-12-02",
        "2026-12-02",
        0
@@ -1745,7 +1745,7 @@
      "lon": -76.976,
      "r": [
       [
-       3,
+       4,
        "2026-12-01",
        "2026-12-01",
        0
@@ -1758,19 +1758,19 @@
      "lon": -76.977,
      "r": [
       [
-       5,
+       6,
        "2026-11-30",
        null,
        1
       ],
       [
-       5,
+       6,
        "2026-11-28",
        "2026-11-28",
        0
       ],
       [
-       5,
+       6,
        "2026-11-28",
        "2026-11-28",
        0
@@ -1783,7 +1783,7 @@
      "lon": -76.976,
      "r": [
       [
-       0,
+       1,
        "2026-11-30",
        "2026-11-30",
        0
@@ -1796,13 +1796,13 @@
      "lon": -76.972,
      "r": [
       [
-       6,
+       7,
        "2026-11-30",
        "2026-11-30",
        0
       ],
       [
-       6,
+       7,
        "2026-11-23",
        "2026-11-24",
        0
@@ -1815,7 +1815,7 @@
      "lon": -76.971,
      "r": [
       [
-       7,
+       8,
        "2026-11-27",
        "2026-11-30",
        0
@@ -1828,7 +1828,7 @@
      "lon": -76.969,
      "r": [
       [
-       8,
+       9,
        "2026-11-23",
        "2026-11-24",
        0
@@ -1841,13 +1841,13 @@
      "lon": -76.977,
      "r": [
       [
-       3,
+       4,
        "2026-11-23",
        "2026-11-23",
        0
       ],
       [
-       3,
+       4,
        "2026-11-20",
        "2026-11-20",
        0
@@ -1860,7 +1860,7 @@
      "lon": -76.981,
      "r": [
       [
-       10,
+       11,
        "2026-11-19",
        null,
        1
@@ -1873,13 +1873,13 @@
      "lon": -76.977,
      "r": [
       [
-       5,
+       6,
        "2026-11-18",
        "2026-11-19",
        0
       ],
       [
-       5,
+       6,
        "2026-11-18",
        "2026-11-19",
        0
@@ -1892,7 +1892,7 @@
      "lon": -76.981,
      "r": [
       [
-       0,
+       1,
        "2026-11-18",
        "2026-11-23",
        0
@@ -1905,13 +1905,13 @@
      "lon": -76.978,
      "r": [
       [
-       11,
+       12,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       12,
+       13,
        "2026-11-16",
        "2026-11-17",
        0
@@ -1922,8 +1922,8 @@
   }
  },
  "crime": {
-  "total": 6,
-  "previous_total": 6,
+  "total": 7,
+  "previous_total": 5,
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
@@ -1933,7 +1933,12 @@
    {
     "offense": "ASSAULT W/DANGEROUS WEAPON",
     "count": 2,
-    "previous": 3
+    "previous": 2
+   },
+   {
+    "offense": "MOTOR VEHICLE THEFT",
+    "count": 1,
+    "previous": 0
    },
    {
     "offense": "THEFT F/AUTO",
@@ -1941,12 +1946,12 @@
     "previous": 0
    },
    {
-    "offense": "HOMICIDE",
+    "offense": "BURGLARY",
     "count": 0,
     "previous": 1
    },
    {
-    "offense": "BURGLARY",
+    "offense": "HOMICIDE",
     "count": 0,
     "previous": 1
    }
@@ -1981,7 +1986,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -1996,7 +2001,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-06): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-07): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -2013,7 +2018,7 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-06"
+   "measured": "2026-12-07"
   },
   "primary": "house",
   "house": {
@@ -2213,7 +2218,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2233,15 +2238,15 @@
    }
   ],
   "curb": {
-   "active_this_week": 12,
+   "active_this_week": 11,
    "starting_next_7d": 2,
    "reserved_ft": 1012,
    "long_running_90d": 5,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-06: newest permit issued 2026-12-06, newest record update 2026-12-06, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-07: newest permit issued 2026-12-07, newest record update 2026-12-07, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
-     "count": 7
+     "count": 6
     },
     {
      "type": "Lead pipe replacement",
@@ -2369,7 +2374,7 @@
    {
     "type": "Pothole",
     "median_days": 6.06,
-    "city_median_days": 3.57,
+    "city_median_days": 3.58,
     "closed_n": 26
    },
    {
@@ -2400,7 +2405,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2484,7 +2489,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "archive_days": 180,
   "sources": [
    {
@@ -2947,8 +2952,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-06T07:39:25Z",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T07:40:51Z",
+  "today": "2026-12-07",
   "days_ahead": 30,
   "sources": [
    {
@@ -2983,29 +2988,20 @@
   ],
   "events": [
    {
-    "title": "Holiday Market Pet Portraits",
-    "date": "2026-12-06",
-    "time": "10 AM to 3:50 PM",
-    "place": "Historic Congressional Cemetery, 1801 E Street, Southeast",
-    "url": "https://congressionalcemetery.org/event/holiday-market-pet-portraits/",
-    "source": "Historic Congressional Cemetery",
-    "kind": "community"
-   },
-   {
-    "title": "HCC Holiday Market",
-    "date": "2026-12-06",
-    "time": "10 AM to 4 PM",
-    "place": null,
-    "url": "https://congressionalcemetery.org/event/hcc-holiday-market-3/",
-    "source": "Historic Congressional Cemetery",
-    "kind": "community"
-   },
-   {
     "title": "Wreaths Across America Wreath Laying",
     "date": "2026-12-19",
     "time": "11 AM to 12:30 PM",
     "place": "Historic Congressional Cemetery, 1801 E Street, Southeast",
     "url": "https://congressionalcemetery.org/event/wreaths-across-america-wreath-laying-4/",
+    "source": "Historic Congressional Cemetery",
+    "kind": "community"
+   },
+   {
+    "title": "Tombs and Tomes Book Club January (In Person)",
+    "date": "2027-01-05",
+    "time": "6:30 PM to 8 PM",
+    "place": "Historic Congressional Cemetery Chapel, 1801 E Street, Southeast",
+    "url": "https://congressionalcemetery.org/event/tombs-and-tomes-book-club-november-in-person-4/",
     "source": "Historic Congressional Cemetery",
     "kind": "community"
    }
@@ -3037,7 +3033,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -14541,7 +14537,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",

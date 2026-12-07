@@ -1,7 +1,7 @@
 {
  "slug": "woodleypark",
  "name": "Woodley Park",
- "generated_at": "2026-12-06T07:39:25Z",
+ "generated_at": "2026-12-07T07:40:51Z",
  "boundary": {
   "source": "ANC single-member districts 3C01, 3C02, 3C03 and 3C07, around the Woodley Park Metro and the National Zoo (Open Data DC). DC's WOODLEY PARK planning area also takes in much of Cleveland Park, which has its own site.",
   "rings": [
@@ -11594,23 +11594,23 @@
   }
  ],
  "requests": {
-  "total": 216,
-  "previous_total": 246,
+  "total": 213,
+  "previous_total": 241,
   "by_type": [
    {
     "type": "Parking Enforcement",
     "count": 39,
-    "previous": 42
+    "previous": 41
    },
    {
     "type": "Scheduled Yard Waste",
-    "count": 34,
-    "previous": 36
+    "count": 33,
+    "previous": 33
    },
    {
     "type": "Bulk Collection",
     "count": 27,
-    "previous": 27
+    "previous": 28
    },
    {
     "type": "Trash Collection - Missed",
@@ -11630,7 +11630,7 @@
    {
     "type": "DMV - Vehicle Registration Issues",
     "count": 8,
-    "previous": 3
+    "previous": 2
    },
    {
     "type": "Illegal Dumping",
@@ -11643,14 +11643,14 @@
     "previous": 6
    },
    {
+    "type": "Recycling Cart Delivery",
+    "count": 5,
+    "previous": 1
+   },
+   {
     "type": "Supercan - Delivery",
     "count": 4,
     "previous": 4
-   },
-   {
-    "type": "Recycling Cart Delivery",
-    "count": 4,
-    "previous": 1
    },
    {
     "type": "Trash Cart - Delivery",
@@ -11660,7 +11660,7 @@
    {
     "type": "Residential Parking Permit Violation",
     "count": 4,
-    "previous": 9
+    "previous": 8
    },
    {
     "type": "Tree Inspection",
@@ -11668,14 +11668,9 @@
     "previous": 5
    },
    {
-    "type": "Dockless Vehicle Parking Complaint",
-    "count": 3,
-    "previous": 9
-   },
-   {
     "type": "DMV - Drivers License/ID Issues",
     "count": 3,
-    "previous": 4
+    "previous": 3
    },
    {
     "type": "Trash Cart Repair",
@@ -11690,12 +11685,12 @@
    {
     "type": "DC Health Rodent & Vector Control",
     "count": 3,
-    "previous": 5
+    "previous": 4
    },
    {
-    "type": "DOEE - LIHEAP",
+    "type": "Dockless Vehicle Parking Complaint",
     "count": 2,
-    "previous": 5
+    "previous": 10
    },
    {
     "type": "Pothole",
@@ -11733,14 +11728,9 @@
     "previous": 3
    },
    {
-    "type": "DOB - Illegal Construction",
-    "count": 1,
-    "previous": 0
-   },
-   {
     "type": "Graffiti Removal",
     "count": 1,
-    "previous": 4
+    "previous": 3
    },
    {
     "type": "DMV - Vehicle Inspection Issues",
@@ -11778,6 +11768,11 @@
     "previous": 0
    },
    {
+    "type": "DOEE - LIHEAP",
+    "count": 1,
+    "previous": 6
+   },
+   {
     "type": "DMV - Driver and Vehicle Services Refund",
     "count": 1,
     "previous": 0
@@ -11808,14 +11803,34 @@
     "previous": 2
    }
   ],
-  "open": 63,
+  "open": 64,
   "recent": [
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2026-12-06T21:55:49Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "2500 block of WOODLEY ROAD NW",
+    "lat": 38.925,
+    "lon": -77.052
+   },
+   {
+    "type": "Recycling Cart Delivery",
+    "agency": "DPW",
+    "added": "2026-12-06T20:59:21Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "2700 block of WOODLEY PLACE NW",
+    "lat": 38.926,
+    "lon": -77.052
+   },
    {
     "type": "Public Space Litter Can-Collection",
     "agency": "DPW",
     "added": "2026-12-05T23:56:35Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-06T08:42:01Z",
+    "status": "Closed",
     "block": "2900 block of CLEVELAND AVENUE NW",
     "lat": 38.924,
     "lon": -77.058
@@ -12289,33 +12304,14 @@
     "block": "2900 block of 29TH STREET NW",
     "lat": 38.929,
     "lon": -77.058
-   },
-   {
-    "type": "Residential Parking Permit Violation",
-    "agency": "DPW",
-    "added": "2026-12-01T14:22:40Z",
-    "resolved": "2026-12-01T15:27:03Z",
-    "status": "Closed",
-    "block": "2800 block of 27TH STREET NW",
-    "lat": 38.927,
-    "lon": -77.056
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-01T13:18:01Z",
-    "resolved": "2026-12-01T13:34:15Z",
-    "status": "Closed",
-    "block": "2800 block of 27TH STREET NW",
-    "lat": 38.927,
-    "lon": -77.056
    }
   ],
   "mapped": {
    "types": [
+    "Bulk Collection",
+    "Recycling Cart Delivery",
     "Public Space Litter Can-Collection",
     "Parking Enforcement",
-    "Bulk Collection",
     "Scheduled Yard Waste",
     "Leaf  Collection Missed",
     "Roadway Repair",
@@ -12343,7 +12339,6 @@
     "DMV - Driver and Vehicle Services Refund",
     "Dockless Vehicle Parking Complaint",
     "DC Health Rodent & Vector Control",
-    "Recycling Cart Delivery",
     "DMV - Forms, Applications, and Manuals Request",
     "Public Space Litter Can Repair",
     "Sanitation Enforcement",
@@ -12353,23 +12348,78 @@
     "Pothole",
     "Supercan - Repair",
     "DMV - Vehicle Inspection Issues",
-    "Graffiti Removal",
-    "DOB - Illegal Construction"
+    "Graffiti Removal"
    ],
    "blocks": [
+    {
+     "block": "2500 block of WOODLEY ROAD NW",
+     "lat": 38.925,
+     "lon": -77.052,
+     "r": [
+      [
+       0,
+       "2026-12-06",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "2700 block of WOODLEY PLACE NW",
+     "lat": 38.926,
+     "lon": -77.052,
+     "r": [
+      [
+       1,
+       "2026-12-06",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-11-30",
+       null,
+       1
+      ],
+      [
+       18,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       5,
+       "2026-11-14",
+       "2026-11-14",
+       0
+      ],
+      [
+       3,
+       "2026-11-14",
+       "2026-11-14",
+       0
+      ],
+      [
+       0,
+       "2026-11-09",
+       "2026-11-12",
+       0
+      ]
+     ]
+    },
     {
      "block": "2900 block of CLEVELAND AVENUE NW",
      "lat": 38.924,
      "lon": -77.058,
      "r": [
       [
-       0,
+       2,
        "2026-12-05",
-       null,
-       1
+       "2026-12-06",
+       0
       ],
       [
-       3,
+       4,
        "2026-12-04",
        null,
        1
@@ -12382,37 +12432,37 @@
      "lon": -77.05,
      "r": [
       [
-       1,
+       3,
        "2026-12-05",
        "2026-12-06",
        1
       ],
       [
-       1,
+       3,
        "2026-12-05",
        "2026-12-06",
        1
       ],
       [
-       1,
+       3,
        "2026-12-05",
        "2026-12-06",
        0
       ],
       [
-       18,
+       19,
        "2026-11-28",
        "2026-11-28",
        0
       ],
       [
-       1,
+       3,
        "2026-11-16",
        "2026-11-16",
        0
       ],
       [
-       1,
+       3,
        "2026-11-13",
        "2026-11-13",
        0
@@ -12425,31 +12475,31 @@
      "lon": -77.054,
      "r": [
       [
-       1,
+       3,
        "2026-12-05",
        "2026-12-05",
        0
       ],
       [
-       1,
+       3,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       16,
+       17,
        "2026-12-03",
        null,
        1
       ],
       [
-       1,
+       3,
        "2026-11-28",
        "2026-11-28",
        0
       ],
       [
-       26,
+       27,
        "2026-11-24",
        "2026-11-24",
        0
@@ -12462,19 +12512,19 @@
      "lon": -77.057,
      "r": [
       [
-       2,
+       0,
        "2026-12-05",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-12-03",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-18",
        null,
        1
@@ -12487,37 +12537,37 @@
      "lon": -77.059,
      "r": [
       [
-       3,
+       4,
        "2026-12-05",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-24",
        null,
        1
       ],
       [
-       28,
+       29,
        "2026-11-23",
        "2026-11-23",
-       0
-      ],
-      [
-       1,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ],
-      [
-       18,
-       "2026-11-17",
-       "2026-11-17",
        0
       ],
       [
        3,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       19,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       4,
        "2026-11-17",
        null,
        1
@@ -12530,19 +12580,19 @@
      "lon": -77.057,
      "r": [
       [
-       4,
+       5,
        "2026-12-05",
        null,
        1
       ],
       [
-       2,
+       0,
        "2026-11-28",
        "2026-12-02",
        0
       ],
       [
-       18,
+       19,
        "2026-11-16",
        "2026-11-16",
        0
@@ -12555,7 +12605,7 @@
      "lon": -77.055,
      "r": [
       [
-       5,
+       6,
        "2026-12-05",
        null,
        1
@@ -12567,7 +12617,7 @@
        0
       ],
       [
-       6,
+       7,
        "2026-11-13",
        "2026-11-23",
        0
@@ -12580,7 +12630,7 @@
      "lon": -77.06,
      "r": [
       [
-       6,
+       7,
        "2026-12-05",
        "2026-12-05",
        0
@@ -12593,25 +12643,25 @@
      "lon": -77.052,
      "r": [
       [
-       3,
+       4,
        "2026-12-04",
        null,
        1
       ],
       [
-       2,
+       0,
        "2026-12-04",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-20",
        null,
        1
       ],
       [
-       12,
+       13,
        "2026-11-13",
        "2026-11-14",
        0
@@ -12624,7 +12674,7 @@
      "lon": -77.062,
      "r": [
       [
-       7,
+       8,
        "2026-12-04",
        "2026-12-04",
        0
@@ -12637,13 +12687,13 @@
      "lon": -77.051,
      "r": [
       [
-       8,
+       9,
        "2026-12-04",
        null,
        1
       ],
       [
-       8,
+       9,
        "2026-12-04",
        null,
        1
@@ -12656,19 +12706,19 @@
      "lon": -77.052,
      "r": [
       [
-       8,
+       9,
        "2026-12-04",
        null,
        1
       ],
       [
-       9,
+       10,
        "2026-12-04",
        "2026-12-04",
        0
       ],
       [
-       8,
+       9,
        "2026-11-13",
        "2026-11-13",
        0
@@ -12681,13 +12731,13 @@
      "lon": -77.061,
      "r": [
       [
-       2,
+       0,
        "2026-12-04",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-15",
        "2026-12-01",
        0
@@ -12700,43 +12750,43 @@
      "lon": -77.066,
      "r": [
       [
-       10,
-       "2026-12-04",
-       null,
-       1
-      ],
-      [
-       2,
-       "2026-12-04",
-       null,
-       1
-      ],
-      [
        11,
        "2026-12-04",
        null,
        1
       ],
       [
-       11,
+       0,
+       "2026-12-04",
+       null,
+       1
+      ],
+      [
+       12,
+       "2026-12-04",
+       null,
+       1
+      ],
+      [
+       12,
        "2026-11-20",
        "2026-11-24",
        0
       ],
       [
-       2,
+       0,
        "2026-11-13",
        "2026-11-18",
        0
       ],
       [
-       12,
+       13,
        "2026-11-13",
        "2026-11-14",
        0
       ],
       [
-       11,
+       12,
        "2026-11-13",
        "2026-11-14",
        0
@@ -12749,25 +12799,25 @@
      "lon": -77.066,
      "r": [
       [
-       11,
+       12,
        "2026-12-04",
        null,
        1
       ],
       [
-       11,
+       12,
        "2026-11-20",
        "2026-11-24",
        0
       ],
       [
-       11,
+       12,
        "2026-11-13",
        "2026-11-14",
        0
       ],
       [
-       12,
+       13,
        "2026-11-13",
        "2026-11-14",
        0
@@ -12780,7 +12830,7 @@
      "lon": -77.057,
      "r": [
       [
-       1,
+       3,
        "2026-12-04",
        "2026-12-04",
        0
@@ -12793,31 +12843,31 @@
      "lon": -77.058,
      "r": [
       [
-       12,
+       13,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       12,
+       13,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       24,
+       25,
        "2026-11-27",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-20",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-07",
        "2026-11-17",
        0
@@ -12830,13 +12880,13 @@
      "lon": -77.057,
      "r": [
       [
-       10,
+       11,
        "2026-12-03",
        null,
        1
       ],
       [
-       17,
+       18,
        "2026-11-27",
        "2026-11-27",
        0
@@ -12849,7 +12899,7 @@
      "lon": -77.059,
      "r": [
       [
-       13,
+       14,
        "2026-12-03",
        null,
        1
@@ -12862,31 +12912,31 @@
      "lon": -77.056,
      "r": [
       [
-       14,
+       15,
        "2026-12-03",
        null,
        1
       ],
       [
-       9,
+       10,
        "2026-12-01",
        "2026-12-01",
        0
       ],
       [
-       1,
+       3,
        "2026-11-27",
        "2026-11-27",
        0
       ],
       [
-       5,
+       6,
        "2026-11-25",
        null,
        1
       ],
       [
-       7,
+       8,
        "2026-11-12",
        "2026-11-19",
        0
@@ -12899,13 +12949,13 @@
      "lon": -77.062,
      "r": [
       [
-       12,
+       13,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       2,
+       0,
        "2026-11-08",
        "2026-11-12",
        0
@@ -12918,31 +12968,31 @@
      "lon": -77.052,
      "r": [
       [
-       3,
+       4,
        "2026-12-03",
        null,
        1
       ],
       [
-       11,
+       12,
        "2026-11-27",
        "2026-11-28",
        0
       ],
       [
-       1,
+       3,
        "2026-11-22",
        "2026-11-22",
        1
       ],
       [
-       1,
+       3,
        "2026-11-22",
        "2026-11-22",
        0
       ],
       [
-       15,
+       16,
        "2026-11-13",
        null,
        1
@@ -12955,7 +13005,7 @@
      "lon": -77.063,
      "r": [
       [
-       14,
+       15,
        "2026-12-03",
        "2026-12-04",
        0
@@ -12968,16 +13018,10 @@
      "lon": -77.06,
      "r": [
       [
-       15,
+       16,
        "2026-12-03",
        null,
        1
-      ],
-      [
-       2,
-       "2026-11-06",
-       "2026-11-12",
-       0
       ]
      ]
     },
@@ -12987,43 +13031,43 @@
      "lon": -77.051,
      "r": [
       [
-       2,
+       0,
        "2026-12-02",
        null,
        1
       ],
       [
-       2,
+       0,
        "2026-11-29",
        "2026-12-02",
        0
       ],
       [
-       2,
+       0,
        "2026-11-15",
        "2026-11-18",
        0
       ],
       [
-       1,
+       3,
        "2026-11-14",
        "2026-11-14",
        0
       ],
       [
-       1,
+       3,
        "2026-11-14",
        "2026-11-14",
        0
       ],
       [
-       2,
+       0,
        "2026-11-12",
        "2026-11-18",
        0
       ],
       [
-       19,
+       20,
        "2026-11-11",
        "2026-11-12",
        0
@@ -13036,37 +13080,37 @@
      "lon": -77.055,
      "r": [
       [
-       1,
+       3,
        "2026-12-02",
        "2026-12-02",
        0
       ],
       [
-       7,
+       8,
        "2026-11-30",
        "2026-12-01",
        0
       ],
       [
-       1,
+       3,
        "2026-11-21",
        "2026-11-21",
        0
       ],
       [
-       1,
+       3,
        "2026-11-21",
        "2026-11-21",
        0
       ],
       [
-       7,
+       8,
        "2026-11-13",
        "2026-11-20",
        0
       ],
       [
-       1,
+       3,
        "2026-11-07",
        "2026-11-07",
        0
@@ -13079,31 +13123,19 @@
      "lon": -77.056,
      "r": [
       [
-       1,
+       3,
        "2026-12-02",
        "2026-12-02",
        0
       ],
       [
-       1,
+       3,
        "2026-12-01",
        "2026-12-01",
        0
       ],
       [
-       1,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ],
-      [
-       18,
-       "2026-12-01",
-       "2026-12-01",
-       0
-      ],
-      [
-       1,
+       3,
        "2026-12-01",
        "2026-12-01",
        0
@@ -13116,6 +13148,18 @@
       ],
       [
        3,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ],
+      [
+       20,
+       "2026-12-01",
+       "2026-12-01",
+       0
+      ],
+      [
+       4,
        "2026-11-25",
        null,
        1
@@ -13128,7 +13172,7 @@
      "lon": -77.058,
      "r": [
       [
-       1,
+       3,
        "2026-12-02",
        "2026-12-02",
        0
@@ -13141,7 +13185,7 @@
      "lon": -77.056,
      "r": [
       [
-       6,
+       7,
        "2026-12-01",
        "2026-12-02",
        0
@@ -13154,7 +13198,7 @@
      "lon": -77.062,
      "r": [
       [
-       12,
+       13,
        "2026-12-01",
        "2026-12-04",
        0
@@ -13167,7 +13211,7 @@
      "lon": -77.054,
      "r": [
       [
-       17,
+       18,
        "2026-12-01",
        "2026-12-01",
        0
@@ -13180,7 +13224,7 @@
      "lon": -77.059,
      "r": [
       [
-       2,
+       0,
        "2026-12-01",
        null,
        1
@@ -13193,13 +13237,13 @@
      "lon": -77.058,
      "r": [
       [
-       7,
+       8,
        "2026-12-01",
        null,
        1
       ],
       [
-       2,
+       0,
        "2026-11-20",
        "2026-11-24",
        0
@@ -13212,25 +13256,25 @@
      "lon": -77.057,
      "r": [
       [
-       20,
+       21,
        "2026-11-30",
        null,
        1
       ],
       [
-       2,
+       0,
        "2026-11-30",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-21",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-14",
        "2026-12-01",
        0
@@ -13243,59 +13287,22 @@
      "lon": -77.062,
      "r": [
       [
-       21,
+       22,
        "2026-11-30",
        null,
        1
-      ],
-      [
-       30,
-       "2026-11-19",
-       null,
-       1
-      ],
-      [
-       15,
-       "2026-11-19",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "2700 block of WOODLEY PLACE NW",
-     "lat": 38.926,
-     "lon": -77.052,
-     "r": [
-      [
-       2,
-       "2026-11-30",
-       null,
-       1
-      ],
-      [
-       17,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       4,
-       "2026-11-14",
-       "2026-11-14",
-       0
       ],
       [
        1,
-       "2026-11-14",
-       "2026-11-14",
-       0
+       "2026-11-19",
+       null,
+       1
       ],
       [
-       2,
-       "2026-11-09",
-       "2026-11-12",
-       0
+       16,
+       "2026-11-19",
+       null,
+       1
       ]
      ]
     },
@@ -13305,7 +13312,7 @@
      "lon": -77.058,
      "r": [
       [
-       3,
+       4,
        "2026-11-30",
        null,
        1
@@ -13318,7 +13325,7 @@
      "lon": -77.05,
      "r": [
       [
-       8,
+       9,
        "2026-11-29",
        "2026-11-30",
        0
@@ -13331,13 +13338,13 @@
      "lon": -77.054,
      "r": [
       [
-       22,
+       23,
        "2026-11-29",
        "2026-11-30",
        0
       ],
       [
-       25,
+       26,
        "2026-11-27",
        "2026-11-27",
        0
@@ -13350,13 +13357,13 @@
      "lon": -77.058,
      "r": [
       [
-       1,
+       3,
        "2026-11-29",
        "2026-11-29",
        0
       ],
       [
-       1,
+       3,
        "2026-11-23",
        "2026-11-23",
        0
@@ -13369,19 +13376,19 @@
      "lon": -77.054,
      "r": [
       [
-       2,
+       0,
        "2026-11-28",
        "2026-12-02",
        0
       ],
       [
-       2,
+       0,
        "2026-11-19",
        "2026-11-24",
        0
       ],
       [
-       2,
+       0,
        "2026-11-17",
        "2026-11-24",
        0
@@ -13394,49 +13401,49 @@
      "lon": -77.057,
      "r": [
       [
-       23,
+       24,
        "2026-11-28",
        null,
        1
       ],
       [
-       2,
+       0,
        "2026-11-28",
        "2026-12-02",
        0
       ],
       [
-       2,
+       0,
        "2026-11-21",
        "2026-11-24",
        0
       ],
       [
-       3,
+       4,
        "2026-11-19",
        null,
        1
       ],
       [
-       12,
+       13,
        "2026-11-13",
        "2026-11-14",
        0
       ],
       [
-       3,
+       4,
        "2026-11-11",
        "2026-12-01",
        0
       ],
       [
-       2,
+       0,
        "2026-11-11",
        "2026-11-18",
        0
       ],
       [
-       3,
+       4,
        "2026-11-09",
        "2026-11-24",
        0
@@ -13449,19 +13456,19 @@
      "lon": -77.052,
      "r": [
       [
-       25,
+       26,
        "2026-11-27",
        "2026-12-02",
        0
       ],
       [
-       25,
+       26,
        "2026-11-26",
        "2026-12-02",
        0
       ],
       [
-       25,
+       26,
        "2026-11-26",
        "2026-12-02",
        0
@@ -13474,7 +13481,7 @@
      "lon": -77.063,
      "r": [
       [
-       23,
+       24,
        "2026-11-27",
        null,
        1
@@ -13487,15 +13494,9 @@
      "lon": -77.054,
      "r": [
       [
-       25,
-       "2026-11-27",
-       "2026-11-27",
-       0
-      ],
-      [
        26,
-       "2026-11-06",
-       "2026-11-06",
+       "2026-11-27",
+       "2026-11-27",
        0
       ]
      ]
@@ -13506,13 +13507,13 @@
      "lon": -77.052,
      "r": [
       [
-       25,
+       26,
        "2026-11-27",
        "2026-12-02",
        0
       ],
       [
-       25,
+       26,
        "2026-11-27",
        "2026-12-02",
        0
@@ -13525,7 +13526,7 @@
      "lon": -77.052,
      "r": [
       [
-       14,
+       15,
        "2026-11-26",
        null,
        1
@@ -13538,7 +13539,7 @@
      "lon": -77.057,
      "r": [
       [
-       17,
+       18,
        "2026-11-25",
        "2026-11-25",
        0
@@ -13551,7 +13552,7 @@
      "lon": -77.061,
      "r": [
       [
-       7,
+       8,
        "2026-11-25",
        "2026-12-03",
        0
@@ -13564,7 +13565,7 @@
      "lon": -77.057,
      "r": [
       [
-       27,
+       28,
        "2026-11-24",
        "2026-12-02",
        0
@@ -13577,13 +13578,13 @@
      "lon": -77.062,
      "r": [
       [
-       3,
+       4,
        "2026-11-24",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-14",
        "2026-12-01",
        0
@@ -13596,19 +13597,19 @@
      "lon": -77.061,
      "r": [
       [
-       8,
+       9,
        "2026-11-23",
        "2026-11-24",
        0
       ],
       [
-       30,
+       1,
        "2026-11-15",
        null,
        1
       ],
       [
-       23,
+       24,
        "2026-11-15",
        null,
        1
@@ -13627,7 +13628,7 @@
      "lon": -77.058,
      "r": [
       [
-       3,
+       4,
        "2026-11-23",
        null,
        1
@@ -13640,13 +13641,13 @@
      "lon": -77.059,
      "r": [
       [
-       2,
+       0,
        "2026-11-22",
        "2026-12-02",
        0
       ],
       [
-       3,
+       4,
        "2026-11-12",
        "2026-12-01",
        0
@@ -13659,25 +13660,25 @@
      "lon": -77.062,
      "r": [
       [
-       3,
+       4,
        "2026-11-22",
        null,
        1
       ],
       [
-       12,
+       13,
        "2026-11-09",
        "2026-11-10",
        0
       ],
       [
-       3,
+       4,
        "2026-11-08",
        "2026-11-17",
        0
       ],
       [
-       3,
+       4,
        "2026-11-08",
        "2026-11-17",
        0
@@ -13690,25 +13691,25 @@
      "lon": -77.056,
      "r": [
       [
-       1,
+       3,
        "2026-11-21",
        "2026-11-21",
        0
       ],
       [
-       1,
+       3,
        "2026-11-18",
        "2026-11-18",
        0
       ],
       [
-       1,
+       3,
        "2026-11-15",
        "2026-11-18",
        0
       ],
       [
-       1,
+       3,
        "2026-11-13",
        "2026-11-13",
        0
@@ -13721,7 +13722,7 @@
      "lon": -77.056,
      "r": [
       [
-       29,
+       30,
        "2026-11-21",
        "2026-11-24",
        0
@@ -13734,7 +13735,7 @@
      "lon": -77.052,
      "r": [
       [
-       12,
+       13,
        "2026-11-20",
        "2026-11-24",
        0
@@ -13747,19 +13748,19 @@
      "lon": -77.051,
      "r": [
       [
-       1,
+       3,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       3,
        "2026-11-20",
        "2026-11-20",
        0
       ],
       [
        1,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       30,
        "2026-11-14",
        "2026-11-23",
        0
@@ -13778,13 +13779,13 @@
      "lon": -77.056,
      "r": [
       [
-       7,
+       8,
        "2026-11-20",
        "2026-12-01",
        0
       ],
       [
-       3,
+       4,
        "2026-11-13",
        "2026-12-01",
        0
@@ -13797,7 +13798,7 @@
      "lon": -77.056,
      "r": [
       [
-       25,
+       26,
        "2026-11-20",
        "2026-11-20",
        0
@@ -13810,7 +13811,7 @@
      "lon": -77.053,
      "r": [
       [
-       29,
+       30,
        "2026-11-19",
        "2026-11-20",
        0
@@ -13823,13 +13824,13 @@
      "lon": -77.051,
      "r": [
       [
-       30,
+       1,
        "2026-11-19",
        null,
        1
       ],
       [
-       2,
+       0,
        "2026-11-11",
        "2026-11-18",
        0
@@ -13848,13 +13849,13 @@
      "lon": -77.063,
      "r": [
       [
-       12,
+       13,
        "2026-11-19",
        "2026-11-23",
        0
       ],
       [
-       7,
+       8,
        "2026-11-17",
        "2026-11-19",
        0
@@ -13880,7 +13881,7 @@
      "lon": -77.055,
      "r": [
       [
-       1,
+       3,
        "2026-11-19",
        "2026-11-19",
        0
@@ -13906,7 +13907,7 @@
      "lon": -77.064,
      "r": [
       [
-       3,
+       4,
        "2026-11-18",
        null,
        1
@@ -13932,7 +13933,7 @@
      "lon": -77.059,
      "r": [
       [
-       23,
+       24,
        "2026-11-17",
        null,
        1
@@ -13958,7 +13959,7 @@
      "lon": -77.057,
      "r": [
       [
-       14,
+       15,
        "2026-11-16",
        "2026-11-19",
        0
@@ -13971,7 +13972,7 @@
      "lon": -77.052,
      "r": [
       [
-       29,
+       30,
        "2026-11-16",
        "2026-11-16",
        0
@@ -13984,7 +13985,7 @@
      "lon": -77.055,
      "r": [
       [
-       13,
+       14,
        "2026-11-16",
        "2026-11-16",
        0
@@ -13997,7 +13998,7 @@
      "lon": -77.056,
      "r": [
       [
-       1,
+       3,
        "2026-11-14",
        "2026-11-14",
        0
@@ -14010,7 +14011,7 @@
      "lon": -77.057,
      "r": [
       [
-       2,
+       0,
        "2026-11-13",
        "2026-11-18",
        0
@@ -14023,7 +14024,7 @@
      "lon": -77.061,
      "r": [
       [
-       12,
+       13,
        "2026-11-13",
        "2026-11-13",
        1
@@ -14036,7 +14037,7 @@
      "lon": -77.057,
      "r": [
       [
-       3,
+       4,
        "2026-11-13",
        "2026-12-01",
        0
@@ -14062,7 +14063,7 @@
      "lon": -77.056,
      "r": [
       [
-       25,
+       26,
        "2026-11-12",
        "2026-11-13",
        0
@@ -14075,13 +14076,13 @@
      "lon": -77.057,
      "r": [
       [
-       3,
+       4,
        "2026-11-12",
        "2026-12-01",
        0
       ],
       [
-       3,
+       4,
        "2026-11-11",
        "2026-12-01",
        0
@@ -14094,7 +14095,7 @@
      "lon": -77.058,
      "r": [
       [
-       20,
+       21,
        "2026-11-12",
        null,
        1
@@ -14113,7 +14114,7 @@
      "lon": -77.056,
      "r": [
       [
-       3,
+       4,
        "2026-11-11",
        "2026-12-01",
        0
@@ -14126,19 +14127,19 @@
      "lon": -77.056,
      "r": [
       [
-       1,
+       3,
        "2026-11-11",
        "2026-11-11",
        0
       ],
       [
-       1,
+       3,
        "2026-11-10",
        "2026-11-10",
        0
       ],
       [
-       1,
+       3,
        "2026-11-10",
        "2026-11-10",
        0
@@ -14164,7 +14165,7 @@
      "lon": -77.055,
      "r": [
       [
-       10,
+       11,
        "2026-11-10",
        "2026-11-20",
        0
@@ -14177,13 +14178,13 @@
      "lon": -77.059,
      "r": [
       [
-       12,
+       13,
        "2026-11-10",
        "2026-11-13",
        0
       ],
       [
-       28,
+       29,
        "2026-11-09",
        "2026-11-09",
        0
@@ -14196,7 +14197,7 @@
      "lon": -77.06,
      "r": [
       [
-       13,
+       14,
        "2026-11-09",
        "2026-11-16",
        0
@@ -14209,7 +14210,7 @@
      "lon": -77.058,
      "r": [
       [
-       11,
+       12,
        "2026-11-09",
        "2026-11-10",
        0
@@ -14222,7 +14223,7 @@
      "lon": -77.063,
      "r": [
       [
-       25,
+       26,
        "2026-11-09",
        "2026-11-09",
        0
@@ -14235,7 +14236,7 @@
      "lon": -77.051,
      "r": [
       [
-       14,
+       15,
        "2026-11-09",
        null,
        1
@@ -14248,7 +14249,7 @@
      "lon": -77.055,
      "r": [
       [
-       1,
+       3,
        "2026-11-09",
        "2026-11-09",
        0
@@ -14261,7 +14262,7 @@
      "lon": -77.064,
      "r": [
       [
-       15,
+       16,
        "2026-11-09",
        "2026-11-17",
        0
@@ -14287,7 +14288,7 @@
      "lon": -77.06,
      "r": [
       [
-       2,
+       0,
        "2026-11-08",
        "2026-11-12",
        0
@@ -14300,48 +14301,9 @@
      "lon": -77.057,
      "r": [
       [
-       3,
+       4,
        "2026-11-08",
        "2026-11-24",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "2900 block of GARFIELD STREET NW",
-     "lat": 38.927,
-     "lon": -77.06,
-     "r": [
-      [
-       3,
-       "2026-11-07",
-       "2026-11-17",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3000 block of CONNECTICUT AVENUE NW",
-     "lat": 38.93,
-     "lon": -77.056,
-     "r": [
-      [
-       28,
-       "2026-11-06",
-       "2026-11-06",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "2600 block of NORMANSTONE LANE NW",
-     "lat": 38.922,
-     "lon": -77.059,
-     "r": [
-      [
-       41,
-       "2026-11-06",
-       "2026-11-10",
        0
       ]
      ]
@@ -14350,7 +14312,7 @@
   }
  },
  "crime": {
-  "total": 15,
+  "total": 16,
   "previous_total": 26,
   "by_offense": [
    {
@@ -14359,14 +14321,14 @@
     "previous": 17
    },
    {
+    "offense": "BURGLARY",
+    "count": 2,
+    "previous": 1
+   },
+   {
     "offense": "THEFT F/AUTO",
     "count": 1,
     "previous": 7
-   },
-   {
-    "offense": "BURGLARY",
-    "count": 1,
-    "previous": 1
    },
    {
     "offense": "MOTOR VEHICLE THEFT",
@@ -14410,7 +14372,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -14425,7 +14387,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Woodley Park through OTR assessment neighborhoods Garfield, Woodley and Massachusetts Avenue Heights in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Woodley Park boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-06): 95% of the 1,601 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 77% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Woodley Park through OTR assessment neighborhoods Garfield, Woodley and Massachusetts Avenue Heights in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Woodley Park boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-07): 95% of the 1,601 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 77% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -14446,7 +14408,7 @@
    "area_parcels": 1601,
    "area_share_inside": 0.946,
    "boundary_share_in_area": 0.769,
-   "measured": "2026-12-06"
+   "measured": "2026-12-07"
   },
   "primary": "all",
   "all": {
@@ -14598,7 +14560,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -14618,11 +14580,11 @@
    }
   ],
   "curb": {
-   "active_this_week": 27,
-   "starting_next_7d": 8,
-   "reserved_ft": 2574,
+   "active_this_week": 28,
+   "starting_next_7d": 9,
+   "reserved_ft": 2662,
    "long_running_90d": 11,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-06: newest permit issued 2026-12-06, newest record update 2026-12-06, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-07: newest permit issued 2026-12-07, newest record update 2026-12-07, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Moving & storage",
@@ -14647,6 +14609,10 @@
     {
      "type": "Utility & DDOT work",
      "count": 4
+    },
+    {
+     "type": "Events & reserved parking",
+     "count": 1
     }
    ],
    "upcoming": [
@@ -14713,6 +14679,14 @@
      "end": "2026-12-12",
      "ft": 88,
      "hours": "7 am\u20135 pm"
+    },
+    {
+     "type": "Events & reserved parking",
+     "block": "2700 block of Woodley Place NW",
+     "start": "2026-12-14",
+     "end": "2027-01-12",
+     "ft": 88,
+     "hours": "7 am\u20137 pm"
     }
    ]
   },
@@ -14798,7 +14772,7 @@
     "type": "Parking Enforcement",
     "median_days": 0.04,
     "city_median_days": 0.05,
-    "closed_n": 385
+    "closed_n": 384
    },
    {
     "type": "Bulk Collection",
@@ -14809,7 +14783,7 @@
    {
     "type": "Scheduled Yard Waste",
     "median_days": 7.63,
-    "city_median_days": 9.33,
+    "city_median_days": 9.32,
     "closed_n": 315
    },
    {
@@ -14827,7 +14801,7 @@
    {
     "type": "Pothole",
     "median_days": 2.22,
-    "city_median_days": 3.57,
+    "city_median_days": 3.58,
     "closed_n": 93
    },
    {
@@ -14846,7 +14820,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -15005,7 +14979,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "archive_days": 180,
   "sources": [
    {
@@ -15361,8 +15335,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-06T07:39:25Z",
-  "today": "2026-12-06",
+  "generated_at": "2026-12-07T07:40:51Z",
+  "today": "2026-12-07",
   "days_ahead": 30,
   "sources": [
    {
@@ -15449,7 +15423,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -32229,7 +32203,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-06T07:39:25Z",
+  "generated_at": "2026-12-07T07:40:51Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
@@ -32518,16 +32492,16 @@
     "lon": -77.06276
    },
    {
-    "id": "1002180",
-    "name": "PORTER ST NW  &  WILLIAMSBURG LN NW",
-    "lat": 38.93434,
-    "lon": -77.05275
-   },
-   {
     "id": "1002181",
     "name": "PORTER ST NW  &  WILLIAMSBURG LN NW",
     "lat": 38.93456,
     "lon": -77.0527
+   },
+   {
+    "id": "1002180",
+    "name": "PORTER ST NW  &  WILLIAMSBURG LN NW",
+    "lat": 38.93434,
+    "lon": -77.05275
    },
    {
     "id": "1001706",
