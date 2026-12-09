@@ -1,7 +1,7 @@
 {
  "slug": "noma",
  "name": "NoMa",
- "generated_at": "2026-12-08T07:39:21Z",
+ "generated_at": "2026-12-09T07:43:26Z",
  "boundary": {
   "source": "NoMa Business Improvement District boundary (Open Data DC). DC has no planning area for NoMa.",
   "rings": [
@@ -439,6 +439,19 @@
  },
  "permits": [
   {
+   "id": "D2700068",
+   "issued": "2026-12-04T05:00:00Z",
+   "group": "Demolition",
+   "type": "CONSTRUCTION",
+   "subtype": "DEMOLITION",
+   "address": "64 NEW YORK AVE NE 20002",
+   "work": "Selective demolition of a portion of the first floor east side.",
+   "zoning": "D-5",
+   "lat": 38.90917,
+   "lon": -77.00696,
+   "smd": "5F07"
+  },
+  {
    "id": "HO2700417",
    "issued": "2026-12-02T05:00:00Z",
    "group": "Home businesses",
@@ -517,19 +530,6 @@
    "smd": "6E06"
   },
   {
-   "id": "E2701498",
-   "issued": "2026-11-11T05:00:00Z",
-   "group": "Electrical, plumbing & mechanical",
-   "type": "SUPPLEMENTAL",
-   "subtype": "ELECTRICAL",
-   "address": "1250 3RD ST NE 20002",
-   "work": "",
-   "zoning": "PDR-3",
-   "lat": 38.90755,
-   "lon": -77.00226,
-   "smd": "6C07"
-  },
-  {
    "id": "HO2700279",
    "issued": "2026-11-11T05:00:00Z",
    "group": "Home businesses",
@@ -543,6 +543,19 @@
    "smd": "6E06"
   },
   {
+   "id": "E2701498",
+   "issued": "2026-11-11T05:00:00Z",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "ELECTRICAL",
+   "address": "1250 3RD ST NE 20002",
+   "work": "",
+   "zoning": "PDR-3",
+   "lat": 38.90755,
+   "lon": -77.00226,
+   "smd": "6C07"
+  },
+  {
    "id": "M2700546",
    "issued": "2026-11-10T05:00:00Z",
    "group": "Electrical, plumbing & mechanical",
@@ -554,43 +567,30 @@
    "lat": 38.90755,
    "lon": -77.00226,
    "smd": "6C07"
-  },
-  {
-   "id": "D2600502",
-   "issued": "2026-11-09T05:00:00Z",
-   "group": "Demolition",
-   "type": "CONSTRUCTION",
-   "subtype": "DEMOLITION",
-   "address": "750 1ST ST NE 20002",
-   "work": "DEMOLITION OF EXISTING SPACE THAT INCLUDES MOST OF THE PARTITIONS, MILLWORK, CEILINGS, POWER/COMMUNICATION AND FINISHES THROUGHOUT. EXISTING ELECTRICAL, MECHANICAL AND PLUMBING SYSTEMS TO BE REMOVED IN COORDINATION WITH DEMOLITION WORK NOTED ABOVE.",
-   "zoning": "D-5",
-   "lat": 38.89989,
-   "lon": -77.00744,
-   "smd": "6E07"
   }
  ],
  "requests": {
-  "total": 372,
-  "previous_total": 433,
+  "total": 387,
+  "previous_total": 416,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 119,
-    "previous": 162
+    "count": 126,
+    "previous": 151
    },
    {
     "type": "DOEE - LIHEAP",
-    "count": 60,
+    "count": 63,
     "previous": 65
    },
    {
     "type": "Dockless Vehicle Parking Complaint",
-    "count": 24,
-    "previous": 15
+    "count": 25,
+    "previous": 14
    },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
-    "count": 22,
+    "count": 23,
     "previous": 19
    },
    {
@@ -606,22 +606,22 @@
    {
     "type": "Streetlight Repair Investigation",
     "count": 12,
-    "previous": 7
-   },
-   {
-    "type": "Sidewalk Repair",
-    "count": 10,
     "previous": 6
    },
    {
-    "type": "DMV - Drivers License/ID Issues",
-    "count": 8,
-    "previous": 15
+    "type": "Sidewalk Repair",
+    "count": 11,
+    "previous": 6
    },
    {
     "type": "Illegal Dumping",
-    "count": 8,
-    "previous": 17
+    "count": 10,
+    "previous": 16
+   },
+   {
+    "type": "DMV - Drivers License/ID Issues",
+    "count": 9,
+    "previous": 14
    },
    {
     "type": "DC Health Rodent & Vector Control",
@@ -641,11 +641,6 @@
    {
     "type": "Tree Inspection",
     "count": 5,
-    "previous": 1
-   },
-   {
-    "type": "Public Space Litter Can-Collection",
-    "count": 4,
     "previous": 1
    },
    {
@@ -674,19 +669,19 @@
     "previous": 1
    },
    {
-    "type": "Tree Removal",
-    "count": 3,
-    "previous": 5
-   },
-   {
     "type": "Tree Planting",
     "count": 3,
-    "previous": 1
+    "previous": 0
+   },
+   {
+    "type": "Public Space Litter Can-Collection",
+    "count": 3,
+    "previous": 2
    },
    {
     "type": "Bulk Collection",
     "count": 3,
-    "previous": 5
+    "previous": 3
    },
    {
     "type": "Bicycle Services",
@@ -702,6 +697,11 @@
     "type": "Abandoned Vehicle - On Public Property",
     "count": 2,
     "previous": 0
+   },
+   {
+    "type": "Tree Removal",
+    "count": 2,
+    "previous": 6
    },
    {
     "type": "DFHV - For Hire Vehicle Concerns",
@@ -766,11 +766,186 @@
    {
     "type": "DC How Am I Driving?",
     "count": 1,
-    "previous": 3
+    "previous": 2
+   },
+   {
+    "type": "Leaf  Collection Missed",
+    "count": 1,
+    "previous": 1
    }
   ],
-  "open": 39,
+  "open": 40,
   "recent": [
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-08T19:43:59Z",
+    "resolved": "2026-12-08T20:06:54Z",
+    "status": "Closed",
+    "block": "Unit block of L STREET NE",
+    "lat": 38.904,
+    "lon": -77.008
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-08T19:39:05Z",
+    "resolved": "2026-12-08T21:45:05Z",
+    "status": "Closed",
+    "block": "100 block of Q STREET NE",
+    "lat": 38.911,
+    "lon": -77.004
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-08T18:55:48Z",
+    "resolved": "2026-12-08T19:15:22Z",
+    "status": "Closed",
+    "block": "Unit block of N STREET NE",
+    "lat": 38.907,
+    "lon": -77.008
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-08T18:26:05Z",
+    "resolved": "2026-12-08T19:05:30Z",
+    "status": "Closed",
+    "block": "200 block of L STREET NE",
+    "lat": 38.904,
+    "lon": -77.003
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-08T17:44:23Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "200 block of FLORIDA AVENUE NE",
+    "lat": 38.909,
+    "lon": -77.003
+   },
+   {
+    "type": "Leaf  Collection Missed",
+    "agency": "DPW",
+    "added": "2026-12-08T17:34:20Z",
+    "resolved": "2026-12-08T20:29:10Z",
+    "status": "Closed",
+    "block": "800 block of NORTH CAPITOL STREET NE",
+    "lat": 38.901,
+    "lon": -77.008
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-08T17:19:49Z",
+    "resolved": "2026-12-08T17:19:49Z",
+    "status": "Closed",
+    "block": "300 block of M STREET NE",
+    "lat": 38.906,
+    "lon": -77.002
+   },
+   {
+    "type": "Traffic Lights and Pedestrian Walk Signals",
+    "agency": "DDOT",
+    "added": "2026-12-08T17:13:33Z",
+    "resolved": null,
+    "status": "In-Progress",
+    "block": "300 block of NEW YORK AVENUE NE",
+    "lat": 38.909,
+    "lon": -77.004
+   },
+   {
+    "type": "DMV - Drivers License/ID Issues",
+    "agency": "DMV",
+    "added": "2026-12-08T16:59:57Z",
+    "resolved": "2026-12-08T17:38:23Z",
+    "status": "Closed",
+    "block": "100 block of Q STREET NE",
+    "lat": 38.911,
+    "lon": -77.004
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-08T15:45:15Z",
+    "resolved": "2026-12-08T15:45:15Z",
+    "status": "Closed",
+    "block": "Unit block of H STREET NW",
+    "lat": 38.9,
+    "lon": -77.011
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-08T15:36:31Z",
+    "resolved": "2026-12-08T17:18:05Z",
+    "status": "Closed",
+    "block": "100 block of Q STREET NE",
+    "lat": 38.911,
+    "lon": -77.004
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-08T15:15:29Z",
+    "resolved": "2026-12-08T18:43:34Z",
+    "status": "Closed",
+    "block": "1300 block of 2ND STREET NE",
+    "lat": 38.908,
+    "lon": -77.003
+   },
+   {
+    "type": "Illegal Dumping",
+    "agency": "DPW",
+    "added": "2026-12-08T14:49:50Z",
+    "resolved": "2026-12-08T17:12:05Z",
+    "status": "Closed",
+    "block": "800 block of NORTH CAPITOL STREET NE",
+    "lat": 38.901,
+    "lon": -77.008
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "agency": "DOEE",
+    "added": "2026-12-08T14:25:48Z",
+    "resolved": "2026-12-08T14:25:48Z",
+    "status": "Closed",
+    "block": "1200 block of 3RD STREET NE",
+    "lat": 38.907,
+    "lon": -77.002
+   },
+   {
+    "type": "Illegal Dumping",
+    "agency": "DPW",
+    "added": "2026-12-08T13:55:35Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "Unit block of P STREET NE",
+    "lat": 38.91,
+    "lon": -77.008
+   },
+   {
+    "type": "Sidewalk Repair",
+    "agency": "DDOT",
+    "added": "2026-12-08T13:43:44Z",
+    "resolved": null,
+    "status": "In-Progress",
+    "block": "Unit block of FLORIDA AVENUE NE",
+    "lat": 38.91,
+    "lon": -77.008
+   },
+   {
+    "type": "Dockless Vehicle Parking Complaint",
+    "agency": "DDOT",
+    "added": "2026-12-08T12:57:51Z",
+    "resolved": "2026-12-08T13:05:58Z",
+    "status": "Closed",
+    "block": "1300 block of 2ND STREET NE",
+    "lat": 38.907,
+    "lon": -77.003
+   },
    {
     "type": "Parking Enforcement",
     "agency": "DPW",
@@ -1100,191 +1275,24 @@
     "block": "1100 block of DELAWARE AVENUE NE",
     "lat": 38.905,
     "lon": -77.003
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-12-04T15:10:46Z",
-    "resolved": "2026-12-04T15:10:46Z",
-    "status": "Closed",
-    "block": "1200 block of 3RD STREET NE",
-    "lat": 38.907,
-    "lon": -77.002
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-12-04T14:13:18Z",
-    "resolved": "2026-12-04T14:13:18Z",
-    "status": "Closed",
-    "block": "Unit block of L STREET NE",
-    "lat": 38.904,
-    "lon": -77.008
-   },
-   {
-    "type": "Dockless Vehicle Parking Complaint",
-    "agency": "DDOT",
-    "added": "2026-12-04T12:50:06Z",
-    "resolved": "2026-12-04T12:56:11Z",
-    "status": "Closed",
-    "block": "Unit block of FLORIDA AVENUE NE",
-    "lat": 38.911,
-    "lon": -77.008
-   },
-   {
-    "type": "Dockless Vehicle Parking Complaint",
-    "agency": "DDOT",
-    "added": "2026-12-03T22:48:44Z",
-    "resolved": "2026-12-03T22:55:57Z",
-    "status": "Closed",
-    "block": "200 block of R STREET NE",
-    "lat": 38.912,
-    "lon": -77.002
-   },
-   {
-    "type": "Out of State Parking Violation (ROSA)",
-    "agency": "DPW",
-    "added": "2026-12-03T22:44:21Z",
-    "resolved": "2026-12-04T08:21:10Z",
-    "status": "Closed",
-    "block": "Unit block of M STREET NE",
-    "lat": 38.905,
-    "lon": -77.007
-   },
-   {
-    "type": "Traffic Lights and Pedestrian Walk Signals",
-    "agency": "DDOT",
-    "added": "2026-12-03T22:44:15Z",
-    "resolved": null,
-    "status": "In-Progress",
-    "block": "300 block of NEW YORK AVENUE NE",
-    "lat": 38.909,
-    "lon": -77.004
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-03T21:20:26Z",
-    "resolved": "2026-12-03T22:27:04Z",
-    "status": "Closed",
-    "block": "Unit block of N STREET NE",
-    "lat": 38.907,
-    "lon": -77.008
-   },
-   {
-    "type": "Sanitation Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-03T20:41:18Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "FLORIDA AVENUE NE AND NEW YORK AVENUE NE",
-    "lat": 38.909,
-    "lon": -77.005
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-03T19:36:58Z",
-    "resolved": "2026-12-03T20:24:04Z",
-    "status": "Closed",
-    "block": "1000 block of NORTH CAPITOL STREET NE",
-    "lat": 38.903,
-    "lon": -77.009
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-03T16:55:15Z",
-    "resolved": "2026-12-03T18:12:05Z",
-    "status": "Closed",
-    "block": "Unit block of M STREET NE",
-    "lat": 38.906,
-    "lon": -77.008
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-03T16:38:34Z",
-    "resolved": "2026-12-04T15:50:39Z",
-    "status": "Closed",
-    "block": "300 block of N STREET NE",
-    "lat": 38.907,
-    "lon": -77.002
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-03T16:33:44Z",
-    "resolved": "2026-12-03T20:09:53Z",
-    "status": "Closed",
-    "block": "1200 block of 3RD STREET NE",
-    "lat": 38.906,
-    "lon": -77.002
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-12-03T15:13:01Z",
-    "resolved": "2026-12-03T15:13:01Z",
-    "status": "Closed",
-    "block": "Unit block of M STREET NE",
-    "lat": 38.905,
-    "lon": -77.009
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-12-03T13:53:36Z",
-    "resolved": "2026-12-03T13:53:36Z",
-    "status": "Closed",
-    "block": "Unit block of M STREET NE",
-    "lat": 38.905,
-    "lon": -77.009
-   },
-   {
-    "type": "DC Health Rodent & Vector Control",
-    "agency": "DOH",
-    "added": "2026-12-03T04:55:47Z",
-    "resolved": "2026-12-03T16:55:51Z",
-    "status": "Closed",
-    "block": "200 block of K STREET NE",
-    "lat": 38.903,
-    "lon": -77.003
-   },
-   {
-    "type": "Out of State Parking Violation (ROSA)",
-    "agency": "DPW",
-    "added": "2026-12-03T03:52:44Z",
-    "resolved": "2026-12-03T04:12:16Z",
-    "status": "Closed",
-    "block": "Unit block of M STREET NE",
-    "lat": 38.906,
-    "lon": -77.007
-   },
-   {
-    "type": "Traffic Safety Input",
-    "agency": "DDOT",
-    "added": "2026-12-03T03:51:49Z",
-    "resolved": "2026-12-03T04:00:53Z",
-    "status": "Closed",
-    "block": "Unit block of NEW YORK AVENUE NE",
-    "lat": 38.908,
-    "lon": -77.009
    }
   ],
   "mapped": {
    "types": [
     "Parking Enforcement",
-    "Dockless Vehicle Parking Complaint",
-    "DMV - Drivers License/ID Issues",
+    "Leaf  Collection Missed",
     "DOEE - LIHEAP",
+    "Traffic Lights and Pedestrian Walk Signals",
+    "DMV - Drivers License/ID Issues",
+    "Illegal Dumping",
+    "Sidewalk Repair",
+    "Dockless Vehicle Parking Complaint",
     "Out of State Parking Violation (ROSA)",
     "Illegal Poster",
     "Streetlight Repair Investigation",
     "Trash Collection - Missed",
     "DC How Am I Driving?",
     "Tree Inspection",
-    "Traffic Lights and Pedestrian Walk Signals",
     "DFHV - For Hire Vehicle Concerns",
     "Roadway Signs",
     "DC Government Information",
@@ -1293,7 +1301,6 @@
     "DC Health Rodent & Vector Control",
     "Traffic Safety Input",
     "Bulk Collection",
-    "Sidewalk Repair",
     "Public Space Litter Can-Collection",
     "Graffiti Removal",
     "Tree Planting",
@@ -1302,7 +1309,6 @@
     "Tree Removal",
     "Dead Animal Collection",
     "Abandoned Vehicle - On Public Property",
-    "Illegal Dumping",
     "DMV - Vehicle Registration Issues",
     "Pothole",
     "DMV - Copy of Ticket",
@@ -1316,6 +1322,31 @@
    ],
    "blocks": [
     {
+     "block": "Unit block of L STREET NE",
+     "lat": 38.904,
+     "lon": -77.008,
+     "r": [
+      [
+       0,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       2,
+       "2026-12-04",
+       "2026-12-04",
+       0
+      ],
+      [
+       35,
+       "2026-11-17",
+       "2026-11-18",
+       0
+      ]
+     ]
+    },
+    {
      "block": "100 block of Q STREET NE",
      "lat": 38.911,
      "lon": -77.004,
@@ -1327,6 +1358,24 @@
        0
       ],
       [
+       4,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       0,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       0,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
        0,
        "2026-12-07",
        "2026-12-08",
@@ -1363,7 +1412,7 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-30",
        "2026-11-30",
        0
@@ -1399,7 +1448,7 @@
        0
       ],
       [
-       1,
+       7,
        "2026-11-20",
        "2026-11-20",
        0
@@ -1426,17 +1475,17 @@
        0,
        "2026-11-14",
        "2026-11-14",
-       0
-      ],
-      [
-       36,
-       "2026-11-14",
-       "2026-11-24",
        0
       ],
       [
        37,
        "2026-11-14",
+       "2026-11-24",
+       0
+      ],
+      [
+       38,
+       "2026-11-14",
        "2026-11-14",
        0
       ],
@@ -1447,7 +1496,7 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-12",
        "2026-11-12",
        0
@@ -1459,28 +1508,15 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-10",
        "2026-11-10",
        0
       ],
       [
-       3,
+       2,
        "2026-11-09",
        "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "200 block of R STREET NE",
-     "lat": 38.912,
-     "lon": -77.003,
-     "r": [
-      [
-       1,
-       "2026-12-08",
-       "2026-12-08",
        0
       ]
      ]
@@ -1491,7 +1527,13 @@
      "lon": -77.008,
      "r": [
       [
-       2,
+       0,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       4,
        "2026-12-07",
        null,
        1
@@ -1503,7 +1545,7 @@
        0
       ],
       [
-       13,
+       16,
        "2026-12-02",
        "2026-12-02",
        0
@@ -1512,6 +1554,510 @@
        0,
        "2026-12-01",
        "2026-12-01",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "200 block of L STREET NE",
+     "lat": 38.904,
+     "lon": -77.003,
+     "r": [
+      [
+       0,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       0,
+       "2026-11-14",
+       "2026-11-14",
+       1
+      ],
+      [
+       0,
+       "2026-11-14",
+       "2026-11-14",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "200 block of FLORIDA AVENUE NE",
+     "lat": 38.909,
+     "lon": -77.003,
+     "r": [
+      [
+       0,
+       "2026-12-08",
+       null,
+       1
+      ],
+      [
+       3,
+       "2026-12-04",
+       null,
+       1
+      ],
+      [
+       16,
+       "2026-12-04",
+       "2026-12-04",
+       0
+      ],
+      [
+       30,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       2,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       0,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       0,
+       "2026-11-10",
+       "2026-11-10",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "800 block of NORTH CAPITOL STREET NE",
+     "lat": 38.901,
+     "lon": -77.008,
+     "r": [
+      [
+       1,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       5,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       17,
+       "2026-12-04",
+       null,
+       1
+      ],
+      [
+       30,
+       "2026-11-24",
+       "2026-12-02",
+       0
+      ],
+      [
+       7,
+       "2026-11-24",
+       "2026-11-24",
+       0
+      ],
+      [
+       3,
+       "2026-11-23",
+       "2026-11-24",
+       0
+      ],
+      [
+       0,
+       "2026-11-23",
+       "2026-11-23",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "300 block of M STREET NE",
+     "lat": 38.906,
+     "lon": -77.002,
+     "r": [
+      [
+       2,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "300 block of NEW YORK AVENUE NE",
+     "lat": 38.909,
+     "lon": -77.004,
+     "r": [
+      [
+       3,
+       "2026-12-08",
+       null,
+       1
+      ],
+      [
+       9,
+       "2026-12-07",
+       "2026-12-07",
+       0
+      ],
+      [
+       3,
+       "2026-12-03",
+       null,
+       1
+      ],
+      [
+       3,
+       "2026-11-19",
+       "2026-11-19",
+       0
+      ],
+      [
+       9,
+       "2026-11-16",
+       "2026-11-19",
+       0
+      ],
+      [
+       15,
+       "2026-11-10",
+       "2026-11-22",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of H STREET NW",
+     "lat": 38.9,
+     "lon": -77.011,
+     "r": [
+      [
+       2,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       2,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       2,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       2,
+       "2026-11-11",
+       "2026-11-11",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "1300 block of 2ND STREET NE",
+     "lat": 38.908,
+     "lon": -77.003,
+     "r": [
+      [
+       0,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       15,
+       "2026-12-01",
+       "2026-12-04",
+       0
+      ],
+      [
+       0,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "1200 block of 3RD STREET NE",
+     "lat": 38.907,
+     "lon": -77.002,
+     "r": [
+      [
+       2,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       0,
+       "2026-12-07",
+       "2026-12-08",
+       0
+      ],
+      [
+       2,
+       "2026-12-04",
+       "2026-12-04",
+       0
+      ],
+      [
+       2,
+       "2026-11-29",
+       "2026-11-29",
+       0
+      ],
+      [
+       2,
+       "2026-11-18",
+       "2026-11-18",
+       0
+      ],
+      [
+       2,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       2,
+       "2026-11-17",
+       "2026-11-17",
+       0
+      ],
+      [
+       0,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ],
+      [
+       0,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of P STREET NE",
+     "lat": 38.91,
+     "lon": -77.008,
+     "r": [
+      [
+       5,
+       "2026-12-08",
+       null,
+       1
+      ],
+      [
+       11,
+       "2026-12-05",
+       null,
+       1
+      ],
+      [
+       21,
+       "2026-12-02",
+       "2026-12-08",
+       0
+      ],
+      [
+       11,
+       "2026-11-29",
+       "2026-12-04",
+       0
+      ],
+      [
+       21,
+       "2026-11-29",
+       "2026-12-02",
+       0
+      ],
+      [
+       2,
+       "2026-11-27",
+       "2026-11-27",
+       0
+      ],
+      [
+       5,
+       "2026-11-24",
+       "2026-12-01",
+       0
+      ],
+      [
+       11,
+       "2026-11-20",
+       "2026-12-04",
+       0
+      ],
+      [
+       6,
+       "2026-11-20",
+       null,
+       1
+      ],
+      [
+       5,
+       "2026-11-20",
+       "2026-11-25",
+       0
+      ],
+      [
+       16,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       11,
+       "2026-11-15",
+       "2026-11-18",
+       0
+      ],
+      [
+       6,
+       "2026-11-12",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       2,
+       "2026-11-09",
+       "2026-11-09",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of FLORIDA AVENUE NE",
+     "lat": 38.91,
+     "lon": -77.008,
+     "r": [
+      [
+       6,
+       "2026-12-08",
+       null,
+       1
+      ],
+      [
+       6,
+       "2026-12-02",
+       null,
+       1
+      ],
+      [
+       7,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       7,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       6,
+       "2026-11-22",
+       "2026-12-03",
+       0
+      ],
+      [
+       6,
+       "2026-11-21",
+       null,
+       1
+      ],
+      [
+       6,
+       "2026-11-21",
+       null,
+       1
+      ],
+      [
+       7,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       7,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       7,
+       "2026-11-20",
+       "2026-11-20",
+       0
+      ],
+      [
+       6,
+       "2026-11-20",
+       null,
+       1
+      ],
+      [
+       6,
+       "2026-11-19",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "1300 block of 2ND STREET NE",
+     "lat": 38.907,
+     "lon": -77.003,
+     "r": [
+      [
+       7,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       19,
+       "2026-11-21",
+       "2026-11-23",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "200 block of R STREET NE",
+     "lat": 38.912,
+     "lon": -77.003,
+     "r": [
+      [
+       7,
+       "2026-12-08",
+       "2026-12-08",
        0
       ]
      ]
@@ -1542,61 +2088,6 @@
      ]
     },
     {
-     "block": "1200 block of 3RD STREET NE",
-     "lat": 38.907,
-     "lon": -77.002,
-     "r": [
-      [
-       0,
-       "2026-12-07",
-       "2026-12-08",
-       0
-      ],
-      [
-       3,
-       "2026-12-04",
-       "2026-12-04",
-       0
-      ],
-      [
-       3,
-       "2026-11-29",
-       "2026-11-29",
-       0
-      ],
-      [
-       3,
-       "2026-11-18",
-       "2026-11-18",
-       0
-      ],
-      [
-       3,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ],
-      [
-       3,
-       "2026-11-17",
-       "2026-11-17",
-       0
-      ],
-      [
-       0,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ],
-      [
-       0,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ]
-     ]
-    },
-    {
      "block": "300 block of N STREET NE",
      "lat": 38.907,
      "lon": -77.001,
@@ -1608,7 +2099,7 @@
        0
       ],
       [
-       3,
+       2,
        "2026-12-07",
        "2026-12-07",
        0
@@ -1644,13 +2135,13 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-20",
        "2026-11-20",
        0
       ],
       [
-       3,
+       2,
        "2026-11-20",
        "2026-11-20",
        0
@@ -1662,7 +2153,7 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-17",
        "2026-11-17",
        0
@@ -1681,43 +2172,43 @@
      "lon": -77.006,
      "r": [
       [
-       1,
+       7,
        "2026-12-07",
        "2026-12-07",
        0
       ],
       [
-       1,
+       7,
        "2026-12-05",
        "2026-12-05",
        0
       ],
       [
-       25,
+       27,
        "2026-12-01",
        "2026-12-03",
        0
       ],
       [
-       1,
+       7,
        "2026-11-24",
        "2026-11-24",
        0
       ],
       [
-       1,
+       7,
        "2026-11-21",
        "2026-11-21",
        0
       ],
       [
-       16,
+       19,
        "2026-11-21",
        "2026-11-23",
        0
       ],
       [
-       1,
+       7,
        "2026-11-10",
        "2026-11-10",
        0
@@ -1730,25 +2221,25 @@
      "lon": -77.006,
      "r": [
       [
-       4,
+       8,
        "2026-12-07",
        "2026-12-07",
        0
       ],
       [
-       4,
+       8,
        "2026-12-05",
        "2026-12-07",
        0
       ],
       [
-       13,
+       16,
        "2026-12-04",
        "2026-12-04",
        0
       ],
       [
-       3,
+       2,
        "2026-12-02",
        "2026-12-02",
        0
@@ -1760,19 +2251,19 @@
        0
       ],
       [
-       4,
+       8,
        "2026-12-01",
        "2026-12-01",
        0
       ],
       [
-       4,
+       8,
        "2026-11-23",
        "2026-11-23",
        0
       ],
       [
-       3,
+       2,
        "2026-11-20",
        "2026-11-20",
        0
@@ -1784,31 +2275,31 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       3,
+       2,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       4,
+       8,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       13,
+       16,
        "2026-11-15",
        "2026-11-15",
        0
       ],
       [
-       4,
+       8,
        "2026-11-14",
        "2026-11-16",
        0
@@ -1820,58 +2311,21 @@
        0
       ],
       [
-       4,
+       8,
        "2026-11-13",
        "2026-11-13",
        0
       ],
       [
-       3,
+       2,
        "2026-11-12",
        "2026-11-12",
        0
       ],
       [
-       4,
+       8,
        "2026-11-12",
        "2026-11-12",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "300 block of NEW YORK AVENUE NE",
-     "lat": 38.909,
-     "lon": -77.004,
-     "r": [
-      [
-       5,
-       "2026-12-07",
-       "2026-12-07",
-       0
-      ],
-      [
-       10,
-       "2026-12-03",
-       null,
-       1
-      ],
-      [
-       10,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       5,
-       "2026-11-16",
-       "2026-11-19",
-       0
-      ],
-      [
-       12,
-       "2026-11-10",
-       "2026-11-22",
        0
       ]
      ]
@@ -1882,7 +2336,7 @@
      "lon": -77.006,
      "r": [
       [
-       6,
+       10,
        "2026-12-06",
        "2026-12-07",
        0
@@ -1904,12 +2358,6 @@
        0,
        "2026-12-06",
        "2026-12-06",
-       0
-      ],
-      [
-       25,
-       "2026-11-08",
-       "2026-11-09",
        0
       ]
      ]
@@ -1970,121 +2418,30 @@
      ]
     },
     {
-     "block": "Unit block of P STREET NE",
-     "lat": 38.91,
-     "lon": -77.008,
-     "r": [
-      [
-       7,
-       "2026-12-05",
-       null,
-       1
-      ],
-      [
-       18,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       7,
-       "2026-11-29",
-       "2026-12-04",
-       0
-      ],
-      [
-       18,
-       "2026-11-29",
-       "2026-12-02",
-       0
-      ],
-      [
-       3,
-       "2026-11-27",
-       "2026-11-27",
-       0
-      ],
-      [
-       28,
-       "2026-11-24",
-       "2026-12-01",
-       0
-      ],
-      [
-       7,
-       "2026-11-20",
-       "2026-12-04",
-       0
-      ],
-      [
-       19,
-       "2026-11-20",
-       null,
-       1
-      ],
-      [
-       28,
-       "2026-11-20",
-       "2026-11-25",
-       0
-      ],
-      [
-       13,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       7,
-       "2026-11-15",
-       "2026-11-18",
-       0
-      ],
-      [
-       19,
-       "2026-11-12",
-       null,
-       1
-      ],
-      [
-       3,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       3,
-       "2026-11-09",
-       "2026-11-09",
-       0
-      ]
-     ]
-    },
-    {
      "block": "1100 block of 1ST STREET NE",
      "lat": 38.904,
      "lon": -77.007,
      "r": [
       [
-       8,
+       12,
        "2026-12-04",
        null,
        1
       ],
       [
-       26,
+       28,
        "2026-12-01",
        "2026-12-02",
        0
       ],
       [
-       26,
+       28,
        "2026-11-27",
        "2026-11-28",
        0
       ],
       [
-       25,
+       27,
        "2026-11-27",
        "2026-11-27",
        0
@@ -2096,13 +2453,13 @@
        0
       ],
       [
-       1,
+       7,
        "2026-11-21",
        "2026-11-21",
        0
       ],
       [
-       4,
+       8,
        "2026-11-20",
        "2026-11-20",
        0
@@ -2121,52 +2478,9 @@
      "lon": -77.008,
      "r": [
       [
-       9,
-       "2026-12-04",
-       "2026-12-07",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "200 block of FLORIDA AVENUE NE",
-     "lat": 38.909,
-     "lon": -77.003,
-     "r": [
-      [
-       10,
-       "2026-12-04",
-       null,
-       1
-      ],
-      [
        13,
        "2026-12-04",
-       "2026-12-04",
-       0
-      ],
-      [
-       29,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       3,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       0,
-       "2026-11-19",
-       "2026-11-19",
-       0
-      ],
-      [
-       0,
-       "2026-11-10",
-       "2026-11-10",
+       "2026-12-07",
        0
       ]
      ]
@@ -2177,7 +2491,7 @@
      "lon": -77.002,
      "r": [
       [
-       11,
+       14,
        "2026-12-04",
        null,
        1
@@ -2190,52 +2504,15 @@
      "lon": -77.005,
      "r": [
       [
-       12,
-       "2026-12-04",
-       null,
-       1
-      ],
-      [
        15,
-       "2026-12-03",
-       null,
-       1
-      ]
-     ]
-    },
-    {
-     "block": "800 block of NORTH CAPITOL STREET NE",
-     "lat": 38.901,
-     "lon": -77.008,
-     "r": [
-      [
-       14,
        "2026-12-04",
        null,
        1
       ],
       [
-       29,
-       "2026-11-24",
-       "2026-12-02",
-       0
-      ],
-      [
-       1,
-       "2026-11-24",
-       "2026-11-24",
-       0
-      ],
-      [
-       10,
-       "2026-11-23",
-       "2026-11-24",
-       0
-      ],
-      [
-       0,
-       "2026-11-23",
-       "2026-11-23",
+       18,
+       "2026-12-03",
+       "2026-12-08",
        0
       ]
      ]
@@ -2264,7 +2541,7 @@
        0
       ],
       [
-       12,
+       15,
        "2026-11-18",
        "2026-11-20",
        0
@@ -2307,7 +2584,7 @@
        0
       ],
       [
-       2,
+       4,
        "2026-11-10",
        "2026-11-18",
        0
@@ -2320,29 +2597,10 @@
      "lon": -77.003,
      "r": [
       [
-       12,
+       15,
        "2026-12-04",
        null,
        1
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of L STREET NE",
-     "lat": 38.904,
-     "lon": -77.008,
-     "r": [
-      [
-       3,
-       "2026-12-04",
-       "2026-12-04",
-       0
-      ],
-      [
-       34,
-       "2026-11-17",
-       "2026-11-18",
-       0
       ]
      ]
     },
@@ -2352,19 +2610,19 @@
      "lon": -77.008,
      "r": [
       [
-       1,
+       7,
        "2026-12-04",
        "2026-12-04",
        0
       ],
       [
-       1,
+       7,
        "2026-11-20",
        "2026-11-20",
        0
       ],
       [
-       2,
+       4,
        "2026-11-16",
        "2026-11-17",
        0
@@ -2377,7 +2635,7 @@
      "lon": -77.002,
      "r": [
       [
-       1,
+       7,
        "2026-12-03",
        "2026-12-03",
        0
@@ -2389,7 +2647,7 @@
        0
       ],
       [
-       1,
+       7,
        "2026-11-27",
        "2026-11-27",
        0
@@ -2402,37 +2660,37 @@
      "lon": -77.007,
      "r": [
       [
-       4,
+       8,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       4,
+       8,
        "2026-11-25",
        "2026-11-25",
        0
       ],
       [
-       4,
+       8,
        "2026-11-19",
        "2026-11-19",
        0
       ],
       [
-       4,
+       8,
        "2026-11-18",
        "2026-11-18",
        0
       ],
       [
-       14,
+       17,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       4,
+       8,
        "2026-11-17",
        "2026-11-17",
        0
@@ -2463,16 +2721,16 @@
        0
       ],
       [
-       19,
+       6,
        "2026-12-02",
        null,
        1
       ],
       [
-       24,
+       26,
        "2026-12-02",
-       null,
-       1
+       "2026-12-08",
+       0
       ],
       [
        0,
@@ -2481,13 +2739,13 @@
        0
       ],
       [
-       9,
+       13,
        "2026-11-26",
        "2026-11-26",
        0
       ],
       [
-       6,
+       10,
        "2026-11-21",
        "2026-11-24",
        0
@@ -2506,49 +2764,49 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-23",
        "2026-11-23",
        0
       ],
       [
-       3,
+       2,
        "2026-11-19",
        "2026-11-19",
        0
       ],
       [
-       12,
+       15,
        "2026-11-19",
        "2026-11-25",
        0
       ],
       [
-       3,
+       2,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       3,
+       2,
        "2026-11-16",
        "2026-11-16",
        0
       ],
       [
-       3,
+       2,
        "2026-11-16",
        "2026-11-16",
        0
       ],
       [
-       3,
+       2,
        "2026-11-16",
        "2026-11-16",
        0
       ],
       [
-       22,
+       24,
        "2026-11-15",
        "2026-11-20",
        0
@@ -2567,25 +2825,25 @@
      "lon": -77.009,
      "r": [
       [
-       3,
+       2,
        "2026-12-03",
        "2026-12-03",
-       0
-      ],
-      [
-       3,
-       "2026-12-03",
-       "2026-12-03",
-       0
-      ],
-      [
-       3,
-       "2026-11-30",
-       "2026-11-30",
        0
       ],
       [
        2,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ],
+      [
+       2,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       4,
        "2026-11-25",
        "2026-12-04",
        0
@@ -2603,13 +2861,13 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       28,
+       5,
        "2026-11-10",
        null,
        1
@@ -2622,7 +2880,7 @@
      "lon": -77.003,
      "r": [
       [
-       16,
+       19,
        "2026-12-03",
        "2026-12-03",
        0
@@ -2634,13 +2892,13 @@
        0
       ],
       [
-       3,
+       2,
        "2026-12-01",
        "2026-12-01",
        0
       ],
       [
-       3,
+       2,
        "2026-11-24",
        "2026-11-24",
        0
@@ -2652,31 +2910,31 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-20",
        "2026-11-20",
        0
       ],
       [
-       3,
+       2,
        "2026-11-19",
        "2026-11-19",
        0
       ],
       [
-       3,
+       2,
        "2026-11-19",
        "2026-11-19",
        0
       ],
       [
-       3,
+       2,
        "2026-11-18",
        "2026-11-18",
        0
       ],
       [
-       3,
+       2,
        "2026-11-18",
        "2026-11-18",
        0
@@ -2688,37 +2946,37 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-16",
        "2026-11-16",
        0
       ],
       [
-       3,
+       2,
        "2026-11-13",
        "2026-11-13",
        0
       ],
       [
-       3,
-       "2026-11-12",
-       "2026-11-12",
-       0
-      ],
-      [
-       3,
+       2,
        "2026-11-12",
        "2026-11-12",
        0
       ],
       [
        2,
+       "2026-11-12",
+       "2026-11-12",
+       0
+      ],
+      [
+       4,
        "2026-11-10",
        "2026-11-10",
        0
       ],
       [
-       3,
+       2,
        "2026-11-09",
        "2026-11-09",
        0
@@ -2731,19 +2989,19 @@
      "lon": -77.007,
      "r": [
       [
-       4,
+       8,
        "2026-12-03",
        "2026-12-03",
        0
       ],
       [
-       4,
+       8,
        "2026-11-24",
        "2026-11-24",
        0
       ],
       [
-       4,
+       8,
        "2026-11-23",
        "2026-11-23",
        0
@@ -2768,19 +3026,19 @@
      "lon": -77.009,
      "r": [
       [
-       17,
+       20,
        "2026-12-03",
        "2026-12-03",
        0
       ],
       [
-       12,
+       15,
        "2026-11-27",
        "2026-12-03",
        0
       ],
       [
-       10,
+       3,
        "2026-11-27",
        "2026-11-27",
        0
@@ -2793,7 +3051,7 @@
      "lon": -77.003,
      "r": [
       [
-       2,
+       4,
        "2026-12-02",
        "2026-12-07",
        0
@@ -2806,13 +3064,13 @@
      "lon": -77.007,
      "r": [
       [
-       6,
+       10,
        "2026-12-02",
        "2026-12-02",
        0
       ],
       [
-       30,
+       31,
        "2026-11-22",
        "2026-11-24",
        0
@@ -2826,85 +3084,12 @@
      ]
     },
     {
-     "block": "Unit block of FLORIDA AVENUE NE",
-     "lat": 38.91,
-     "lon": -77.008,
-     "r": [
-      [
-       19,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       1,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       19,
-       "2026-11-22",
-       "2026-12-03",
-       0
-      ],
-      [
-       19,
-       "2026-11-21",
-       null,
-       1
-      ],
-      [
-       19,
-       "2026-11-21",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       1,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       1,
-       "2026-11-20",
-       "2026-11-20",
-       0
-      ],
-      [
-       19,
-       "2026-11-20",
-       null,
-       1
-      ],
-      [
-       19,
-       "2026-11-19",
-       "2026-12-03",
-       0
-      ]
-     ]
-    },
-    {
      "block": "1ST STREET NE AND G STREET NE",
      "lat": 38.899,
      "lon": -77.007,
      "r": [
       [
-       20,
+       22,
        "2026-12-02",
        "2026-12-03",
        0
@@ -2917,13 +3102,13 @@
      "lon": -77.007,
      "r": [
       [
-       21,
+       23,
        "2026-12-02",
        "2026-12-02",
        0
       ],
       [
-       9,
+       13,
        "2026-12-02",
        "2026-12-02",
        0
@@ -2936,7 +3121,7 @@
      "lon": -77.009,
      "r": [
       [
-       9,
+       13,
        "2026-12-02",
        "2026-12-02",
        0
@@ -2949,7 +3134,7 @@
      "lon": -77.009,
      "r": [
       [
-       6,
+       10,
        "2026-12-02",
        "2026-12-02",
        0
@@ -2962,19 +3147,19 @@
      "lon": -77.009,
      "r": [
       [
-       6,
+       10,
        "2026-12-02",
        "2026-12-02",
        0
       ],
       [
-       22,
+       24,
        "2026-12-02",
        "2026-12-02",
        0
       ],
       [
-       11,
+       14,
        "2026-12-01",
        null,
        1
@@ -2987,13 +3172,13 @@
      "lon": -77.009,
      "r": [
       [
-       23,
+       25,
        "2026-12-02",
        null,
        1
       ],
       [
-       12,
+       15,
        "2026-12-02",
        null,
        1
@@ -3006,13 +3191,13 @@
      "lon": -77.01,
      "r": [
       [
-       12,
+       15,
        "2026-12-02",
        null,
        1
       ],
       [
-       10,
+       3,
        "2026-11-23",
        null,
        1
@@ -3025,7 +3210,7 @@
      "lon": -77.009,
      "r": [
       [
-       21,
+       23,
        "2026-12-02",
        "2026-12-02",
        0
@@ -3038,7 +3223,7 @@
      "lon": -77.006,
      "r": [
       [
-       4,
+       8,
        "2026-12-02",
        "2026-12-02",
        0
@@ -3075,7 +3260,7 @@
      "lon": -77.002,
      "r": [
       [
-       16,
+       19,
        "2026-12-01",
        "2026-12-02",
        0
@@ -3088,13 +3273,13 @@
      "lon": -77.004,
      "r": [
       [
-       12,
+       15,
        "2026-12-01",
        null,
        1
       ],
       [
-       12,
+       15,
        "2026-11-28",
        "2026-11-30",
        0
@@ -3106,7 +3291,7 @@
        0
       ],
       [
-       28,
+       5,
        "2026-11-10",
        "2026-11-16",
        0
@@ -3115,25 +3300,6 @@
        0,
        "2026-11-10",
        "2026-11-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "1300 block of 2ND STREET NE",
-     "lat": 38.908,
-     "lon": -77.003,
-     "r": [
-      [
-       12,
-       "2026-12-01",
-       "2026-12-04",
-       0
-      ],
-      [
-       0,
-       "2026-11-16",
-       "2026-11-16",
        0
       ]
      ]
@@ -3144,7 +3310,7 @@
      "lon": -77.01,
      "r": [
       [
-       19,
+       6,
        "2026-12-01",
        null,
        1
@@ -3157,13 +3323,13 @@
      "lon": -77.005,
      "r": [
       [
-       10,
+       3,
        "2026-12-01",
        "2026-12-01",
        0
       ],
       [
-       5,
+       9,
        "2026-11-12",
        "2026-11-16",
        0
@@ -3176,7 +3342,7 @@
      "lon": -77.005,
      "r": [
       [
-       10,
+       3,
        "2026-12-01",
        "2026-12-01",
        0
@@ -3189,7 +3355,7 @@
      "lon": -77.005,
      "r": [
       [
-       27,
+       29,
        "2026-12-01",
        "2026-12-03",
        0
@@ -3228,40 +3394,15 @@
      "lon": -77.008,
      "r": [
       [
-       6,
+       10,
        "2026-11-30",
        "2026-12-01",
        0
       ],
       [
-       6,
+       10,
        "2026-11-30",
        "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of H STREET NW",
-     "lat": 38.9,
-     "lon": -77.011,
-     "r": [
-      [
-       3,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       3,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       3,
-       "2026-11-11",
-       "2026-11-11",
        0
       ]
      ]
@@ -3272,37 +3413,37 @@
      "lon": -77.002,
      "r": [
       [
-       3,
+       2,
        "2026-11-30",
        "2026-11-30",
        0
       ],
       [
-       3,
+       2,
+       "2026-11-13",
+       "2026-11-13",
+       0
+      ],
+      [
+       4,
+       "2026-11-13",
+       "2026-11-18",
+       0
+      ],
+      [
+       2,
        "2026-11-13",
        "2026-11-13",
        0
       ],
       [
        2,
-       "2026-11-13",
-       "2026-11-18",
-       0
-      ],
-      [
-       3,
-       "2026-11-13",
-       "2026-11-13",
-       0
-      ],
-      [
-       3,
        "2026-11-09",
        "2026-11-09",
        0
       ],
       [
-       3,
+       2,
        "2026-11-09",
        "2026-11-09",
        0
@@ -3315,7 +3456,7 @@
      "lon": -77.008,
      "r": [
       [
-       10,
+       3,
        "2026-11-30",
        null,
        1
@@ -3371,7 +3512,7 @@
        0
       ],
       [
-       27,
+       29,
        "2026-11-19",
        "2026-11-24",
        0
@@ -3396,13 +3537,13 @@
      "lon": -77.008,
      "r": [
       [
-       28,
+       5,
        "2026-11-29",
        null,
        1
       ],
       [
-       38,
+       39,
        "2026-11-13",
        "2026-12-02",
        0
@@ -3415,7 +3556,7 @@
      "lon": -77.007,
      "r": [
       [
-       18,
+       21,
        "2026-11-29",
        "2026-12-07",
        0
@@ -3428,7 +3569,7 @@
      "lon": -77.007,
      "r": [
       [
-       6,
+       10,
        "2026-11-29",
        "2026-12-03",
        0
@@ -3447,7 +3588,7 @@
      "lon": -77.013,
      "r": [
       [
-       12,
+       15,
        "2026-11-29",
        null,
        1
@@ -3473,7 +3614,7 @@
      "lon": -77.004,
      "r": [
       [
-       12,
+       15,
        "2026-11-28",
        "2026-11-30",
        0
@@ -3486,7 +3627,7 @@
      "lon": -77.009,
      "r": [
       [
-       10,
+       3,
        "2026-11-28",
        "2026-11-29",
        0
@@ -3499,13 +3640,13 @@
      "lon": -77.003,
      "r": [
       [
-       15,
+       18,
        "2026-11-28",
        "2026-11-30",
        0
       ],
       [
-       12,
+       15,
        "2026-11-15",
        null,
        1
@@ -3524,43 +3665,43 @@
      "lon": -77.003,
      "r": [
       [
-       16,
+       19,
        "2026-11-28",
        "2026-12-01",
        0
       ],
       [
-       1,
+       7,
        "2026-11-19",
        "2026-11-19",
-       0
-      ],
-      [
-       3,
-       "2026-11-16",
-       "2026-11-16",
-       0
-      ],
-      [
-       3,
-       "2026-11-14",
-       "2026-11-14",
        0
       ],
       [
        2,
+       "2026-11-16",
+       "2026-11-16",
+       0
+      ],
+      [
+       2,
+       "2026-11-14",
+       "2026-11-14",
+       0
+      ],
+      [
+       4,
        "2026-11-13",
        "2026-11-16",
        0
       ],
       [
-       1,
+       7,
        "2026-11-13",
        "2026-11-13",
        0
       ],
       [
-       3,
+       2,
        "2026-11-12",
        "2026-11-12",
        0
@@ -3573,7 +3714,7 @@
      "lon": -77.006,
      "r": [
       [
-       9,
+       13,
        "2026-11-27",
        "2026-11-27",
        0
@@ -3586,19 +3727,19 @@
      "lon": -77.009,
      "r": [
       [
-       10,
+       3,
        "2026-11-27",
        null,
        1
       ],
       [
-       12,
+       15,
        "2026-11-21",
        null,
        1
       ],
       [
-       20,
+       22,
        "2026-11-20",
        "2026-11-21",
        0
@@ -3611,7 +3752,7 @@
      "lon": -77.009,
      "r": [
       [
-       10,
+       3,
        "2026-11-27",
        "2026-11-27",
        0
@@ -3624,25 +3765,25 @@
      "lon": -77.009,
      "r": [
       [
-       10,
+       3,
        "2026-11-26",
        "2026-11-27",
        0
       ],
       [
-       10,
+       3,
        "2026-11-26",
        "2026-11-27",
        0
       ],
       [
-       10,
+       3,
        "2026-11-26",
        "2026-11-27",
        0
       ],
       [
-       10,
+       3,
        "2026-11-26",
        "2026-11-27",
        0
@@ -3655,7 +3796,7 @@
      "lon": -77.006,
      "r": [
       [
-       1,
+       7,
        "2026-11-26",
        "2026-11-26",
        0
@@ -3668,7 +3809,7 @@
      "lon": -77.009,
      "r": [
       [
-       1,
+       7,
        "2026-11-26",
        "2026-11-26",
        0
@@ -3681,7 +3822,7 @@
      "lon": -77.002,
      "r": [
       [
-       10,
+       3,
        "2026-11-25",
        "2026-11-26",
        0
@@ -3706,7 +3847,7 @@
      "lon": -77.002,
      "r": [
       [
-       3,
+       2,
        "2026-11-25",
        "2026-11-25",
        0
@@ -3718,7 +3859,7 @@
        0
       ],
       [
-       28,
+       5,
        "2026-11-20",
        "2026-11-24",
        0
@@ -3731,13 +3872,13 @@
      "lon": -77.005,
      "r": [
       [
-       29,
+       30,
        "2026-11-23",
        "2026-11-25",
        0
       ],
       [
-       10,
+       3,
        "2026-11-18",
        "2026-11-18",
        0
@@ -3756,13 +3897,13 @@
      "lon": -77.007,
      "r": [
       [
-       15,
+       18,
        "2026-11-23",
        "2026-11-23",
        0
       ],
       [
-       31,
+       32,
        "2026-11-17",
        "2026-11-18",
        0
@@ -3775,7 +3916,7 @@
      "lon": -77.002,
      "r": [
       [
-       10,
+       3,
        "2026-11-22",
        "2026-11-24",
        0
@@ -3788,7 +3929,7 @@
      "lon": -77.004,
      "r": [
       [
-       6,
+       10,
        "2026-11-22",
        "2026-11-30",
        0
@@ -3807,7 +3948,7 @@
        0
       ],
       [
-       22,
+       24,
        "2026-11-15",
        "2026-11-19",
        0
@@ -3826,7 +3967,7 @@
        0
       ],
       [
-       29,
+       30,
        "2026-11-16",
        "2026-11-17",
        0
@@ -3845,7 +3986,7 @@
      "lon": -77.005,
      "r": [
       [
-       1,
+       7,
        "2026-11-21",
        "2026-11-21",
        0
@@ -3858,7 +3999,7 @@
      "lon": -77.006,
      "r": [
       [
-       10,
+       3,
        "2026-11-21",
        "2026-11-21",
        0
@@ -3871,28 +4012,15 @@
      "lon": -77.006,
      "r": [
       [
-       12,
+       15,
        "2026-11-21",
        null,
        1
       ],
       [
-       17,
+       20,
        "2026-11-11",
        "2026-11-11",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "1300 block of 2ND STREET NE",
-     "lat": 38.907,
-     "lon": -77.003,
-     "r": [
-      [
-       16,
-       "2026-11-21",
-       "2026-11-23",
        0
       ]
      ]
@@ -3903,13 +4031,13 @@
      "lon": -77.006,
      "r": [
       [
-       16,
+       19,
        "2026-11-21",
        "2026-11-23",
        0
       ],
       [
-       20,
+       22,
        "2026-11-19",
        "2026-11-20",
        0
@@ -3922,7 +4050,7 @@
      "lon": -77.007,
      "r": [
       [
-       6,
+       10,
        "2026-11-21",
        "2026-11-23",
        0
@@ -3935,7 +4063,7 @@
      "lon": -77.003,
      "r": [
       [
-       28,
+       5,
        "2026-11-20",
        "2026-11-24",
        0
@@ -3948,13 +4076,13 @@
      "lon": -77.008,
      "r": [
       [
-       3,
+       2,
        "2026-11-20",
        "2026-11-20",
        0
       ],
       [
-       35,
+       36,
        "2026-11-16",
        "2026-11-20",
        0
@@ -4018,7 +4146,7 @@
      "lon": -77.005,
      "r": [
       [
-       26,
+       28,
        "2026-11-19",
        "2026-11-20",
        0
@@ -4031,19 +4159,19 @@
      "lon": -77.006,
      "r": [
       [
-       17,
+       20,
        "2026-11-18",
        "2026-11-18",
        0
       ],
       [
-       6,
+       10,
        "2026-11-17",
        "2026-11-18",
        0
       ],
       [
-       28,
+       5,
        "2026-11-13",
        "2026-11-23",
        0
@@ -4056,13 +4184,13 @@
      "lon": -77.008,
      "r": [
       [
-       3,
+       2,
        "2026-11-18",
        "2026-11-18",
        0
       ],
       [
-       6,
+       10,
        "2026-11-17",
        "2026-11-19",
        0
@@ -4075,7 +4203,7 @@
      "lon": -77.009,
      "r": [
       [
-       5,
+       9,
        "2026-11-18",
        "2026-11-19",
        0
@@ -4088,7 +4216,7 @@
      "lon": -77.002,
      "r": [
       [
-       17,
+       20,
        "2026-11-17",
        "2026-11-17",
        0
@@ -4101,7 +4229,7 @@
      "lon": -77.004,
      "r": [
       [
-       32,
+       33,
        "2026-11-17",
        null,
        1
@@ -4120,7 +4248,7 @@
        0
       ],
       [
-       33,
+       34,
        "2026-11-17",
        "2026-11-17",
        0
@@ -4169,7 +4297,7 @@
        0
       ],
       [
-       3,
+       2,
        "2026-11-10",
        "2026-11-10",
        0
@@ -4203,31 +4331,12 @@
      ]
     },
     {
-     "block": "200 block of L STREET NE",
-     "lat": 38.904,
-     "lon": -77.003,
-     "r": [
-      [
-       0,
-       "2026-11-14",
-       "2026-11-14",
-       1
-      ],
-      [
-       0,
-       "2026-11-14",
-       "2026-11-14",
-       0
-      ]
-     ]
-    },
-    {
      "block": "H STREET NW AND 1ST STREET NW",
      "lat": 38.9,
      "lon": -77.012,
      "r": [
       [
-       10,
+       3,
        "2026-11-13",
        "2026-11-13",
        0
@@ -4240,7 +4349,7 @@
      "lon": -77.009,
      "r": [
       [
-       5,
+       9,
        "2026-11-12",
        "2026-11-16",
        0
@@ -4253,7 +4362,7 @@
      "lon": -77.012,
      "r": [
       [
-       10,
+       3,
        "2026-11-12",
        "2026-11-12",
        0
@@ -4279,13 +4388,13 @@
      "lon": -77.003,
      "r": [
       [
-       32,
+       33,
        "2026-11-10",
        "2026-11-13",
        0
       ],
       [
-       26,
+       28,
        "2026-11-10",
        "2026-11-10",
        0
@@ -4298,7 +4407,7 @@
      "lon": -77.009,
      "r": [
       [
-       1,
+       7,
        "2026-11-10",
        "2026-11-10",
        0
@@ -4311,21 +4420,8 @@
      "lon": -77.004,
      "r": [
       [
-       15,
+       18,
        "2026-11-09",
-       "2026-11-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3RD STREET NE AND L STREET NE",
-     "lat": 38.904,
-     "lon": -77.002,
-     "r": [
-      [
-       20,
-       "2026-11-08",
        "2026-11-10",
        0
       ]
@@ -4340,13 +4436,13 @@
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
-    "count": 34,
-    "previous": 41
+    "count": 33,
+    "previous": 43
    },
    {
     "offense": "THEFT F/AUTO",
-    "count": 17,
-    "previous": 23
+    "count": 18,
+    "previous": 22
    },
    {
     "offense": "ROBBERY",
@@ -4354,14 +4450,14 @@
     "previous": 1
    },
    {
+    "offense": "ASSAULT W/DANGEROUS WEAPON",
+    "count": 2,
+    "previous": 1
+   },
+   {
     "offense": "MOTOR VEHICLE THEFT",
     "count": 2,
     "previous": 5
-   },
-   {
-    "offense": "ASSAULT W/DANGEROUS WEAPON",
-    "count": 2,
-    "previous": 2
    },
    {
     "offense": "BURGLARY",
@@ -4399,7 +4495,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-08T07:39:21Z",
+  "generated_at": "2026-12-09T07:43:26Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -4414,7 +4510,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to NoMa through OTR assessment sub-area Eckington B in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the NoMa boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-08): 28% of the 1,744 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 64% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to NoMa through OTR assessment sub-area Eckington B in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the NoMa boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-09): 28% of the 1,744 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 64% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -4427,7 +4523,7 @@
    "area_parcels": 1744,
    "area_share_inside": 0.283,
    "boundary_share_in_area": 0.642,
-   "measured": "2026-12-08"
+   "measured": "2026-12-09"
   },
   "primary": "all",
   "all": {
@@ -4552,7 +4648,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-08T07:39:21Z",
+  "generated_at": "2026-12-09T07:43:26Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -4572,11 +4668,11 @@
    }
   ],
   "curb": {
-   "active_this_week": 32,
-   "starting_next_7d": 2,
-   "reserved_ft": 1760,
+   "active_this_week": 37,
+   "starting_next_7d": 3,
+   "reserved_ft": 1980,
    "long_running_90d": 2,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-08: newest permit issued 2026-12-07, newest record update 2026-12-07, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-09: newest permit issued 2026-12-09, newest record update 2026-12-09, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Moving & storage",
@@ -4584,7 +4680,7 @@
     },
     {
      "type": "Construction staging",
-     "count": 20
+     "count": 25
     },
     {
      "type": "Utility & DDOT work",
@@ -4596,6 +4692,14 @@
     }
    ],
    "upcoming": [
+    {
+     "type": "Construction staging",
+     "block": "1000 block of 3rd Street NE",
+     "start": "2026-12-09",
+     "end": "2027-02-04",
+     "ft": 176,
+     "hours": "7 am\u20137 pm"
+    },
     {
      "type": "Construction staging",
      "block": "1300 block of North Capitol Street NW",
@@ -4696,13 +4800,13 @@
     "type": "Parking Enforcement",
     "median_days": 0.05,
     "city_median_days": 0.05,
-    "closed_n": 1661
+    "closed_n": 1664
    },
    {
     "type": "DC Government Information",
     "median_days": 0.0,
     "city_median_days": 0.0,
-    "closed_n": 328
+    "closed_n": 326
    },
    {
     "type": "Illegal Dumping",
@@ -4720,31 +4824,31 @@
     "type": "DOEE - LIHEAP",
     "median_days": 0.0,
     "city_median_days": 0.0,
-    "closed_n": 142
+    "closed_n": 145
    },
    {
     "type": "Roadway Signs",
     "median_days": 11.32,
-    "city_median_days": 7.85,
+    "city_median_days": 7.87,
     "closed_n": 128
    },
    {
     "type": "Dockless Vehicle Parking Complaint",
     "median_days": 0.01,
     "city_median_days": 0.01,
-    "closed_n": 113
+    "closed_n": 114
    },
    {
     "type": "DMV - Drivers License/ID Issues",
-    "median_days": 7.87,
-    "city_median_days": 7.96,
-    "closed_n": 99
+    "median_days": 7.84,
+    "city_median_days": 7.95,
+    "closed_n": 100
    }
   ],
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-08T07:39:21Z",
+  "generated_at": "2026-12-09T07:43:26Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -4908,7 +5012,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-08T07:39:21Z",
+  "generated_at": "2026-12-09T07:43:26Z",
   "archive_days": 180,
   "sources": [
    {
@@ -5355,8 +5459,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-08T07:39:21Z",
-  "today": "2026-12-08",
+  "generated_at": "2026-12-09T07:43:26Z",
+  "today": "2026-12-09",
   "days_ahead": 30,
   "sources": [
    {
@@ -5425,7 +5529,7 @@
   ]
  },
  "blocks": {
-  "generated_at": "2026-12-08T07:39:21Z",
+  "generated_at": "2026-12-09T07:43:26Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -16778,7 +16882,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-08T07:39:21Z",
+  "generated_at": "2026-12-09T07:43:26Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
