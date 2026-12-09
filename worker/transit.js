@@ -5,6 +5,8 @@
 // WMATA's terms allow showing the data in our own site but not redistributing it, so only our pages may call
 // this (same-origin), and requests are capped to a handful of ids.
 
+import { stopArrivals } from "./gtfsrt.js";
+
 const WMATA = "https://api.wmata.com";
 const GBFS_STATUS = "https://gbfs.lyft.com/gbfs/1.1/dca-cabi/en/station_status.json";
 const TTL = 30;           // seconds, predictions and dock status
@@ -40,6 +42,46 @@ function sameOrigin(request, url) {
 }
 
 const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+const title = (s) => s.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase());
+
+// The whole-system GTFS-Realtime feed, cached as raw bytes like the JSON answers above.
+async function cachedFeed(url, ttl, headers) {
+  const cache = caches.default;
+  const key = new Request(url, { method: "GET" });
+  const hit = await cache.match(key);
+  if (hit) return new Uint8Array(await hit.arrayBuffer());
+  const r = await fetch(url, { headers });
+  if (!r.ok) throw new Error(`${new URL(url).pathname} ${r.status}`);
+  const body = await r.arrayBuffer();
+  await cache.put(key, new Response(body, { headers: { "cache-control": `max-age=${ttl}` } }));
+  return new Uint8Array(body);
+}
+
+// WMATA's per-stop predictions API (jPredictions) has gone down for every stop at once (Dec 9, 2026, for
+// hours) while its GTFS-Realtime trip updates, a separate service with the same stop ids, kept working. Stops
+// whose predictions fail are answered from that feed. The feed has no direction text, so each bus's direction
+// and destination come from the bus positions answer, matched by vehicle id.
+async function feedPredictions(ids, wh) {
+  const feed = await cachedFeed(`${WMATA}/gtfs/bus-gtfsrt-tripupdates.pb`, TTL, wh);
+  const { feedTime, byStop } = stopArrivals(feed, ids);
+  const now = Date.now() / 1000;
+  if (now - feedTime > 600) throw new Error("realtime feed out of date");
+  const pos = await cached(`${WMATA}/Bus.svc/json/jBusPositions`, POS_TTL, wh).catch(() => ({ BusPositions: [] }));
+  // By vehicle, and by route + direction for a bus that has not started its trip yet (not in positions).
+  const dirs = new Map();
+  for (const b of pos.BusPositions || []) {
+    const label = [b.DirectionText, b.TripHeadsign].filter(Boolean).map(title).join(" to ");
+    dirs.set(String(b.VehicleID), label);
+    if (!dirs.has(`${b.RouteID}:${b.DirectionNum}`)) dirs.set(`${b.RouteID}:${b.DirectionNum}`, label);
+  }
+  return ids.map((id) => ({
+    stop: id,
+    preds: byStop.get(id)
+      .filter((a) => a.time >= now - 30 && a.time <= now + 3600)
+      .sort((a, b) => a.time - b.time)
+      .map((a) => ({ route: a.route, dir: dirs.get(a.vehicle) || dirs.get(`${a.route}:${a.direction}`) || "", min: Math.max(0, Math.round((a.time - now) / 60)) })),
+  }));
+}
 
 export async function transit(request, env) {
   const url = new URL(request.url);
@@ -86,12 +128,20 @@ export async function transit(request, env) {
     })().catch(() => { out.rail = null; }));
   }
   if (wh && stops.length) {
-    tasks.push(Promise.all(stops.map(async (id) => {
-      try {
-        const p = await cached(`${WMATA}/NextBusService.svc/json/jPredictions?StopID=${id}`, TTL, wh);
-        return { stop: id, preds: (p.Predictions || []).map((x) => ({ route: x.RouteID, dir: x.DirectionText, min: x.Minutes })) };
-      } catch { return { stop: id, preds: [] }; }
-    })).then((r) => { out.bus = r; }));
+    tasks.push((async () => {
+      const r = await Promise.all(stops.map(async (id) => {
+        try {
+          const p = await cached(`${WMATA}/NextBusService.svc/json/jPredictions?StopID=${id}`, TTL, wh);
+          return { stop: id, preds: (p.Predictions || []).map((x) => ({ route: x.RouteID, dir: x.DirectionText, min: x.Minutes })) };
+        } catch { return { stop: id, preds: [], failed: true }; }
+      }));
+      const failed = r.filter((s) => s.failed).map((s) => s.stop);
+      if (failed.length) {
+        const backup = await feedPredictions(failed, wh).catch(() => []);
+        for (const b of backup) r[r.findIndex((s) => s.stop === b.stop)] = b;
+      }
+      out.bus = r.map(({ stop, preds }) => ({ stop, preds }));
+    })());
   }
   if (wh && boxOk) {
     // One citywide answer, cached, serves every neighborhood's box.
