@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-09T07:43:26Z",
+ "generated_at": "2026-12-10T07:43:47Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1008,19 +1008,6 @@
    "smd": "7D05"
   },
   {
-   "id": "SB2600213",
-   "issued": "2026-11-25T05:00:00Z",
-   "group": "Renovation & repair",
-   "type": "CONSTRUCTION",
-   "subtype": "MISCELLANEOUS",
-   "address": "2001 EAST CAPITOL ST SE 20003",
-   "work": "Historic\r\n\r\nTemporary Geotechnical Soil Borings. Number of Borings: 5. Diameter of Boreholes: 8 inches. Depth of Borings: 60 to 75 ft. Drilling Method: 3.25 inch HSA. Abandonment Method: Installing temporary PVC pipe in 1 boring to obtain 24 hour water level readings. Tremie Grouting with Bentonite grout",
-   "zoning": "UNZONED",
-   "lat": 38.8885,
-   "lon": -76.97551,
-   "smd": "7D05"
-  },
-  {
    "id": "AH2700242",
    "issued": "2026-11-25T05:00:00Z",
    "group": "Renovation & repair",
@@ -1031,6 +1018,19 @@
    "zoning": "UNZONED",
    "lat": 38.88987,
    "lon": -76.97294,
+   "smd": "7D05"
+  },
+  {
+   "id": "SB2600213",
+   "issued": "2026-11-25T05:00:00Z",
+   "group": "Renovation & repair",
+   "type": "CONSTRUCTION",
+   "subtype": "MISCELLANEOUS",
+   "address": "2001 EAST CAPITOL ST SE 20003",
+   "work": "Historic\r\n\r\nTemporary Geotechnical Soil Borings. Number of Borings: 5. Diameter of Boreholes: 8 inches. Depth of Borings: 60 to 75 ft. Drilling Method: 3.25 inch HSA. Abandonment Method: Installing temporary PVC pipe in 1 boring to obtain 24 hour water level readings. Tremie Grouting with Bentonite grout",
+   "zoning": "UNZONED",
+   "lat": 38.8885,
+   "lon": -76.97551,
    "smd": "7D05"
   },
   {
@@ -1074,12 +1074,12 @@
   }
  ],
  "requests": {
-  "total": 43,
+  "total": 46,
   "previous_total": 28,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 19,
+    "count": 20,
     "previous": 10
    },
    {
@@ -1101,6 +1101,11 @@
     "type": "Illegal Dumping",
     "count": 2,
     "previous": 3
+   },
+   {
+    "type": "Dead Animal Collection",
+    "count": 2,
+    "previous": 0
    },
    {
     "type": "DOB - Illegal Construction",
@@ -1143,18 +1148,48 @@
     "previous": 0
    },
    {
-    "type": "Dead Animal Collection",
-    "count": 1,
-    "previous": 0
-   },
-   {
     "type": "Bulk Collection",
     "count": 1,
     "previous": 2
+   },
+   {
+    "type": "Dockless Vehicle Parking Complaint",
+    "count": 1,
+    "previous": 4
    }
   ],
-  "open": 7,
+  "open": 8,
   "recent": [
+   {
+    "type": "Dead Animal Collection",
+    "agency": "DPW",
+    "added": "2026-12-09T17:23:30Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "1900 block of MASSACHUSETTS AVENUE SE",
+    "lat": 38.885,
+    "lon": -76.973
+   },
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-09T14:05:21Z",
+    "resolved": "2026-12-09T15:57:12Z",
+    "status": "Closed",
+    "block": "1900 block of MASSACHUSETTS AVENUE SE",
+    "lat": 38.885,
+    "lon": -76.973
+   },
+   {
+    "type": "Dockless Vehicle Parking Complaint",
+    "agency": "DDOT",
+    "added": "2026-12-09T14:03:36Z",
+    "resolved": "2026-12-09T14:11:02Z",
+    "status": "Closed",
+    "block": "BARNEY CIRCLE",
+    "lat": 38.879,
+    "lon": -76.981
+   },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
     "agency": "DDOT",
@@ -1588,12 +1623,13 @@
   ],
   "mapped": {
    "types": [
-    "Traffic Lights and Pedestrian Walk Signals",
+    "Dead Animal Collection",
     "Parking Enforcement",
+    "Dockless Vehicle Parking Complaint",
+    "Traffic Lights and Pedestrian Walk Signals",
     "Bulk Collection",
     "Pothole",
     "DOEE - LIHEAP",
-    "Dead Animal Collection",
     "Public Space Litter Can-Collection",
     "Illegal Dumping",
     "Sanitation Enforcement",
@@ -1606,78 +1642,23 @@
    ],
    "blocks": [
     {
-     "block": "1900 block of C STREET SE",
-     "lat": 38.885,
-     "lon": -76.977,
-     "r": [
-      [
-       0,
-       "2026-12-08",
-       null,
-       1
-      ],
-      [
-       1,
-       "2026-12-08",
-       "2026-12-08",
-       0
-      ],
-      [
-       2,
-       "2026-12-06",
-       null,
-       1
-      ],
-      [
-       4,
-       "2026-12-04",
-       "2026-12-04",
-       0
-      ],
-      [
-       1,
-       "2026-12-03",
-       "2026-12-04",
-       0
-      ],
-      [
-       4,
-       "2026-11-30",
-       "2026-11-30",
-       0
-      ],
-      [
-       4,
-       "2026-11-25",
-       "2026-11-25",
-       0
-      ],
-      [
-       1,
-       "2026-11-15",
-       "2026-11-15",
-       0
-      ],
-      [
-       14,
-       "2026-11-11",
-       "2026-11-24",
-       0
-      ],
-      [
-       1,
-       "2026-11-11",
-       "2026-11-11",
-       0
-      ]
-     ]
-    },
-    {
      "block": "1900 block of MASSACHUSETTS AVENUE SE",
      "lat": 38.885,
      "lon": -76.973,
      "r": [
       [
+       0,
+       "2026-12-09",
+       null,
+       1
+      ],
+      [
+       1,
+       "2026-12-09",
+       "2026-12-09",
+       0
+      ],
+      [
        1,
        "2026-12-08",
        "2026-12-08",
@@ -1690,7 +1671,7 @@
        0
       ],
       [
-       5,
+       0,
        "2026-12-03",
        "2026-12-05",
        0
@@ -1746,12 +1727,98 @@
      ]
     },
     {
+     "block": "BARNEY CIRCLE",
+     "lat": 38.879,
+     "lon": -76.981,
+     "r": [
+      [
+       2,
+       "2026-12-09",
+       "2026-12-09",
+       0
+      ],
+      [
+       5,
+       "2026-11-18",
+       "2026-11-23",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "1900 block of C STREET SE",
+     "lat": 38.885,
+     "lon": -76.977,
+     "r": [
+      [
+       3,
+       "2026-12-08",
+       null,
+       1
+      ],
+      [
+       1,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       4,
+       "2026-12-06",
+       null,
+       1
+      ],
+      [
+       6,
+       "2026-12-04",
+       "2026-12-04",
+       0
+      ],
+      [
+       1,
+       "2026-12-03",
+       "2026-12-04",
+       0
+      ],
+      [
+       6,
+       "2026-11-30",
+       "2026-11-30",
+       0
+      ],
+      [
+       6,
+       "2026-11-25",
+       "2026-11-25",
+       0
+      ],
+      [
+       1,
+       "2026-11-15",
+       "2026-11-15",
+       0
+      ],
+      [
+       15,
+       "2026-11-11",
+       "2026-11-24",
+       0
+      ],
+      [
+       1,
+       "2026-11-11",
+       "2026-11-11",
+       0
+      ]
+     ]
+    },
+    {
      "block": "1700 block of POTOMAC AVENUE SE",
      "lat": 38.883,
      "lon": -76.98,
      "r": [
       [
-       3,
+       5,
        "2026-12-04",
        "2026-12-08",
        0
@@ -1777,13 +1844,13 @@
      "lon": -76.977,
      "r": [
       [
-       6,
+       7,
        "2026-12-03",
        "2026-12-04",
        0
       ],
       [
-       10,
+       11,
        "2026-11-20",
        null,
        1
@@ -1822,19 +1889,19 @@
      "lon": -76.977,
      "r": [
       [
-       0,
+       3,
        "2026-11-30",
        null,
        1
       ],
       [
-       0,
+       3,
        "2026-11-28",
        "2026-11-28",
        0
       ],
       [
-       0,
+       3,
        "2026-11-28",
        "2026-11-28",
        0
@@ -1847,7 +1914,7 @@
      "lon": -76.976,
      "r": [
       [
-       3,
+       5,
        "2026-11-30",
        "2026-11-30",
        0
@@ -1860,13 +1927,13 @@
      "lon": -76.972,
      "r": [
       [
-       7,
+       8,
        "2026-11-30",
        "2026-11-30",
        0
       ],
       [
-       7,
+       8,
        "2026-11-23",
        "2026-11-24",
        0
@@ -1879,7 +1946,7 @@
      "lon": -76.971,
      "r": [
       [
-       8,
+       9,
        "2026-11-27",
        "2026-11-30",
        0
@@ -1892,7 +1959,7 @@
      "lon": -76.969,
      "r": [
       [
-       9,
+       10,
        "2026-11-23",
        "2026-11-24",
        0
@@ -1924,7 +1991,7 @@
      "lon": -76.981,
      "r": [
       [
-       11,
+       12,
        "2026-11-19",
        null,
        1
@@ -1937,28 +2004,15 @@
      "lon": -76.977,
      "r": [
       [
-       0,
+       3,
        "2026-11-18",
        "2026-11-19",
        0
       ],
       [
-       0,
-       "2026-11-18",
-       "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "BARNEY CIRCLE",
-     "lat": 38.879,
-     "lon": -76.981,
-     "r": [
-      [
        3,
        "2026-11-18",
-       "2026-11-23",
+       "2026-11-19",
        0
       ]
      ]
@@ -1969,13 +2023,13 @@
      "lon": -76.978,
      "r": [
       [
-       12,
+       13,
        "2026-11-17",
        "2026-11-17",
        0
       ],
       [
-       13,
+       14,
        "2026-11-16",
        "2026-11-17",
        0
@@ -2050,7 +2104,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-09T07:43:26Z",
+  "generated_at": "2026-12-10T07:43:47Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -2065,7 +2119,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-09): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-10): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -2082,14 +2136,14 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-09"
+   "measured": "2026-12-10"
   },
   "primary": "house",
   "house": {
    "median_12mo": 986750,
    "count_12mo": 54,
-   "median_prev_12mo": 935000,
-   "count_prev_12mo": 79
+   "median_prev_12mo": 925000,
+   "count_prev_12mo": 78
   },
   "condo": {
    "median_12mo": 662500,
@@ -2273,7 +2327,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-09T07:43:26Z",
+  "generated_at": "2026-12-10T07:43:47Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2293,11 +2347,11 @@
    }
   ],
   "curb": {
-   "active_this_week": 10,
+   "active_this_week": 9,
    "starting_next_7d": 2,
-   "reserved_ft": 1012,
+   "reserved_ft": 968,
    "long_running_90d": 5,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-09: newest permit issued 2026-12-09, newest record update 2026-12-09, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-10: newest permit issued 2026-12-10, newest record update 2026-12-10, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -2309,24 +2363,24 @@
     },
     {
      "type": "Utility & DDOT work",
-     "count": 3
+     "count": 2
     }
    ],
    "upcoming": [
     {
-     "type": "Utility & DDOT work",
-     "block": "200 block of 19th Street SE",
-     "start": "2026-12-09",
-     "end": "2026-12-10",
-     "ft": 176,
-     "hours": "7:30 am\u20133 pm"
+     "type": "Construction staging",
+     "block": "1800 block of Independence Avenue SE",
+     "start": "2026-12-14",
+     "end": "2027-02-06",
+     "ft": 66,
+     "hours": "9:30 am\u20133:30 pm"
     },
     {
      "type": "Utility & DDOT work",
-     "block": "300 block of 19th Street SE",
-     "start": "2026-12-09",
-     "end": "2026-12-10",
-     "ft": 66,
+     "block": "1900 block of Independence Avenue SE",
+     "start": "2026-12-16",
+     "end": "2026-12-17",
+     "ft": 198,
      "hours": "7:30 am\u20133 pm"
     }
    ]
@@ -2422,14 +2476,14 @@
    },
    {
     "type": "Illegal Dumping",
-    "median_days": 3.57,
-    "city_median_days": 3.88,
-    "closed_n": 30
+    "median_days": 3.51,
+    "city_median_days": 3.87,
+    "closed_n": 29
    },
    {
     "type": "Pothole",
     "median_days": 6.04,
-    "city_median_days": 3.54,
+    "city_median_days": 3.51,
     "closed_n": 27
    },
    {
@@ -2441,7 +2495,7 @@
    {
     "type": "Sanitation Enforcement",
     "median_days": 2.13,
-    "city_median_days": 1.09,
+    "city_median_days": 1.11,
     "closed_n": 15
    },
    {
@@ -2460,7 +2514,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-09T07:43:26Z",
+  "generated_at": "2026-12-10T07:43:47Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2544,7 +2598,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-09T07:43:26Z",
+  "generated_at": "2026-12-10T07:43:47Z",
   "archive_days": 180,
   "sources": [
    {
@@ -2623,9 +2677,9 @@
    {
     "name": "Hill Rag",
     "url": "https://www.hillrag.com/",
-    "state": "ok",
-    "matched": 7,
-    "fetched": 1
+    "state": "error: ParseError",
+    "matched": 0,
+    "failed": 1
    },
    {
     "name": "The DC Line",
@@ -3000,8 +3054,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-09T07:43:26Z",
-  "today": "2026-12-09",
+  "generated_at": "2026-12-10T07:43:47Z",
+  "today": "2026-12-10",
   "days_ahead": 30,
   "sources": [
    {
@@ -3099,7 +3153,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-09T07:43:26Z",
+  "generated_at": "2026-12-10T07:43:47Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -14003,7 +14057,7 @@
     "trash_day": null,
     "recycling_day": null,
     "leaf_zone": "6B",
-    "leaf_done": false,
+    "leaf_done": true,
     "schools": {
      "elementary": "dcps_333",
      "middle": "dcps_428",
@@ -14603,7 +14657,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-09T07:43:26Z",
+  "generated_at": "2026-12-10T07:43:47Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
