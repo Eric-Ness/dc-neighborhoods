@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-13T07:41:19Z",
+ "generated_at": "2026-12-14T07:50:11Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1021,19 +1021,6 @@
    "smd": "7D05"
   },
   {
-   "id": "SB2600213",
-   "issued": "2026-11-25T05:00:00Z",
-   "group": "Renovation & repair",
-   "type": "CONSTRUCTION",
-   "subtype": "MISCELLANEOUS",
-   "address": "2001 EAST CAPITOL ST SE 20003",
-   "work": "Historic\r\n\r\nTemporary Geotechnical Soil Borings. Number of Borings: 5. Diameter of Boreholes: 8 inches. Depth of Borings: 60 to 75 ft. Drilling Method: 3.25 inch HSA. Abandonment Method: Installing temporary PVC pipe in 1 boring to obtain 24 hour water level readings. Tremie Grouting with Bentonite grout",
-   "zoning": "UNZONED",
-   "lat": 38.8885,
-   "lon": -76.97551,
-   "smd": "7D05"
-  },
-  {
    "id": "AH2700242",
    "issued": "2026-11-25T05:00:00Z",
    "group": "Renovation & repair",
@@ -1044,6 +1031,19 @@
    "zoning": "UNZONED",
    "lat": 38.88987,
    "lon": -76.97294,
+   "smd": "7D05"
+  },
+  {
+   "id": "SB2600213",
+   "issued": "2026-11-25T05:00:00Z",
+   "group": "Renovation & repair",
+   "type": "CONSTRUCTION",
+   "subtype": "MISCELLANEOUS",
+   "address": "2001 EAST CAPITOL ST SE 20003",
+   "work": "Historic\r\n\r\nTemporary Geotechnical Soil Borings. Number of Borings: 5. Diameter of Boreholes: 8 inches. Depth of Borings: 60 to 75 ft. Drilling Method: 3.25 inch HSA. Abandonment Method: Installing temporary PVC pipe in 1 boring to obtain 24 hour water level readings. Tremie Grouting with Bentonite grout",
+   "zoning": "UNZONED",
+   "lat": 38.8885,
+   "lon": -76.97551,
    "smd": "7D05"
   },
   {
@@ -1088,12 +1088,12 @@
  ],
  "requests": {
   "total": 44,
-  "previous_total": 27,
+  "previous_total": 26,
   "by_type": [
    {
     "type": "Parking Enforcement",
     "count": 18,
-    "previous": 13
+    "previous": 12
    },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
@@ -2045,12 +2045,12 @@
     "previous": 0
    },
    {
-    "offense": "BURGLARY",
+    "offense": "HOMICIDE",
     "count": 0,
     "previous": 1
    },
    {
-    "offense": "HOMICIDE",
+    "offense": "BURGLARY",
     "count": 0,
     "previous": 1
    }
@@ -2085,7 +2085,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-13T07:41:19Z",
+  "generated_at": "2026-12-14T07:50:11Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -2100,7 +2100,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-13): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-14): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -2117,7 +2117,7 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-13"
+   "measured": "2026-12-14"
   },
   "primary": "house",
   "house": {
@@ -2317,7 +2317,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-13T07:41:19Z",
+  "generated_at": "2026-12-14T07:50:11Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2337,15 +2337,15 @@
    }
   ],
   "curb": {
-   "active_this_week": 8,
-   "starting_next_7d": 2,
-   "reserved_ft": 792,
+   "active_this_week": 9,
+   "starting_next_7d": 3,
+   "reserved_ft": 1166,
    "long_running_90d": 4,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-13: newest permit issued 2026-12-13, newest record update 2026-12-13, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-14: newest permit issued 2026-12-14, newest record update 2026-12-14, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
-     "count": 4
+     "count": 5
     },
     {
      "type": "Lead pipe replacement",
@@ -2372,6 +2372,14 @@
      "end": "2026-12-17",
      "ft": 198,
      "hours": "7:30 am\u20133 pm"
+    },
+    {
+     "type": "Construction staging",
+     "block": "800 block of 17th Street SE",
+     "start": "2026-12-21",
+     "end": "2027-01-19",
+     "ft": 374,
+     "hours": "9:30 am\u20133:30 pm"
     }
    ]
   },
@@ -2456,13 +2464,13 @@
     "type": "Parking Enforcement",
     "median_days": 0.06,
     "city_median_days": 0.05,
-    "closed_n": 156
+    "closed_n": 155
    },
    {
     "type": "DC Government Information",
     "median_days": 0.0,
     "city_median_days": 0.0,
-    "closed_n": 60
+    "closed_n": 53
    },
    {
     "type": "Illegal Dumping",
@@ -2485,7 +2493,7 @@
    {
     "type": "Sanitation Enforcement",
     "median_days": 2.13,
-    "city_median_days": 1.1,
+    "city_median_days": 1.09,
     "closed_n": 15
    },
    {
@@ -2504,7 +2512,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-13T07:41:19Z",
+  "generated_at": "2026-12-14T07:50:11Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2577,11 +2585,11 @@
    ],
    "clips": [],
    "screened": 0,
-   "note": "The Library of Congress search could not be reached this run (8 pages would not load). Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
+   "note": "The Library of Congress search could not be reached this run (HTTPError). Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
   }
  },
  "news": {
-  "generated_at": "2026-12-13T07:41:19Z",
+  "generated_at": "2026-12-14T07:50:11Z",
   "archive_days": 180,
   "sources": [
    {
@@ -3044,8 +3052,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-13T07:41:19Z",
-  "today": "2026-12-13",
+  "generated_at": "2026-12-14T07:50:11Z",
+  "today": "2026-12-14",
   "days_ahead": 30,
   "sources": [
    {
@@ -3143,7 +3151,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-13T07:41:19Z",
+  "generated_at": "2026-12-14T07:50:11Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -14647,7 +14655,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-13T07:41:19Z",
+  "generated_at": "2026-12-14T07:50:11Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
