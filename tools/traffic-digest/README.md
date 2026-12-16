@@ -1,0 +1,62 @@
+# Daily traffic email
+
+A Cloudflare Worker that emails, every morning at 12:00 UTC (7 a.m. Eastern in winter, 8 a.m. in summer), yesterday's
+visits and page views for every site in the Cloudflare account:
+
+- totals for all sites, and the change from the same day a week earlier
+- one table per project (DC neighborhoods, data sites, visualizedata.org, other sites), busiest site first
+- the known sites that had no counted visits, so a site whose analytics stopped is visible
+- the ten most-viewed pages
+
+The numbers come from Cloudflare Web Analytics, the beacon Cloudflare adds to each page. It runs only in browsers, so
+bots and crawlers aren't counted. Days run midnight to midnight Eastern time. talkingpoints.net isn't on Cloudflare,
+so it doesn't appear.
+
+If the analytics query fails (an expired token, say), the email still goes out, with the error in it.
+
+## One-time setup
+
+1. **Token.** dash.cloudflare.com > My Profile > API Tokens > Create Token > Custom token, with one permission:
+   Account > Account Analytics > Read. Give it no other permissions.
+2. **Recipient.** The address in `REPORT_TO` and `send_email` (ericness@hotmail.com) must be a verified destination
+   address: Email > Email Routing > Destination addresses, on any zone. If it isn't listed there, add it and click
+   the link in the email Cloudflare sends.
+3. **Sender.** `REPORT_FROM` (traffic@visualizedata.dev) must be on a zone with Email Routing turned on. It doesn't
+   need a routing rule.
+4. **Secrets**, from the repository folder. Clear any API token first, so wrangler uses your login:
+
+   ```powershell
+   Remove-Item Env:CLOUDFLARE_API_TOKEN -ErrorAction SilentlyContinue
+   npx --yes wrangler@4.156.0 whoami
+   npx --yes wrangler@4.156.0 secret put ACCOUNT_ID -c tools/traffic-digest/wrangler.jsonc
+   npx --yes wrangler@4.156.0 secret put CF_API_TOKEN -c tools/traffic-digest/wrangler.jsonc
+   ```
+
+   `whoami` prints the account id to paste at the first prompt; paste the token at the second. On the first
+   `secret put`, wrangler offers to create the Worker: say yes.
+5. **Deploy:**
+
+   ```powershell
+   npx --yes wrangler@4.156.0 deploy -c tools/traffic-digest/wrangler.jsonc
+   ```
+
+## Trying it without waiting a day
+
+In the dashboard: Workers & Pages > traffic-digest > Settings > Trigger Events, then use the cron's test
+button if your dashboard shows one. Or run it locally, which shows the report in the browser without sending it:
+
+```powershell
+# .dev.vars in tools/traffic-digest (the repository's .gitignore already keeps .dev.vars out of git):
+#   ACCOUNT_ID=<id>
+#   CF_API_TOKEN=<token>
+npx --yes wrangler@4.156.0 dev -c tools/traffic-digest/wrangler.jsonc
+```
+
+Then open http://localhost:8787/ (add `?text` for the plain-text version).
+
+## Changing it
+
+- Another recipient: change `REPORT_TO` and `destination_address` together, and verify the new address (step 2).
+- Another time: change `triggers.crons`. Cron times are UTC.
+- A new project's sites: add them to `GROUPS` in `worker.js`. The DC neighborhood list comes from
+  `site/src/data/index.json` each time the Worker is deployed.

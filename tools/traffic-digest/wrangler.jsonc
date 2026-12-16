@@ -1,0 +1,20 @@
+// The daily traffic email for every site in the Cloudflare account. See README.md in this folder.
+{
+  "name": "traffic-digest",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  // 12:00 UTC: 7 a.m. Eastern in winter, 8 a.m. in summer. Cron times are always UTC.
+  "triggers": { "crons": ["0 12 * * *"] },
+  "vars": {
+    // The address it sends from: any address on a zone with Email Routing turned on.
+    "REPORT_FROM": "traffic@visualizedata.dev",
+    // Where it goes. It must be a verified destination address in Email Routing.
+    "REPORT_TO": "ericness@hotmail.com"
+  },
+  // Sending is limited to that one verified address.
+  "send_email": [{ "name": "EMAIL", "destination_address": "ericness@hotmail.com" }]
+  // Two secrets are set with `wrangler secret put`, never here: CF_API_TOKEN (a token with only Account > Account
+  // Analytics > Read) and ACCOUNT_ID (the 32-character id that `npx wrangler whoami` prints).
+}

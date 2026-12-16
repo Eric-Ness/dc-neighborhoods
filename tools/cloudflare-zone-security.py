@@ -5,6 +5,7 @@ Cloudflare account, this:
 
   - sets the minimum TLS version to 1.2, so browsers can no longer connect with TLS 1.0 or 1.1
     (a zone already at 1.2 or 1.3 is left alone);
+  - turns on Always Use HTTPS, so a plain http:// request gets a redirect to https:// instead of the page;
   - limits TLS 1.2 to forward-secret cipher suites (ECDHE with AES-GCM or ChaCha20), so a stolen
     key can't decrypt recorded traffic. TLS 1.3 is always forward-secret and isn't affected.
     Cloudflare allows this only with the paid Advanced Certificate Manager add-on; without it
@@ -150,6 +151,16 @@ class Zone:
         self.write("PATCH", "/settings/min_tls_version", {"value": MIN_TLS}, "change zone settings", perm)
         return f"raised TLS minimum {cur} -> {MIN_TLS}"
 
+    def https(self) -> str:
+        perm = "Zone > Zone Settings > Edit"
+        cur = self.get("/settings/always_use_https", "read zone settings", perm)["value"]
+        if cur == "on":
+            return "http already redirects to https"
+        if not self.apply:
+            return "would redirect http to https (Always Use HTTPS)"
+        self.write("PATCH", "/settings/always_use_https", {"value": "on"}, "change zone settings", perm)
+        return "http now redirects to https"
+
     def ciphers(self) -> str:
         perm = "Zone > Zone Settings > Edit"
         cur = self.get("/settings/ciphers", "read zone settings", perm)["value"] or []
@@ -247,7 +258,7 @@ def main() -> int:
                 continue
             z = Zone(token, zone["id"], domain, args.apply)
             notes = []
-            for name, step in (("TLS", z.tls), ("ciphers", z.ciphers), ("CAA", z.caa), ("DNSSEC", z.dnssec)):
+            for name, step in (("TLS", z.tls), ("https", z.https), ("ciphers", z.ciphers), ("CAA", z.caa), ("DNSSEC", z.dnssec)):
                 try:
                     notes.append(step())
                 except ApiError as e:

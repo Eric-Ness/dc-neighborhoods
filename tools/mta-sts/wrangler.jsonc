@@ -1,0 +1,23 @@
+// The MTA-STS policy Worker for the zones that receive mail through Cloudflare Email Routing (the datasites .dev
+// domains). Each route attaches mta-sts.<zone> as a custom domain; Cloudflare adds its DNS record and certificate.
+// To cover another such zone, add its route here, deploy, and run tools/cloudflare-mail-hardening.py --apply.
+{
+  "name": "mta-sts",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "mta-sts.airdata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.carbondata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.climatedata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.economicdata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.electiondata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.healthdata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.housingdata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.justicedata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.satellitedata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.visualizedata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.waterdata.dev", "custom_domain": true },
+    { "pattern": "mta-sts.wildfiredata.dev", "custom_domain": true }
+  ]
+}
