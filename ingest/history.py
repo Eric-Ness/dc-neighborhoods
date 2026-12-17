@@ -17,6 +17,7 @@ from __future__ import annotations
 
 import http.client
 import json
+import os
 import re
 import sys
 import time
@@ -754,8 +755,28 @@ def build(geom: dict, hood: dict, now: float) -> dict:
             {"name": "Evening Star (Washington, D.C.), Chronicling America, Library of Congress; public domain", "url": STAR_ITEM},
         ],
         "buildings": build_buildings(geom),
-        "archive": cached_archive(hood["slug"], now) or build_archive(hood["slug"], now),
+        "archive": cached_archive(hood["slug"], now) or uncached_archive(hood["slug"], now),
     }
+
+
+# Neighborhoods whose week was not in archive_cache this run; run.py reports them so a lapsed prefetch gets noticed.
+UNCACHED: list[str] = []
+
+
+def uncached_archive(slug: str, now: float) -> dict:
+    """On GitHub's runners loc.gov refuses every search, and waiting out its timeouts for each neighborhood made the
+    nightly run hit its time limit (Dec 15-17, 2026, after the cache ran out on Dec 13). There the week is left
+    empty until ingest/prefetch_archive.py fills it; anywhere else it is searched live."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return build_archive(slug, now)
+    UNCACHED.append(slug)
+    section = build_archive(None, now)  # the empty section with this week's label, no search
+    cfg = ARCHIVE.get(slug)
+    if cfg:
+        section["terms"] = cfg["terms"]
+        section["note"] = "This week's clips from the Evening Star have not been fetched yet. " + section["note"].split(
+            "this neighborhood yet. ", 1)[-1]
+    return section
 
 
 def check(section: dict) -> list[str]:

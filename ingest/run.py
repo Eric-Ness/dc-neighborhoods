@@ -423,6 +423,11 @@ def main() -> int:
     with ThreadPoolExecutor(WORKERS) as pool:
         for hood, data in zip(hoods, pool.map(one, hoods)):
             outputs[hood["slug"]] = data
+    if uncached := sorted(importlib.import_module("history").UNCACHED):
+        # "::warning::" shows on the run's summary page; the clips need ingest/prefetch_archive.py run from home.
+        print(f"::warning::No archive_cache for this week's 1926 clips in {len(uncached)} neighborhoods "
+              f"({', '.join(uncached[:5])}{', ...' if len(uncached) > 5 else ''}). Run ingest/prefetch_archive.py "
+              "from a home connection and commit ingest/archive_cache.", flush=True)
     index = [
         {"slug": h["slug"], "name": h["name"], "hosts": h["hosts"], "redirect_hosts": h["redirect_hosts"]}
         for h in config["neighborhoods"]
