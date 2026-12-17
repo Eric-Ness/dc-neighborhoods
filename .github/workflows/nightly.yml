@@ -25,7 +25,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 150  # 40 neighborhoods took 55-70 minutes in November 2026; DC retries can add more (a push run takes a few)
+    timeout-minutes: 150  # 40 neighborhoods took 55-70 minutes one at a time in November 2026; four at a time since Dec 17, 2026
     env:
       # Until the Cloudflare token is added as a repo secret, ingest and build still run; only deploy is skipped.
       HAS_CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
@@ -43,7 +43,10 @@ jobs:
         id: ingest
         if: github.event_name != 'push'
         continue-on-error: true
-        run: python ingest/run.py --check
+        # -u prints each neighborhood as it finishes (buffered output was lost when the Dec 15-17, 2026 runs were
+        # cancelled). The step's own limit, under the job's, leaves time to fall back and redeploy the last good data;
+        # when the job limit was hit instead, every later step was skipped and nothing deployed.
+        run: timeout 110m python -u ingest/run.py --check
 
       - name: Fall back to the last good snapshot
         if: steps.ingest.outcome == 'failure'
@@ -57,7 +60,7 @@ jobs:
         id: crime
         if: github.event_name != 'push'
         continue-on-error: true
-        run: python ingest/crime.py --check
+        run: timeout 15m python -u ingest/crime.py --check
 
       - name: Keep the last good crime counts
         if: steps.crime.outcome == 'failure'

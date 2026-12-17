@@ -17,8 +17,11 @@ import importlib
 import json
 import re
 import sys
+import threading
 import time
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from contextlib import nullcontext
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -50,6 +53,13 @@ FORBIDDEN_KEYS = {"OWNER_NAME", "OWNERNAME", "OWNNAME", "OWNER", "PERMIT_APPLICA
 
 # Extra sections, one module each (see ingest/MODULES.md). Order is the order they run.
 MODULES = ("homes", "streets", "history", "news", "events", "blocks", "transit")
+
+# Neighborhoods built at once. DC's map servers take up to 17 s per page of results (Dec 2026), and one at a time
+# the 40 sites ran past the workflow's 150-minute limit on Dec 15-17, 2026. Four keeps DC's load modest.
+WORKERS = 4
+# Modules that pace their requests to outside sites (robots.txt Crawl-delay, loc.gov, event calendars) assume one
+# caller at a time, so each runs for one neighborhood at a time; the DC queries and other modules run in parallel.
+ONE_AT_A_TIME = {name: threading.Lock() for name in ("history", "news", "events")}
 
 
 def years_in(start: float, end: float) -> list[int]:
@@ -325,7 +335,8 @@ def build(hood: dict, config: dict, now: float) -> dict:
         # A broken feed must not take down the core page; it is recorded and fails --check instead.
         try:
             mod = importlib.import_module(name)
-            extra[name] = mod.build(geom, hood, now)
+            with ONE_AT_A_TIME.get(name, nullcontext()):
+                extra[name] = mod.build(geom, hood, now)
         except Exception as exc:  # noqa: BLE001 - any feed failure is reported, never fatal here
             module_errors[name] = f"{type(exc).__name__}: {exc}"
             print(f"  {hood['slug']}: module {name} failed: {module_errors[name]}", file=sys.stderr)
@@ -394,16 +405,24 @@ def main() -> int:
     outputs: dict[str, dict] = {}
     # --only a,b rebuilds just those neighborhoods (the others keep their last snapshot), e.g. after a boundary change.
     only = next((a.split("=", 1)[1].split(",") for a in sys.argv if a.startswith("--only=")), None)
-    for hood in config["neighborhoods"]:
-        if not hood["enabled"] or (only and hood["slug"] not in only):
-            continue
+    hoods = [h for h in config["neighborhoods"] if h["enabled"] and (not only or h["slug"] in only)]
+    for name in MODULES:
+        importlib.import_module(name)  # once, before the threads start
+
+    def one(hood: dict) -> dict:
+        started = time.time()
         data = build(hood, config, now)
         (OUT_DIR / f"{hood['slug']}.json").write_text(json.dumps(data, indent=1), encoding="utf-8")
-        outputs[hood["slug"]] = data
         print(
             f"{hood['slug']}: {len(data['permits'])} permits, {data['requests']['total']} 311 requests, "
-            f"{data['crime']['total']} crime reports, {len(data['smds'])} SMDs"
+            f"{data['crime']['total']} crime reports, {len(data['smds'])} SMDs ({time.time() - started:.0f} s)",
+            flush=True,
         )
+        return data
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for hood, data in zip(hoods, pool.map(one, hoods)):
+            outputs[hood["slug"]] = data
     index = [
         {"slug": h["slug"], "name": h["name"], "hosts": h["hosts"], "redirect_hosts": h["redirect_hosts"]}
         for h in config["neighborhoods"]
