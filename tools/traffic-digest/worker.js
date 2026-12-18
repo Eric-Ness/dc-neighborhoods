@@ -182,21 +182,48 @@ export function mime({ from, to, subject, text, html }, now = new Date()) {
   ].join('\r\n');
 }
 
+/**
+ * True when the answer contradicts itself: a site's per-day total is below the views of one of its own top pages.
+ * The Dec 17, 2026 email had an empty per-site list while the top-pages list from the same window had views, so every
+ * site read 0 and -100%. Such an answer is asked for again rather than emailed.
+ */
+export function inconsistent(data) {
+  const acct = data?.viewer?.accounts?.[0] || {};
+  const day = byHost(acct.day);
+  return (acct.pages || []).some((p) => {
+    const host = (p.dimensions?.requestHost || '').toLowerCase().replace(/^www\./, '');
+    return (day.get(host)?.views || 0) < (p.count || 0);
+  });
+}
+
+const TRIES = 4;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
 /** Fetches yesterday's numbers (relative to `now`) and builds the email. Never throws: failures become an error email. */
-export async function report(env, now = new Date(), fetcher = fetch) {
+export async function report(env, now = new Date(), fetcher = fetch, wait = sleep) {
   const date = easternDate(now, -1);
   try {
     const query = buildQuery(env.ACCOUNT_ID, windowFor(date), windowFor(easternDate(now, -8)));
-    const res = await fetcher(GRAPHQL, {
-      method: 'POST',
-      headers: { authorization: `Bearer ${env.CF_API_TOKEN}`, 'content-type': 'application/json' },
-      body: JSON.stringify({ query }),
-    });
-    const body = await res.json().catch(() => null);
-    if (!res.ok || !body || body.errors?.length) {
-      throw new Error(`Analytics API answered ${res.status}: ${JSON.stringify(body?.errors || body).slice(0, 1500)}`);
+    let data;
+    for (let i = 1; i <= TRIES; i++) {
+      const res = await fetcher(GRAPHQL, {
+        method: 'POST',
+        headers: { authorization: `Bearer ${env.CF_API_TOKEN}`, 'content-type': 'application/json' },
+        body: JSON.stringify({ query }),
+      });
+      const body = await res.json().catch(() => null);
+      if (!res.ok || !body || body.errors?.length) {
+        throw new Error(`Analytics API answered ${res.status}: ${JSON.stringify(body?.errors || body).slice(0, 1500)}`);
+      }
+      data = body.data;
+      if (!inconsistent(data)) break;
+      if (i === TRIES) {
+        throw new Error(`After ${TRIES} tries the per-site totals still disagreed with the top pages `
+          + `(the per-site list had ${(data?.viewer?.accounts?.[0]?.day || []).length} rows), so no numbers were sent.`);
+      }
+      await wait(20000 * i);
     }
-    return { date, ...render(date, body.data) };
+    return { date, ...render(date, data) };
   } catch (e) {
     return { date, failed: true, ...renderError(date, e.message || String(e)) };
   }
