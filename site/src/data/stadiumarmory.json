@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-17T14:58:52Z",
+ "generated_at": "2026-12-18T07:40:23Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1110,24 +1110,11 @@
    "lat": 38.88987,
    "lon": -76.97294,
    "smd": "7D05"
-  },
-  {
-   "id": "BCIV2400065",
-   "issued": "2026-11-18T05:00:00Z",
-   "group": "Renovation & repair",
-   "type": "CONSTRUCTION",
-   "subtype": "CIVIL PLANS",
-   "address": "2001 EAST CAPITOL ST SE 20003",
-   "work": "Commission of Fine Arts jurisdiction area\r\n***FEDERAL \r\n\r\nThe proposed project will improve site security at the Armory by replacing two existing gatehouses and associated overhead canopies with new gatehouses that feature modern security profiles and capabilities. The project also includes asphalt replacement (Mill and Overlay) and restriping for a portion of the parking lot.\r\nDOEE s22536 & s2253",
-   "zoning": "UNZONED",
-   "lat": 38.8885,
-   "lon": -76.97551,
-   "smd": "7D05"
   }
  ],
  "requests": {
   "total": 45,
-  "previous_total": 29,
+  "previous_total": 30,
   "by_type": [
    {
     "type": "Parking Enforcement",
@@ -1150,6 +1137,11 @@
     "previous": 3
    },
    {
+    "type": "Dead Animal Collection",
+    "count": 3,
+    "previous": 0
+   },
+   {
     "type": "Illegal Dumping",
     "count": 2,
     "previous": 3
@@ -1157,16 +1149,6 @@
    {
     "type": "Public Space Litter Can-Collection",
     "count": 2,
-    "previous": 0
-   },
-   {
-    "type": "Dead Animal Collection",
-    "count": 2,
-    "previous": 0
-   },
-   {
-    "type": "Residential Parking Permit Violation",
-    "count": 1,
     "previous": 0
    },
    {
@@ -1218,11 +1200,21 @@
   "open": 8,
   "recent": [
    {
+    "type": "Dead Animal Collection",
+    "agency": "DPW",
+    "added": "2026-12-18T04:12:16Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "1900 block of MASSACHUSETTS AVENUE SE",
+    "lat": 38.885,
+    "lon": -76.973
+   },
+   {
     "type": "Parking Enforcement",
     "agency": "DPW",
     "added": "2026-12-17T14:38:02Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-17T18:18:26Z",
+    "status": "Closed",
     "block": "1900 block of MASSACHUSETTS AVENUE SE",
     "lat": 38.885,
     "lon": -76.973
@@ -1656,26 +1648,16 @@
     "block": "1900 block of MASSACHUSETTS AVENUE SE",
     "lat": 38.885,
     "lon": -76.973
-   },
-   {
-    "type": "Residential Parking Permit Violation",
-    "agency": "DPW",
-    "added": "2026-11-17T20:20:36Z",
-    "resolved": "2026-11-17T23:24:29Z",
-    "status": "Closed",
-    "block": "1800 block of POTOMAC AVENUE SE",
-    "lat": 38.883,
-    "lon": -76.978
    }
   ],
   "mapped": {
    "types": [
+    "Dead Animal Collection",
     "Parking Enforcement",
     "Public Space Litter Can-Collection",
     "Roadway Signs",
     "Traffic Safety Input",
     "DGS - Playground Repair",
-    "Dead Animal Collection",
     "Dockless Vehicle Parking Complaint",
     "Traffic Lights and Pedestrian Walk Signals",
     "Bulk Collection",
@@ -1685,8 +1667,7 @@
     "Sanitation Enforcement",
     "Tree Inspection",
     "Tree Pruning",
-    "DC How Am I Driving?",
-    "Residential Parking Permit Violation"
+    "DC How Am I Driving?"
    ],
    "blocks": [
     {
@@ -1696,72 +1677,78 @@
      "r": [
       [
        0,
-       "2026-12-17",
+       "2026-12-18",
        null,
        1
       ],
       [
-       0,
+       1,
+       "2026-12-17",
+       "2026-12-17",
+       0
+      ],
+      [
+       1,
        "2026-12-16",
        "2026-12-16",
        0
       ],
       [
-       0,
+       1,
        "2026-12-10",
-       "2026-12-10",
-       0
-      ],
-      [
-       5,
-       "2026-12-09",
        "2026-12-10",
        0
       ],
       [
        0,
        "2026-12-09",
+       "2026-12-10",
+       0
+      ],
+      [
+       1,
+       "2026-12-09",
        "2026-12-09",
        0
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        1
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       5,
+       0,
        "2026-12-03",
        "2026-12-05",
        0
       ],
       [
-       0,
+       1,
        "2026-12-03",
        "2026-12-03",
        0
       ],
       [
-       0,
+       1,
        "2026-11-24",
        "2026-11-24",
        0
       ],
       [
-       0,
+       1,
        "2026-11-20",
        "2026-11-20",
        0
       ],
       [
-       0,
+       1,
        "2026-11-18",
        "2026-11-18",
        0
@@ -1774,7 +1761,7 @@
      "lon": -76.977,
      "r": [
       [
-       1,
+       2,
        "2026-12-15",
        "2026-12-16",
        0
@@ -1787,7 +1774,7 @@
      "lon": -76.977,
      "r": [
       [
-       2,
+       3,
        "2026-12-15",
        null,
        1
@@ -1800,13 +1787,13 @@
      "lon": -76.972,
      "r": [
       [
-       3,
+       4,
        "2026-12-15",
        "2026-12-15",
        0
       ],
       [
-       4,
+       5,
        "2026-12-12",
        null,
        1
@@ -1856,7 +1843,7 @@
        1
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
@@ -1874,7 +1861,7 @@
        0
       ],
       [
-       0,
+       1,
        "2026-12-03",
        "2026-12-04",
        0
@@ -1912,7 +1899,7 @@
      "lon": -76.968,
      "r": [
       [
-       0,
+       1,
        "2026-12-03",
        "2026-12-04",
        0
@@ -1925,7 +1912,7 @@
      "lon": -76.977,
      "r": [
       [
-       1,
+       2,
        "2026-12-03",
        "2026-12-04",
        0
@@ -1944,7 +1931,7 @@
      "lon": -76.976,
      "r": [
       [
-       0,
+       1,
        "2026-12-02",
        "2026-12-02",
        0
@@ -1957,7 +1944,7 @@
      "lon": -76.976,
      "r": [
       [
-       0,
+       1,
        "2026-12-01",
        "2026-12-01",
        0
@@ -2034,13 +2021,13 @@
      "lon": -76.977,
      "r": [
       [
-       0,
+       1,
        "2026-11-23",
        "2026-11-23",
        0
       ],
       [
-       0,
+       1,
        "2026-11-20",
        "2026-11-20",
        0
@@ -2075,19 +2062,6 @@
        7,
        "2026-11-18",
        "2026-11-19",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "1800 block of POTOMAC AVENUE SE",
-     "lat": 38.883,
-     "lon": -76.978,
-     "r": [
-      [
-       16,
-       "2026-11-17",
-       "2026-11-17",
        0
       ]
      ]
@@ -2160,7 +2134,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-17T14:58:52Z",
+  "generated_at": "2026-12-18T07:40:23Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -2175,7 +2149,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-17): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-18): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -2192,20 +2166,20 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-17"
+   "measured": "2026-12-18"
   },
   "primary": "house",
   "house": {
    "median_12mo": 986750,
    "count_12mo": 54,
-   "median_prev_12mo": 925000,
-   "count_prev_12mo": 78
+   "median_prev_12mo": 935000,
+   "count_prev_12mo": 77
   },
   "condo": {
-   "median_12mo": 635000,
-   "count_12mo": 15,
-   "median_prev_12mo": 660000,
-   "count_prev_12mo": 20
+   "median_12mo": 507000,
+   "count_12mo": 13,
+   "median_prev_12mo": 672500,
+   "count_prev_12mo": 22
   },
   "last_60d": {
    "median": 783500,
@@ -2214,8 +2188,8 @@
    "ppsf_count": 10
   },
   "above_assessment_12mo": {
-   "n": 47,
-   "of": 69
+   "n": 46,
+   "of": 67
   },
   "by_month": [
    {
@@ -2401,7 +2375,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-17T14:58:52Z",
+  "generated_at": "2026-12-18T07:40:23Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2425,7 +2399,7 @@
    "starting_next_7d": 1,
    "reserved_ft": 1144,
    "long_running_90d": 4,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-17: newest permit issued 2026-12-17, newest record update 2026-12-17, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-18: newest permit issued 2026-12-17, newest record update 2026-12-17, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -2530,7 +2504,7 @@
   "service": [
    {
     "type": "Parking Enforcement",
-    "median_days": 0.06,
+    "median_days": 0.07,
     "city_median_days": 0.05,
     "closed_n": 155
    },
@@ -2538,18 +2512,18 @@
     "type": "DC Government Information",
     "median_days": 0.0,
     "city_median_days": 0.0,
-    "closed_n": 53
+    "closed_n": 52
    },
    {
     "type": "Illegal Dumping",
     "median_days": 3.5,
-    "city_median_days": 3.9,
+    "city_median_days": 3.91,
     "closed_n": 28
    },
    {
     "type": "Pothole",
     "median_days": 6.04,
-    "city_median_days": 3.36,
+    "city_median_days": 3.35,
     "closed_n": 27
    },
    {
@@ -2580,7 +2554,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-17T14:58:52Z",
+  "generated_at": "2026-12-18T07:40:23Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2653,11 +2627,11 @@
    ],
    "clips": [],
    "screened": 0,
-   "note": "The Library of Congress search could not be reached this run (10 pages would not load). Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
+   "note": "This week's clips from the Evening Star have not been fetched yet. Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
   }
  },
  "news": {
-  "generated_at": "2026-12-17T14:58:52Z",
+  "generated_at": "2026-12-18T07:40:23Z",
   "archive_days": 180,
   "sources": [
    {
@@ -2736,16 +2710,16 @@
    {
     "name": "Hill Rag",
     "url": "https://www.hillrag.com/",
-    "state": "ok",
-    "matched": 5,
-    "fetched": 1
+    "state": "error: ParseError",
+    "matched": 0,
+    "failed": 1
    },
    {
     "name": "The DC Line",
     "url": "https://thedcline.org/",
-    "state": "ok",
-    "matched": 2,
-    "fetched": 1
+    "state": "error: HTTPError",
+    "matched": 0,
+    "failed": 1
    },
    {
     "name": "ANC 7D",
@@ -2814,7 +2788,7 @@
     "name": "DDOT",
     "url": "https://ddot.dc.gov/newsroom",
     "state": "ok",
-    "matched": 0,
+    "matched": 1,
     "fetched": 1
    },
    {
@@ -2826,6 +2800,13 @@
    }
   ],
   "items": [
+   {
+    "title": "DDOT Announces Completion of Pennsylvania and Potomac Avenues, SE Intersection Improvement Project",
+    "url": "https://ddot.dc.gov/release/ddot-announces-completion-pennsylvania-and-potomac-avenues-se-intersection-improvement",
+    "source": "DDOT",
+    "published": "2026-12-17T19:05:58Z",
+    "first_seen": "2026-12-18T07:40:23Z"
+   },
    {
     "title": "December 14, 2027, ANC 7D Public Meeting",
     "url": "https://oanc.dc.gov/event/december-14-2027-anc-7d-public-meeting",
@@ -3190,8 +3171,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-17T14:58:52Z",
-  "today": "2026-12-17",
+  "generated_at": "2026-12-18T07:40:23Z",
+  "today": "2026-12-18",
   "days_ahead": 30,
   "sources": [
    {
@@ -3289,7 +3270,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-17T14:58:52Z",
+  "generated_at": "2026-12-18T07:40:23Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -14793,7 +14774,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-17T14:58:52Z",
+  "generated_at": "2026-12-18T07:40:23Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
