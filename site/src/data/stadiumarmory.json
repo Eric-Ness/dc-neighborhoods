@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-18T07:40:23Z",
+ "generated_at": "2026-12-19T07:39:27Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -995,6 +995,19 @@
  },
  "permits": [
   {
+   "id": "SB2700057",
+   "issued": "2026-12-16T05:00:00Z",
+   "group": "Renovation & repair",
+   "type": "CONSTRUCTION",
+   "subtype": "MISCELLANEOUS",
+   "address": "1900 MASSACHUSETTS AVE SE 20003",
+   "work": "Drilling one (1) soil boring with a 3.25 inch hollow stem auger and perform standard penetration test (SPT) to a depth of 15 feet below existing ground.",
+   "zoning": "HE-3",
+   "lat": 38.88514,
+   "lon": -76.97307,
+   "smd": "7F07"
+  },
+  {
    "id": "SB2700045",
    "issued": "2026-12-15T05:00:00Z",
    "group": "Renovation & repair",
@@ -1113,23 +1126,18 @@
   }
  ],
  "requests": {
-  "total": 45,
-  "previous_total": 30,
+  "total": 41,
+  "previous_total": 34,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 17,
-    "previous": 14
+    "count": 16,
+    "previous": 15
    },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
-    "count": 6,
-    "previous": 1
-   },
-   {
-    "type": "Pothole",
-    "count": 3,
-    "previous": 0
+    "count": 4,
+    "previous": 3
    },
    {
     "type": "DOEE - LIHEAP",
@@ -1145,6 +1153,11 @@
     "type": "Illegal Dumping",
     "count": 2,
     "previous": 3
+   },
+   {
+    "type": "Pothole",
+    "count": 2,
+    "previous": 1
    },
    {
     "type": "Public Space Litter Can-Collection",
@@ -1608,46 +1621,6 @@
     "block": "KENTUCKY AVENUE SE AND BARNEY CIRCLE SE",
     "lat": 38.879,
     "lon": -76.981
-   },
-   {
-    "type": "Traffic Lights and Pedestrian Walk Signals",
-    "agency": "DDOT",
-    "added": "2026-11-18T20:07:36Z",
-    "resolved": "2026-11-19T01:51:08Z",
-    "status": "Closed",
-    "block": "INDEPENDENCE AVENUE SE AND 19TH STREET SE",
-    "lat": 38.888,
-    "lon": -76.977
-   },
-   {
-    "type": "Pothole",
-    "agency": "DDOT",
-    "added": "2026-11-18T18:17:41Z",
-    "resolved": "2026-11-23T11:21:03Z",
-    "status": "Closed",
-    "block": "BARNEY CIRCLE",
-    "lat": 38.879,
-    "lon": -76.981
-   },
-   {
-    "type": "Traffic Lights and Pedestrian Walk Signals",
-    "agency": "DDOT",
-    "added": "2026-11-18T18:01:14Z",
-    "resolved": "2026-11-19T01:51:04Z",
-    "status": "Closed",
-    "block": "INDEPENDENCE AVENUE SE AND 19TH STREET SE",
-    "lat": 38.888,
-    "lon": -76.977
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-11-18T15:11:16Z",
-    "resolved": "2026-11-18T17:36:45Z",
-    "status": "Closed",
-    "block": "1900 block of MASSACHUSETTS AVENUE SE",
-    "lat": 38.885,
-    "lon": -76.973
    }
   ],
   "mapped": {
@@ -1746,12 +1719,6 @@
        "2026-11-20",
        "2026-11-20",
        0
-      ],
-      [
-       1,
-       "2026-11-18",
-       "2026-11-18",
-       0
       ]
      ]
     },
@@ -1821,12 +1788,6 @@
        6,
        "2026-12-09",
        "2026-12-09",
-       0
-      ],
-      [
-       9,
-       "2026-11-18",
-       "2026-11-23",
        0
       ]
      ]
@@ -2046,50 +2007,31 @@
        1
       ]
      ]
-    },
-    {
-     "block": "INDEPENDENCE AVENUE SE AND 19TH STREET SE",
-     "lat": 38.888,
-     "lon": -76.977,
-     "r": [
-      [
-       7,
-       "2026-11-18",
-       "2026-11-19",
-       0
-      ],
-      [
-       7,
-       "2026-11-18",
-       "2026-11-19",
-       0
-      ]
-     ]
     }
    ]
   }
  },
  "crime": {
-  "total": 8,
-  "previous_total": 3,
+  "total": 7,
+  "previous_total": 4,
   "by_offense": [
-   {
-    "offense": "THEFT/OTHER",
-    "count": 3,
-    "previous": 0
-   },
    {
     "offense": "ASSAULT W/DANGEROUS WEAPON",
     "count": 3,
     "previous": 1
    },
    {
-    "offense": "THEFT F/AUTO",
+    "offense": "THEFT/OTHER",
+    "count": 2,
+    "previous": 1
+   },
+   {
+    "offense": "MOTOR VEHICLE THEFT",
     "count": 1,
     "previous": 0
    },
    {
-    "offense": "MOTOR VEHICLE THEFT",
+    "offense": "THEFT F/AUTO",
     "count": 1,
     "previous": 0
    },
@@ -2134,7 +2076,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-18T07:40:23Z",
+  "generated_at": "2026-12-19T07:39:27Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -2149,7 +2091,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-18): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-19): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -2166,7 +2108,7 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-18"
+   "measured": "2026-12-19"
   },
   "primary": "house",
   "house": {
@@ -2178,8 +2120,8 @@
   "condo": {
    "median_12mo": 507000,
    "count_12mo": 13,
-   "median_prev_12mo": 672500,
-   "count_prev_12mo": 22
+   "median_prev_12mo": 675000,
+   "count_prev_12mo": 21
   },
   "last_60d": {
    "median": 783500,
@@ -2375,7 +2317,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-18T07:40:23Z",
+  "generated_at": "2026-12-19T07:39:27Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2399,7 +2341,7 @@
    "starting_next_7d": 1,
    "reserved_ft": 1144,
    "long_running_90d": 4,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-18: newest permit issued 2026-12-17, newest record update 2026-12-17, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-19: newest permit issued 2026-12-19, newest record update 2026-12-19, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -2426,16 +2368,16 @@
    ]
   },
   "trees": {
-   "total": 874,
+   "total": 872,
    "species": 80,
    "planted_5y": 145,
    "empty_boxes": 2,
-   "empty_boxes_note": "Counted from the layer's tree-box status (TBOX_STAT). 'Open' = an empty box ready to plant (2). Not counted: 'Proposed' = planting scheduled (27), 'Conflict'/'Utility' = empty but blocked (2), 'Retired' = box removed (6). 'total' is boxes with status 'Plant' whose condition is not Dead.",
+   "empty_boxes_note": "Counted from the layer's tree-box status (TBOX_STAT). 'Open' = an empty box ready to plant (2). Not counted: 'Proposed' = planting scheduled (27), 'Conflict'/'Utility' = empty but blocked (2), 'Retired' = box removed (7). 'total' is boxes with status 'Plant' whose condition is not Dead.",
    "condition": {
     "Good": 631,
     "Fair": 126,
     "Excellent": 91,
-    "Poor": 26
+    "Poor": 24
    },
    "dead": 21,
    "top_species": [
@@ -2445,7 +2387,7 @@
     },
     {
      "name": "Red oak",
-     "count": 65
+     "count": 64
     },
     {
      "name": "Red maple",
@@ -2499,14 +2441,14 @@
      "block": "1800 block of E St SE"
     }
    ],
-   "inventory_date": "2026-12-09"
+   "inventory_date": "2026-12-18"
   },
   "service": [
    {
     "type": "Parking Enforcement",
-    "median_days": 0.07,
+    "median_days": 0.06,
     "city_median_days": 0.05,
-    "closed_n": 155
+    "closed_n": 154
    },
    {
     "type": "DC Government Information",
@@ -2517,13 +2459,13 @@
    {
     "type": "Illegal Dumping",
     "median_days": 3.5,
-    "city_median_days": 3.91,
+    "city_median_days": 3.9,
     "closed_n": 28
    },
    {
     "type": "Pothole",
     "median_days": 6.04,
-    "city_median_days": 3.35,
+    "city_median_days": 3.33,
     "closed_n": 27
    },
    {
@@ -2535,13 +2477,13 @@
    {
     "type": "Sanitation Enforcement",
     "median_days": 2.13,
-    "city_median_days": 1.09,
+    "city_median_days": 1.1,
     "closed_n": 15
    },
    {
     "type": "Dead Animal Collection",
     "median_days": 1.18,
-    "city_median_days": 1.78,
+    "city_median_days": 1.77,
     "closed_n": 13
    },
    {
@@ -2554,7 +2496,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-18T07:40:23Z",
+  "generated_at": "2026-12-19T07:39:27Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2615,9 +2557,9 @@
    }
   },
   "archive": {
-   "week_label": "December 12\u201318, 1926",
-   "week_start": "1926-12-12",
-   "week_end": "1926-12-18",
+   "week_label": "December 19\u201325, 1926",
+   "week_start": "1926-12-19",
+   "week_end": "1926-12-25",
    "paper": "Evening Star",
    "terms": [
     "\"Congressional Cemetery\"",
@@ -2625,13 +2567,50 @@
     "\"Gallinger Hospital\"",
     "\"East Capitol street\""
    ],
-   "clips": [],
+   "clips": [
+    {
+     "date": "1926-12-20",
+     "page": 2,
+     "text": "Wilson of the eleventh precinct re quested the Gallinger Hospital au thorities to keep the man in custody until the mystery surrounding his wife's disappearance is cleared up.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-20/ed-1/?sp=2"
+    },
+    {
+     "date": "1926-12-21",
+     "page": 31,
+     "text": "Following her exoneration Miss Bur roughs was returned to Gallinger Hospital.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-21/ed-1/?sp=31"
+    },
+    {
+     "date": "1926-12-23",
+     "page": 1,
+     "text": "Dr. Knutt Houck, whose wife lias been missing since their mysterious j disappearance from their homo Wednesday a week ago, was put through a severe grilling by headquar ters detectives at Gallinger Hospital today, but the result, according to de tectives, gave them little additional Information toward a solution of Mrs. Houck\u2019s whereabouts.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-23/ed-1/?sp=1"
+    },
+    {
+     "date": "1926-12-23",
+     "page": 9,
+     "text": "Charles Webster, 40, Gallinger Hospital Mercil Mary Jones. 4 months, Children's Hospital.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-23/ed-1/?sp=9"
+    },
+    {
+     "date": "1926-12-25",
+     "page": 1,
+     "text": "Meanwhile, her husband, Dr. Knutt Houck, psychiatrist on the staff of St. Elizabeth\u2019s Hospital, awoke at Gallinger Municipal Hospital, where he is being held for observation and investigation in connection with Mrs. Houck\u2019s disappearance, to greet Christmas day in a happy and jovial frame of mind.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-25/ed-1/?sp=1"
+    },
+    {
+     "date": "1926-12-25",
+     "page": 10,
+     "text": "Naroissa Turner. 65, 1336 W st Eca Stewart. 43. Gallinger Hospital.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-25/ed-1/?sp=10"
+    }
+   ],
    "screened": 0,
-   "note": "This week's clips from the Evening Star have not been fetched yet. Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
+   "note": "Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
   }
  },
  "news": {
-  "generated_at": "2026-12-18T07:40:23Z",
+  "generated_at": "2026-12-19T07:39:27Z",
   "archive_days": 180,
   "sources": [
    {
@@ -2704,22 +2683,22 @@
     "name": "Historic Congressional Cemetery",
     "url": "https://www.congressionalcemetery.org/",
     "state": "ok",
-    "matched": 6,
+    "matched": 5,
     "fetched": 1
    },
    {
     "name": "Hill Rag",
     "url": "https://www.hillrag.com/",
-    "state": "error: ParseError",
-    "matched": 0,
-    "failed": 1
+    "state": "ok",
+    "matched": 5,
+    "fetched": 1
    },
    {
     "name": "The DC Line",
     "url": "https://thedcline.org/",
-    "state": "error: HTTPError",
-    "matched": 0,
-    "failed": 1
+    "state": "ok",
+    "matched": 2,
+    "fetched": 1
    },
    {
     "name": "ANC 7D",
@@ -3135,13 +3114,6 @@
     "source": "The DC Line",
     "published": "2026-06-30T20:07:53Z",
     "first_seen": "2026-11-02T14:32:20Z"
-   },
-   {
-    "title": "America at 250 Retrospective: Elbridge Gerry, Founding Father",
-    "url": "https://congressionalcemetery.org/blog/elbridge-gerry-founding-father/",
-    "source": "Historic Congressional Cemetery",
-    "published": "2026-06-21T16:11:29Z",
-    "first_seen": "2026-11-02T14:32:20Z"
    }
   ],
   "licenses": {
@@ -3171,8 +3143,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-18T07:40:23Z",
-  "today": "2026-12-18",
+  "generated_at": "2026-12-19T07:39:27Z",
+  "today": "2026-12-19",
   "days_ahead": 30,
   "sources": [
    {
@@ -3270,7 +3242,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-18T07:40:23Z",
+  "generated_at": "2026-12-19T07:39:27Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -3303,9 +3275,9 @@
   ],
   "lookup_errors": [],
   "leaf_status": {
-   "7C": "The first pass for leaf collection in Section C in Wards 1-8 is underway.",
+   "7C": "The first pass for leaf collection in Section C in Wards 1\u20138 is complete.",
    "6B": "The first pass for leaf collection in Section B in Wards 1-8 is complete.",
-   "5D": "The first pass for leaf collection in Section D will begin Monday, December 14, 2026. Section D residents, please have your leaves at the tree box or curbside by Sunday, December 13, 2026."
+   "5D": "The first pass for leaf collection in Section D in Wards 1\u20138 is underway."
   },
   "schools": {
    "dcps_280.0": {
@@ -14774,7 +14746,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-18T07:40:23Z",
+  "generated_at": "2026-12-19T07:39:27Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
