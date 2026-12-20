@@ -1,6 +1,6 @@
 # Daily traffic email
 
-A Cloudflare Worker that emails, every morning at 12:00 UTC (7 a.m. Eastern in winter, 8 a.m. in summer), yesterday's
+A Cloudflare Worker that emails, every morning at 12:23 UTC (7:23 a.m. Eastern in winter, 8:23 a.m. in summer), yesterday's
 visits and page views for every site in the Cloudflare account:
 
 - totals for all sites, and the change from the same day a week earlier
@@ -12,7 +12,10 @@ The numbers come from Cloudflare Web Analytics, the beacon Cloudflare adds to ea
 bots and crawlers aren't counted. Days run midnight to midnight Eastern time. talkingpoints.net isn't on Cloudflare,
 so it doesn't appear.
 
-If the analytics query fails (an expired token, say), the email still goes out, with the error in it.
+Cloudflare answers some queries from a 10% or 1% sample when it is busy, which is useless for sites this small. The
+Worker recognizes those answers and asks again for about 11 minutes, so the email can arrive that much later.
+
+If it never gets the full data, or the analytics query fails (an expired token, say), the email still goes out, with the error in it.
 
 ## One-time setup
 

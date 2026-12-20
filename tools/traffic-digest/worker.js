@@ -12,6 +12,7 @@ import { EmailMessage } from 'cloudflare:email';
 
 const GRAPHQL = 'https://api.cloudflare.com/client/v4/graphql';
 const TZ = 'America/New_York';
+const ROW_LIMIT = 2000;
 
 // Which project each site belongs to, for grouping in the email. Hosts not listed here go under "Other sites".
 const DC = new Map(hoods.flatMap((h) => h.hosts.map((host) => [host, h.name])));
@@ -53,30 +54,33 @@ function windowFor(date) {
   return { start: easternMidnight(date).toISOString(), end: easternMidnight(next.toISOString().slice(0, 10)).toISOString() };
 }
 
-/** The GraphQL query: per-site totals for the day and for a week earlier, and the day's top pages. */
-export function buildQuery(account, day, weekAgo) {
+/**
+ * The GraphQL query for one day: page views and visits per page. Site totals and the top pages are both added up from
+ * these rows, so they can't disagree.
+ */
+export function buildQuery(account, w, withInterval = true) {
   if (!/^[0-9a-f]{32}$/.test(account)) throw new Error('ACCOUNT_ID must be the 32-character account id (npx wrangler whoami)');
-  const f = (w) => `{ datetime_geq: "${w.start}", datetime_lt: "${w.end}" }`;
   return `{
   viewer {
     accounts(filter: { accountTag: "${account}" }) {
-      day: rumPageloadEventsAdaptiveGroups(limit: 1000, filter: ${f(day)}, orderBy: [count_DESC]) {
+      rows: rumPageloadEventsAdaptiveGroups(limit: ${ROW_LIMIT}, filter: { datetime_geq: "${w.start}", datetime_lt: "${w.end}" }, orderBy: [count_DESC]) {
         count
-        sum { visits }
-        dimensions { requestHost }
-      }
-      weekAgo: rumPageloadEventsAdaptiveGroups(limit: 1000, filter: ${f(weekAgo)}, orderBy: [count_DESC]) {
-        count
-        sum { visits }
-        dimensions { requestHost }
-      }
-      pages: rumPageloadEventsAdaptiveGroups(limit: 10, filter: ${f(day)}, orderBy: [count_DESC]) {
-        count
+        sum { visits }${withInterval ? '\n        avg { sampleInterval }' : ''}
         dimensions { requestHost requestPath }
       }
     }
   }
 }`;
+}
+
+/**
+ * Whether an answer came from a sample instead of every page view. Cloudflare keeps this data at 100%, 10% and 1%
+ * detail and picks one per query, depending on load (developers.cloudflare.com/analytics/graphql-api/sampling/). At 1%,
+ * a day of 200 views is one row or none: the Dec 17 and 19, 2026 reports. A sampled row stands for 10 or 100 views, so
+ * its sampleInterval is above 1 and every count is a multiple of 10. No rows at all is taken as a sample too.
+ */
+export function sampled(rows) {
+  return rows.every((r) => r.count % 10 === 0) || rows.some((r) => r.avg?.sampleInterval > 1);
 }
 
 /** Totals per host, with www. folded into the bare name. */
@@ -100,10 +104,23 @@ function change(now, before) {
   return pct === 0 ? 'same' : `${pct > 0 ? '+' : ''}${pct}%`;
 }
 
-/** Builds the email's subject, plain text and HTML from the API's answer. */
-export function render(date, data) {
-  const acct = data?.viewer?.accounts?.[0] || {};
-  const day = byHost(acct.day), week = byHost(acct.weekAgo);
+/** The ten most-viewed pages, with www. folded into the bare name. */
+export function topPages(rows) {
+  const views = new Map();
+  for (const r of rows) {
+    const url = `${(r.dimensions?.requestHost || '(unknown)').toLowerCase().replace(/^www\./, '')}${r.dimensions?.requestPath || ''}`;
+    views.set(url, (views.get(url) || 0) + (r.count || 0));
+  }
+  return [...views].map(([url, n]) => ({ url, views: n })).sort((a, b) => b.views - a.views).slice(0, 10);
+}
+
+/**
+ * Builds the email's subject, plain text and HTML from the two days' rows. `weekRows` is null when only a sample was
+ * available for the earlier day; the comparison is then left out.
+ */
+export function render(date, dayRows, weekRows) {
+  const day = byHost(dayRows), week = byHost(weekRows || []);
+  const earlier = (n) => (weekRows ? `${num(n)} visits` : 'not available today (Cloudflare returned only a sample)');
   const hosts = [...new Set([...day.keys(), ...week.keys()])];
   const total = [...day.values()].reduce((a, t) => ({ views: a.views + t.views, visits: a.visits + t.visits }), { views: 0, visits: 0 });
   const totalWeek = [...week.values()].reduce((a, t) => a + t.visits, 0);
@@ -112,7 +129,7 @@ export function render(date, data) {
   const sections = [...GROUPS.map((g) => g.name), 'Other sites'].map((name) => {
     const rows = hosts.filter((h) => groupOf(h) === name).map((h) => {
       const t = day.get(h) || { views: 0, visits: 0 };
-      return { host: h, ...t, change: change(t.visits, week.get(h)?.visits || 0) };
+      return { host: h, ...t, change: weekRows ? change(t.visits, week.get(h)?.visits || 0) : '' };
     }).sort((a, b) => b.visits - a.visits || a.host.localeCompare(b.host));
     const known = GROUPS.find((g) => g.name === name)?.known || [];
     const silent = known.filter((h) => !day.has(h) && !week.has(h)).sort();
@@ -120,12 +137,12 @@ export function render(date, data) {
     return { name, rows, silent, sum };
   }).filter((s) => s.rows.length || s.silent.length);
 
-  const pages = (acct.pages || []).map((p) => ({ url: `${(p.dimensions.requestHost || '').replace(/^www\./, '')}${p.dimensions.requestPath || ''}`, views: p.count }));
-  const subject = `Traffic for ${label}: ${num(total.visits)} visits (${change(total.visits, totalWeek) || 'no data a week earlier'})`;
+  const pages = topPages(dayRows);
+  const subject = `Traffic for ${label}: ${num(total.visits)} visits${weekRows ? ` (${change(total.visits, totalWeek) || 'no data a week earlier'})` : ''}`;
 
   const text = [
     `Traffic for ${label} (Eastern time), from Cloudflare Web Analytics.`,
-    `All sites: ${num(total.visits)} visits, ${num(total.views)} page views. Visits a week earlier: ${num(totalWeek)}.`, '',
+    `All sites: ${num(total.visits)} visits, ${num(total.views)} page views. A week earlier: ${earlier(totalWeek)}.`, '',
     ...sections.flatMap((s) => [
       `${s.name}: ${num(s.sum.visits)} visits, ${num(s.sum.views)} page views`,
       ...s.rows.map((r) => `  ${r.host.padEnd(26)} ${String(num(r.visits)).padStart(7)} visits ${String(num(r.views)).padStart(7)} views  ${r.change}`),
@@ -140,7 +157,7 @@ export function render(date, data) {
   const td = 'style="padding:3px 12px 3px 0"', tdr = 'style="padding:3px 0 3px 12px;text-align:right;font-variant-numeric:tabular-nums"';
   const html = `<!doctype html><html><body style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#1a1a1a;font-size:14px;line-height:1.45">
 <h2 style="margin:0 0 4px">Traffic for ${esc(label)}</h2>
-<p style="margin:0 0 16px;color:#555">All sites: <b>${num(total.visits)}</b> visits and <b>${num(total.views)}</b> page views (Eastern time). A week earlier: ${num(totalWeek)} visits.</p>
+<p style="margin:0 0 16px;color:#555">All sites: <b>${num(total.visits)}</b> visits and <b>${num(total.views)}</b> page views (Eastern time). A week earlier: ${earlier(totalWeek)}.</p>
 ${sections.map((s) => `<h3 style="margin:20px 0 6px">${esc(s.name)} <span style="font-weight:400;color:#555">${num(s.sum.visits)} visits, ${num(s.sum.views)} page views</span></h3>
 ${s.rows.length ? `<table style="border-collapse:collapse"><tr><th ${th}>Site</th><th ${thr}>Visits</th><th ${thr}>Page views</th><th ${thr}>vs. a week ago</th></tr>
 ${s.rows.map((r) => `<tr><td ${td}>${esc(r.host)}</td><td ${tdr}>${num(r.visits)}</td><td ${tdr}>${num(r.views)}</td><td ${tdr}>${esc(r.change)}</td></tr>`).join('\n')}</table>` : ''}
@@ -182,48 +199,57 @@ export function mime({ from, to, subject, text, html }, now = new Date()) {
   ].join('\r\n');
 }
 
-/**
- * True when the answer contradicts itself: a site's per-day total is below the views of one of its own top pages.
- * The Dec 17, 2026 email had an empty per-site list while the top-pages list from the same window had views, so every
- * site read 0 and -100%. Such an answer is asked for again rather than emailed.
- */
-export function inconsistent(data) {
-  const acct = data?.viewer?.accounts?.[0] || {};
-  const day = byHost(acct.day);
-  return (acct.pages || []).some((p) => {
-    const host = (p.dimensions?.requestHost || '').toLowerCase().replace(/^www\./, '');
-    return (day.get(host)?.views || 0) < (p.count || 0);
+// Seconds between tries, about 11 minutes in all; a cron run may last 15.
+const WAITS = [20, 40, 60, 120, 180, 240];
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function ask(env, query, fetcher) {
+  const res = await fetcher(GRAPHQL, {
+    method: 'POST',
+    headers: { authorization: `Bearer ${env.CF_API_TOKEN}`, 'content-type': 'application/json' },
+    body: JSON.stringify({ query }),
   });
+  const body = await res.json().catch(() => null);
+  if (!res.ok || !body || body.errors?.length) {
+    throw new Error(`Analytics API answered ${res.status}: ${JSON.stringify(body?.errors || body).slice(0, 1500)}`);
+  }
+  return body.data?.viewer?.accounts?.[0]?.rows || [];
 }
 
-const TRIES = 4;
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+/** One day's rows. Falls back to a query without sampleInterval if the API refuses that field. */
+async function dayRows(env, date, fetcher) {
+  const w = windowFor(date);
+  try {
+    return await ask(env, buildQuery(env.ACCOUNT_ID, w), fetcher);
+  } catch (e) {
+    if (!/sampleInterval|\bavg\b/.test(e.message)) throw e;
+    return ask(env, buildQuery(env.ACCOUNT_ID, w, false), fetcher);
+  }
+}
 
 /** Fetches yesterday's numbers (relative to `now`) and builds the email. Never throws: failures become an error email. */
 export async function report(env, now = new Date(), fetcher = fetch, wait = sleep) {
   const date = easternDate(now, -1);
   try {
-    const query = buildQuery(env.ACCOUNT_ID, windowFor(date), windowFor(easternDate(now, -8)));
-    let data;
-    for (let i = 1; i <= TRIES; i++) {
-      const res = await fetcher(GRAPHQL, {
-        method: 'POST',
-        headers: { authorization: `Bearer ${env.CF_API_TOKEN}`, 'content-type': 'application/json' },
-        body: JSON.stringify({ query }),
-      });
-      const body = await res.json().catch(() => null);
-      if (!res.ok || !body || body.errors?.length) {
-        throw new Error(`Analytics API answered ${res.status}: ${JSON.stringify(body?.errors || body).slice(0, 1500)}`);
+    let day = null, week = null, last = 0;
+    for (let i = 0; ; i++) {
+      if (!day) {
+        const rows = await dayRows(env, date, fetcher);
+        last = rows.length;
+        if (!sampled(rows)) day = rows;
       }
-      data = body.data;
-      if (!inconsistent(data)) break;
-      if (i === TRIES) {
-        throw new Error(`After ${TRIES} tries the per-site totals still disagreed with the top pages `
-          + `(the per-site list had ${(data?.viewer?.accounts?.[0]?.day || []).length} rows), so no numbers were sent.`);
+      if (!week) {
+        const rows = await dayRows(env, easternDate(now, -8), fetcher);
+        if (!sampled(rows)) week = rows;
       }
-      await wait(20000 * i);
+      if ((day && week) || i === WAITS.length) break;
+      await wait(WAITS[i] * 1000);
     }
-    return { date, ...render(date, data) };
+    if (!day) {
+      throw new Error(`Cloudflare returned only a sample of the day's page views in ${WAITS.length + 1} tries over about `
+        + `11 minutes (the last had ${last} rows). A sample is far off for sites this size, so no numbers were sent.`);
+    }
+    return { date, ...render(date, day, week) };
   } catch (e) {
     return { date, failed: true, ...renderError(date, e.message || String(e)) };
   }
