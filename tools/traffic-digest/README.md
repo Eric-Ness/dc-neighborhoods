@@ -3,13 +3,14 @@
 A Cloudflare Worker that emails, every morning at 12:23 UTC (7:23 a.m. Eastern in winter, 8:23 a.m. in summer), yesterday's
 visits and page views for every site in the Cloudflare account:
 
-- totals for all sites, and the change from the same day a week earlier
+- totals for all sites except newsanalysis.com, and the change from the same day a week earlier
 - one table per project (DC neighborhoods, data sites, visualizedata.org, other sites), busiest site first
 - the known sites that had no counted visits, so a site whose analytics stopped is visible
-- the ten most-viewed pages
+- the ten most-viewed pages, again without newsanalysis.com
+- newsanalysis.com in a section of its own at the end: it is far busier than the rest together, so it would drown them out
 
 The numbers come from Cloudflare Web Analytics, the beacon Cloudflare adds to each page. It runs only in browsers, so
-bots and crawlers aren't counted. Days run midnight to midnight Eastern time. talkingpoints.net isn't on Cloudflare,
+simple crawlers aren't counted, but bots that drive a real browser are. Days run midnight to midnight Eastern time. talkingpoints.net isn't on Cloudflare,
 so it doesn't appear.
 
 Cloudflare answers some queries from a 10% or 1% sample when it is busy, which is useless for sites this small. The
@@ -62,4 +63,4 @@ Then open http://localhost:8787/ (add `?text` for the plain-text version).
 - Another recipient: change `REPORT_TO` and `destination_address` together, and verify the new address (step 2).
 - Another time: change `triggers.crons`. Cron times are UTC.
 - A new project's sites: add them to `GROUPS` in `worker.js`. The DC neighborhood list comes from
-  `site/src/data/index.json` each time the Worker is deployed.
+  `site/src/data/index.json` each time the Worker is deployed. `apart: true` keeps a group out of the total and top pages.
