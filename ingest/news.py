@@ -985,8 +985,21 @@ def build_headlines(slug: str, now: float, prev: dict) -> tuple[list[dict], list
     return items[:MAX_ITEMS], list(status.values())
 
 
+# ABCA numbers licenses in order. Below this they date from before tracking began (Nov 1, 2026), so one that appears in
+# the list is an old place back from a lapse or a change of status (Trattoria Alberto, ABRA-008946), not an opening.
+FIRST_RECENT_LICENSE = 130000
+
+
+def is_opening(entry: dict, tracked_since: str | None) -> bool:
+    """A recently numbered license first seen after the first day of tracking, when the list was still filling in."""
+    digits = re.sub(r"\D", "", entry["license"])
+    seen, start = parse_date(entry.get("first_seen")), parse_date(tracked_since)
+    return bool(digits) and int(digits) >= FIRST_RECENT_LICENSE and not (seen and start and (seen - start).total_seconds() < DAY)
+
+
 def build_licenses(geom: dict, now: float, prev: dict) -> dict:
-    rows = dcdata.query_features(LICENSES, geom, "STATUS = 'ACTIVE'", LICENSE_FIELDS)
+    # UPPER: DC changed the value from "ACTIVE" to "Active" on Dec 21, 2026, which emptied every neighborhood's list.
+    rows = dcdata.query_features(LICENSES, geom, "UPPER(STATUS) = 'ACTIVE'", LICENSE_FIELDS)
     current = {r["LICENSE"]: r for r in rows if r.get("LICENSE")}
     old = prev.get("licenses") or {}
     known = set(old.get("ids", []))
@@ -997,6 +1010,7 @@ def build_licenses(geom: dict, now: float, prev: dict) -> dict:
             if lic not in known:
                 new.append({"license": lic, "trade_name": plain(r.get("TRADE_NAME")) or None,
                             "address": plain(r.get("ADDRESS")), "type": plain(r.get("TYPE")), "first_seen": stamp})
+    new = [n for n in new if is_opening(n, old.get("tracked_since"))]
     # Closings: cancelled licenses, minus places relicensed at the same address under a similar name
     # (a license change, like Whole Foods' new license, is not a closing).
     def words(n: str | None) -> set[str]:
