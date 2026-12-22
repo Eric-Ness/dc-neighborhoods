@@ -2,8 +2,8 @@
 // site (Eastern time), the change from the same day a week earlier, and the most-viewed pages.
 //
 // Numbers come from Cloudflare Web Analytics (the beacon Cloudflare adds to each page), read through the GraphQL
-// Analytics API. The beacon runs only in browsers, so these are people, not bots or crawlers. Sites with Web
-// Analytics turned off don't appear; the email lists the known sites that had no data so a gap is visible.
+// Analytics API. The beacon runs only in browsers, which leaves out simple crawlers but not bots that drive a real
+// browser. Sites with Web Analytics turned off don't appear; the email lists the known sites that had no data so a gap is visible.
 //
 // Setup and deploy: see README.md in this folder.
 
@@ -12,7 +12,8 @@ import { EmailMessage } from 'cloudflare:email';
 
 const GRAPHQL = 'https://api.cloudflare.com/client/v4/graphql';
 const TZ = 'America/New_York';
-const ROW_LIMIT = 2000;
+// One row per page. The API returns the busiest pages first and silently drops the rest, so the email says if this is hit.
+const ROW_LIMIT = 10000;
 
 // Which project each site belongs to, for grouping in the email. Hosts not listed here go under "Other sites".
 const DC = new Map(hoods.flatMap((h) => h.hosts.map((host) => [host, h.name])));
@@ -22,7 +23,12 @@ const GROUPS = [
   { name: 'DC neighborhoods', has: (h) => DC.has(h), known: [...DC.keys()] },
   { name: 'Data sites', has: (h) => DATA.includes(h) || h.startsWith('api.') && DATA.includes(h.slice(4)), known: DATA },
   { name: 'visualizedata.org', has: (h) => h === 'visualizedata.org', known: ['visualizedata.org'] },
+  // Far busier than the rest together, much of it probably automated, so it is kept out of the total and the top pages.
+  { name: 'newsanalysis.com', has: (h) => h === 'newsanalysis.com' || h.endsWith('.newsanalysis.com'), known: ['newsanalysis.com'], apart: true },
 ];
+const APART = GROUPS.filter((g) => g.apart);
+const isApart = (host) => APART.some((g) => g.has(host));
+const EXCEPT = APART.map((g) => g.name).join(', ');
 const groupOf = (host) => GROUPS.find((g) => g.has(host))?.name ?? 'Other sites';
 
 /** The UTC instant of midnight at the start of an Eastern-time calendar date (YYYY-MM-DD). */
@@ -104,11 +110,13 @@ function change(now, before) {
   return pct === 0 ? 'same' : `${pct > 0 ? '+' : ''}${pct}%`;
 }
 
-/** The ten most-viewed pages, with www. folded into the bare name. */
+/** The ten most-viewed pages, with www. folded into the bare name, leaving out the sites reported apart. */
 export function topPages(rows) {
   const views = new Map();
   for (const r of rows) {
-    const url = `${(r.dimensions?.requestHost || '(unknown)').toLowerCase().replace(/^www\./, '')}${r.dimensions?.requestPath || ''}`;
+    const host = (r.dimensions?.requestHost || '(unknown)').toLowerCase().replace(/^www\./, '');
+    if (isApart(host)) continue;
+    const url = `${host}${r.dimensions?.requestPath || ''}`;
     views.set(url, (views.get(url) || 0) + (r.count || 0));
   }
   return [...views].map(([url, n]) => ({ url, views: n })).sort((a, b) => b.views - a.views).slice(0, 10);
@@ -122,11 +130,11 @@ export function render(date, dayRows, weekRows) {
   const day = byHost(dayRows), week = byHost(weekRows || []);
   const earlier = (n) => (weekRows ? `${num(n)} visits` : 'not available today (Cloudflare returned only a sample)');
   const hosts = [...new Set([...day.keys(), ...week.keys()])];
-  const total = [...day.values()].reduce((a, t) => ({ views: a.views + t.views, visits: a.visits + t.visits }), { views: 0, visits: 0 });
-  const totalWeek = [...week.values()].reduce((a, t) => a + t.visits, 0);
+  const total = [...day].filter(([h]) => !isApart(h)).reduce((a, [, t]) => ({ views: a.views + t.views, visits: a.visits + t.visits }), { views: 0, visits: 0 });
+  const totalWeek = [...week].filter(([h]) => !isApart(h)).reduce((a, [, t]) => a + t.visits, 0);
   const label = new Date(`${date}T12:00:00Z`).toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 
-  const sections = [...GROUPS.map((g) => g.name), 'Other sites'].map((name) => {
+  const sections = [...GROUPS.filter((g) => !g.apart).map((g) => g.name), 'Other sites', ...APART.map((g) => g.name)].map((name) => {
     const rows = hosts.filter((h) => groupOf(h) === name).map((h) => {
       const t = day.get(h) || { views: 0, visits: 0 };
       return { host: h, ...t, change: weekRows ? change(t.visits, week.get(h)?.visits || 0) : '' };
@@ -138,17 +146,20 @@ export function render(date, dayRows, weekRows) {
   }).filter((s) => s.rows.length || s.silent.length);
 
   const pages = topPages(dayRows);
+  const cut = [dayRows, weekRows].some((rows) => rows?.length >= ROW_LIMIT)
+    ? `Counts are low: Cloudflare returned only the ${num(ROW_LIMIT)} busiest pages for at least one of the two days.` : '';
   const subject = `Traffic for ${label}: ${num(total.visits)} visits${weekRows ? ` (${change(total.visits, totalWeek) || 'no data a week earlier'})` : ''}`;
 
   const text = [
     `Traffic for ${label} (Eastern time), from Cloudflare Web Analytics.`,
-    `All sites: ${num(total.visits)} visits, ${num(total.views)} page views. A week earlier: ${earlier(totalWeek)}.`, '',
+    `All sites except ${EXCEPT}: ${num(total.visits)} visits, ${num(total.views)} page views. A week earlier: ${earlier(totalWeek)}.`,
+    ...(cut ? [cut] : []), '',
     ...sections.flatMap((s) => [
       `${s.name}: ${num(s.sum.visits)} visits, ${num(s.sum.views)} page views`,
       ...s.rows.map((r) => `  ${r.host.padEnd(26)} ${String(num(r.visits)).padStart(7)} visits ${String(num(r.views)).padStart(7)} views  ${r.change}`),
       ...(s.silent.length ? [`  No data: ${s.silent.join(', ')}`] : []), '',
     ]),
-    'Most-viewed pages:',
+    `Most-viewed pages (except ${EXCEPT}):`,
     ...pages.map((p) => `  ${String(num(p.views)).padStart(6)}  ${p.url}`),
   ].join('\n');
 
@@ -157,14 +168,14 @@ export function render(date, dayRows, weekRows) {
   const td = 'style="padding:3px 12px 3px 0"', tdr = 'style="padding:3px 0 3px 12px;text-align:right;font-variant-numeric:tabular-nums"';
   const html = `<!doctype html><html><body style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#1a1a1a;font-size:14px;line-height:1.45">
 <h2 style="margin:0 0 4px">Traffic for ${esc(label)}</h2>
-<p style="margin:0 0 16px;color:#555">All sites: <b>${num(total.visits)}</b> visits and <b>${num(total.views)}</b> page views (Eastern time). A week earlier: ${earlier(totalWeek)}.</p>
+<p style="margin:0 0 16px;color:#555">All sites except ${esc(EXCEPT)}: <b>${num(total.visits)}</b> visits and <b>${num(total.views)}</b> page views (Eastern time). A week earlier: ${earlier(totalWeek)}.${cut ? ` <b>${esc(cut)}</b>` : ''}</p>
 ${sections.map((s) => `<h3 style="margin:20px 0 6px">${esc(s.name)} <span style="font-weight:400;color:#555">${num(s.sum.visits)} visits, ${num(s.sum.views)} page views</span></h3>
 ${s.rows.length ? `<table style="border-collapse:collapse"><tr><th ${th}>Site</th><th ${thr}>Visits</th><th ${thr}>Page views</th><th ${thr}>vs. a week ago</th></tr>
 ${s.rows.map((r) => `<tr><td ${td}>${esc(r.host)}</td><td ${tdr}>${num(r.visits)}</td><td ${tdr}>${num(r.views)}</td><td ${tdr}>${esc(r.change)}</td></tr>`).join('\n')}</table>` : ''}
 ${s.silent.length ? `<p style="margin:6px 0;color:#777">No data: ${esc(s.silent.join(', '))}</p>` : ''}`).join('\n')}
-<h3 style="margin:20px 0 6px">Most-viewed pages</h3>
+<h3 style="margin:20px 0 6px">Most-viewed pages <span style="font-weight:400;color:#555">except ${esc(EXCEPT)}</span></h3>
 <table style="border-collapse:collapse">${pages.map((p) => `<tr><td ${tdr}>${num(p.views)}</td><td style="padding:3px 0 3px 12px">${esc(p.url)}</td></tr>`).join('\n')}</table>
-<p style="margin:24px 0 0;color:#777;font-size:12px">Visits and page views counted by Cloudflare Web Analytics, which runs only in browsers. "No data" sites had no counted visits on either day; check that Web Analytics is on for them.</p>
+<p style="margin:24px 0 0;color:#777;font-size:12px">Visits and page views counted by Cloudflare Web Analytics, which runs only in browsers; bots that drive a real browser are still counted. "No data" sites had no counted visits on either day; check that Web Analytics is on for them.</p>
 </body></html>`;
   return { subject, text, html };
 }

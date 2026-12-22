@@ -99,6 +99,12 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add site/src/data crime/src/data
           git diff --cached --quiet || git commit -m "data: nightly snapshot $(date -u +%F)"
+          # Something else may have pushed since this run began (the archive prefetch does, daily). A rejected push would
+          # skip the deploy, as on Dec 21, 2026, so replay the snapshot on top and try again. "theirs" is the snapshot.
+          for try in 1 2 3; do
+            git push && exit 0
+            git pull --rebase -X theirs origin main
+          done
           git push
 
       - name: Deploy skipped (no Cloudflare token yet)
