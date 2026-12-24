@@ -79,21 +79,34 @@ export function buildQuery(account, w, withInterval = true) {
 }`;
 }
 
+// An answer read from at least GOOD of the page views is used at once. Failing that after every try, the best one is used
+// if it has at least USABLE, with a note in the email. A 10% or 1% sample is never used.
+const GOOD = 0.9, USABLE = 0.5;
+
 /**
- * Whether an answer came from a sample instead of every page view. Cloudflare keeps this data at 100%, 10% and 1%
- * detail and picks one per query, depending on load (developers.cloudflare.com/analytics/graphql-api/sampling/). At 1%,
- * a day of 200 views is one row or none: the Dec 17 and 19, 2026 reports. A sampled row stands for 10 or 100 views, so
- * its sampleInterval is above 1 and every count is a multiple of 10. No rows at all is taken as a sample too.
+ * The share of page views an answer was really read from, 0 to 1. Cloudflare keeps this data at several levels of detail
+ * and picks one per query (developers.cloudflare.com/analytics/graphql-api/sampling/). At 1%, a day of 200 views is one
+ * row or none: the Dec 17 and 19, 2026 reports. But an answer can also be nearly whole with a few sampled rows (Dec 23),
+ * so this measures instead of rejecting on any: a row's count divided by its sampleInterval is the views read for it.
+ * The busy site reported apart must not hide a poor answer for the others, so the lower of the two shares counts.
  */
-export function sampled(rows) {
-  return rows.every((r) => r.count % 10 === 0) || rows.some((r) => r.avg?.sampleInterval > 1);
+export function coverage(rows) {
+  // Without sampleInterval, only the scaled-up counts of a 10% or 1% sample give it away. No rows is a sample too.
+  if (rows.every((r) => r.count % 10 === 0)) return 0;
+  const share = (list) => {
+    const views = list.reduce((a, r) => a + r.count, 0);
+    return views ? list.reduce((a, r) => a + r.count / Math.max(1, r.avg?.sampleInterval || 1), 0) / views : 0;
+  };
+  return Math.min(share(rows), share(rows.filter((r) => !isApart(hostOf(r)))));
 }
+
+const hostOf = (r) => (r.dimensions?.requestHost || '(unknown)').toLowerCase().replace(/^www\./, '');
 
 /** Totals per host, with www. folded into the bare name. */
 export function byHost(rows = []) {
   const out = new Map();
   for (const r of rows) {
-    const host = (r.dimensions?.requestHost || '(unknown)').toLowerCase().replace(/^www\./, '');
+    const host = hostOf(r);
     const t = out.get(host) || { views: 0, visits: 0 };
     t.views += r.count || 0;
     t.visits += r.sum?.visits || 0;
@@ -114,7 +127,7 @@ function change(now, before) {
 export function topPages(rows) {
   const views = new Map();
   for (const r of rows) {
-    const host = (r.dimensions?.requestHost || '(unknown)').toLowerCase().replace(/^www\./, '');
+    const host = hostOf(r);
     if (isApart(host)) continue;
     const url = `${host}${r.dimensions?.requestPath || ''}`;
     views.set(url, (views.get(url) || 0) + (r.count || 0));
@@ -124,9 +137,10 @@ export function topPages(rows) {
 
 /**
  * Builds the email's subject, plain text and HTML from the two days' rows. `weekRows` is null when only a sample was
- * available for the earlier day; the comparison is then left out.
+ * available for the earlier day; the comparison is then left out. `read` is the lower share of page views the two days'
+ * numbers were read from (see coverage).
  */
-export function render(date, dayRows, weekRows) {
+export function render(date, dayRows, weekRows, read = 1) {
   const day = byHost(dayRows), week = byHost(weekRows || []);
   const earlier = (n) => (weekRows ? `${num(n)} visits` : 'not available today (Cloudflare returned only a sample)');
   const hosts = [...new Set([...day.keys(), ...week.keys()])];
@@ -146,14 +160,17 @@ export function render(date, dayRows, weekRows) {
   }).filter((s) => s.rows.length || s.silent.length);
 
   const pages = topPages(dayRows);
-  const cut = [dayRows, weekRows].some((rows) => rows?.length >= ROW_LIMIT)
-    ? `Counts are low: Cloudflare returned only the ${num(ROW_LIMIT)} busiest pages for at least one of the two days.` : '';
+  const notes = [
+    ...([dayRows, weekRows].some((rows) => rows?.length >= ROW_LIMIT)
+      ? [`Counts are low: Cloudflare returned only the ${num(ROW_LIMIT)} busiest pages for at least one of the two days.`] : []),
+    ...(read < GOOD ? [`Counts are estimates: Cloudflare read only about ${Math.round(read * 100)}% of the page views for at least one of the two days.`] : []),
+  ].join(' ');
   const subject = `Traffic for ${label}: ${num(total.visits)} visits${weekRows ? ` (${change(total.visits, totalWeek) || 'no data a week earlier'})` : ''}`;
 
   const text = [
     `Traffic for ${label} (Eastern time), from Cloudflare Web Analytics.`,
     `All sites except ${EXCEPT}: ${num(total.visits)} visits, ${num(total.views)} page views. A week earlier: ${earlier(totalWeek)}.`,
-    ...(cut ? [cut] : []), '',
+    ...(notes ? [notes] : []), '',
     ...sections.flatMap((s) => [
       `${s.name}: ${num(s.sum.visits)} visits, ${num(s.sum.views)} page views`,
       ...s.rows.map((r) => `  ${r.host.padEnd(26)} ${String(num(r.visits)).padStart(7)} visits ${String(num(r.views)).padStart(7)} views  ${r.change}`),
@@ -168,7 +185,7 @@ export function render(date, dayRows, weekRows) {
   const td = 'style="padding:3px 12px 3px 0"', tdr = 'style="padding:3px 0 3px 12px;text-align:right;font-variant-numeric:tabular-nums"';
   const html = `<!doctype html><html><body style="font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#1a1a1a;font-size:14px;line-height:1.45">
 <h2 style="margin:0 0 4px">Traffic for ${esc(label)}</h2>
-<p style="margin:0 0 16px;color:#555">All sites except ${esc(EXCEPT)}: <b>${num(total.visits)}</b> visits and <b>${num(total.views)}</b> page views (Eastern time). A week earlier: ${earlier(totalWeek)}.${cut ? ` <b>${esc(cut)}</b>` : ''}</p>
+<p style="margin:0 0 16px;color:#555">All sites except ${esc(EXCEPT)}: <b>${num(total.visits)}</b> visits and <b>${num(total.views)}</b> page views (Eastern time). A week earlier: ${earlier(totalWeek)}.${notes ? ` <b>${esc(notes)}</b>` : ''}</p>
 ${sections.map((s) => `<h3 style="margin:20px 0 6px">${esc(s.name)} <span style="font-weight:400;color:#555">${num(s.sum.visits)} visits, ${num(s.sum.views)} page views</span></h3>
 ${s.rows.length ? `<table style="border-collapse:collapse"><tr><th ${th}>Site</th><th ${thr}>Visits</th><th ${thr}>Page views</th><th ${thr}>vs. a week ago</th></tr>
 ${s.rows.map((r) => `<tr><td ${td}>${esc(r.host)}</td><td ${tdr}>${num(r.visits)}</td><td ${tdr}>${num(r.views)}</td><td ${tdr}>${esc(r.change)}</td></tr>`).join('\n')}</table>` : ''}
@@ -242,25 +259,23 @@ async function dayRows(env, date, fetcher) {
 export async function report(env, now = new Date(), fetcher = fetch, wait = sleep) {
   const date = easternDate(now, -1);
   try {
-    let day = null, week = null, last = 0;
+    const day = { date, rows: [], read: 0 }, week = { date: easternDate(now, -8), rows: [], read: 0 };
     for (let i = 0; ; i++) {
-      if (!day) {
-        const rows = await dayRows(env, date, fetcher);
-        last = rows.length;
-        if (!sampled(rows)) day = rows;
+      for (const d of [day, week]) {
+        if (d.read >= GOOD) continue;
+        const rows = await dayRows(env, d.date, fetcher), read = coverage(rows);
+        if (read > d.read) Object.assign(d, { rows, read });
       }
-      if (!week) {
-        const rows = await dayRows(env, easternDate(now, -8), fetcher);
-        if (!sampled(rows)) week = rows;
-      }
-      if ((day && week) || i === WAITS.length) break;
+      if ((day.read >= GOOD && week.read >= GOOD) || i === WAITS.length) break;
       await wait(WAITS[i] * 1000);
     }
-    if (!day) {
+    if (day.read < USABLE) {
       throw new Error(`Cloudflare returned only a sample of the day's page views in ${WAITS.length + 1} tries over about `
-        + `11 minutes (the last had ${last} rows). A sample is far off for sites this size, so no numbers were sent.`);
+        + `11 minutes (the best was read from ${Math.round(day.read * 100)}% of them). A sample that small is far off for `
+        + 'sites this size, so no numbers were sent.');
     }
-    return { date, ...render(date, day, week) };
+    const usableWeek = week.read >= USABLE;
+    return { date, ...render(date, day.rows, usableWeek ? week.rows : null, usableWeek ? Math.min(day.read, week.read) : day.read) };
   } catch (e) {
     return { date, failed: true, ...renderError(date, e.message || String(e)) };
   }

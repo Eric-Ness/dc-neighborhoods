@@ -14,9 +14,10 @@ simple crawlers aren't counted, but bots that drive a real browser are. Days run
 so it doesn't appear.
 
 Cloudflare answers some queries from a 10% or 1% sample when it is busy, which is useless for sites this small. The
-Worker recognizes those answers and asks again for about 11 minutes, so the email can arrive that much later.
+Worker measures how much of the day each answer was read from and asks again for about 11 minutes until it gets 90%, so
+the email can arrive that much later. If the best answer covers 50% to 90%, it is sent with a note that counts are estimates.
 
-If it never gets the full data, or the analytics query fails (an expired token, say), the email still goes out, with the error in it.
+If no answer covers half the day, or the analytics query fails (an expired token, say), the email still goes out, with the error in it.
 
 ## One-time setup
 
