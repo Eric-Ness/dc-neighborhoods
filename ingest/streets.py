@@ -88,6 +88,8 @@ def _block(addr: str | None) -> str:
     if m:
         v = f"{m.group(1)} {m.group(2)}"
     v = re.sub(r",?\s*WASHINGTON,?\s*DC.*$", "", v, flags=re.I)
+    if not re.search(r"\b(AND|AT)\b|&", v, re.I):  # "Lansburgh Park 1098 Delaware Ave SW", but not a corner
+        v = re.sub(r"^\D+\s(?=\d{2,5}\s+[A-Z])", "", v, flags=re.I)
     return _tidy(hundred_block(v) or v)
 
 

@@ -292,7 +292,7 @@ checks.markers = () => {
 
 // Block pages, lookups, the transit board and the lead-headline rule (added with the Atlas design, 2026-11-01).
 checks.blocks = () => {
-  const CRIME = /\b(shoot\w*|shot|homicide|murder\w*|stabb\w*|robber\w*|carjack\w*|gunfire|gunman|killed|slain|assault\w*|burglar\w*)\b/i;
+  const CRIME = /\b(shoot\w*|shot|homicides?|murder\w*|stabb\w*|robb(?:ed|ing|er\w*)|crimes?|gun violence|sexual abuse|theft|thief|thieves|carjack\w*|gunfire|gunman|killed|slain|assault\w*|burglar\w*)\b/i;
   for (const h of hoods()) {
     const d = JSON.parse(read(`site/src/data/${h.slug}.json`));
     const items = d.blocks?.items ?? [];

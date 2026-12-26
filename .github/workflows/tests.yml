@@ -1,0 +1,37 @@
+name: Tests
+
+# Quick checks of the code (no network, nothing to install). Only when code changes, to save Actions minutes: the
+# nightly data commits touch site/src/data, which is left out.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ingest/**"
+      - "!ingest/archive_cache/**"
+      - "site/src/lib/**"
+      - "crime/src/lib/**"
+      - "worker/**"
+      - "tools/**"
+      - "tests/**"
+      - ".github/workflows/tests.yml"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: python -m unittest discover -s tests/python
+      - run: node --import ./tests/js/setup.mjs --test "tests/js/*.test.mjs"
+        if: always()

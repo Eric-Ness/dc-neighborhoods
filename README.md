@@ -16,6 +16,7 @@ Each night a Python job pulls DC open data (building permits, 311 requests, crim
 | `demos/` | Weekly digest email and block-history page, generated from live data (`python demos/make_demos.py`) |
 | `demos/ideas/` | One demo per top-30 idea (`NN-slug.html`), each rebuilt by `src/NN_*.py`; `index.html` lists them (`node tools/demo-index.mjs`). Rules in `CONVENTIONS.md` |
 | `research/` | 39 scored ideas, ranking, business case, content strategy |
+| `tests/` | Tests for the ingest, Workers and site code; `tests/README.md` says how to run them |
 | `tools/` | `verify.mjs` (gate checks), `rank.mjs` (rebuilds the idea ranking) |
 
 ## Run it locally

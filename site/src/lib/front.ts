@@ -7,7 +7,7 @@ import { addr, cleanWork, fmt } from "./c5";
 import type { Layers } from "./atlas";
 
 // Crime stories are listed like any other headline, but never as the lead (decided 2026-11-01).
-const CRIME = /\b(shoot\w*|shot|homicide|murder\w*|stabb\w*|robber\w*|carjack\w*|gunfire|gunman|killed|slain|assault\w*|burglar\w*)\b/i;
+const CRIME = /\b(shoot\w*|shot|homicides?|murder\w*|stabb\w*|robb(?:ed|ing|er\w*)|crimes?|gun violence|sexual abuse|theft|thief|thieves|carjack\w*|gunfire|gunman|killed|slain|assault\w*|burglar\w*)\b/i;
 export const isCrime = (title: string) => CRIME.test(title);
 
 /** The neighborhood's own headlines, with the newest non-crime story moved to the top. */

@@ -81,13 +81,18 @@ def iso(ms: int | None) -> str | None:
     return None if ms is None else time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime(ms / 1000))
 
 
+# A house number in any form DC sends, then the street: "1234", "1234A", "1234 1/2", "1234-1236", "1234/1236",
+# "3600 - 3649 BLOCK OF", "1200 BLOCK", with or without "REAR" in front. All of it is dropped but the hundred.
+_NUMBER = r"\d+[A-Z]?(?:\s+1/2)?"
+_HOUSE = re.compile(rf"^\s*(?:(?:REAR|OPP|NEAR|BEHIND)\s+)?(?=(\d+)){_NUMBER}(?:\s*[-/&]\s*{_NUMBER})*\s+(?:BLOCK\s+(?:OF\s+)?)?(.*)$", re.I)
+
+
 def hundred_block(address: str | None) -> str | None:
     """'1234 UPSHUR STREET NW' -> '1200 block of UPSHUR STREET NW'."""
     if not address:
         return None
-    # DC sometimes sends ranges already: "3600 - 3649 BLOCK OF YUMA STREET NW".
-    m = re.match(r"^\s*(\d+)\s*-\s*\d+\s+BLOCK OF\s+(.*)$", address, re.I) or re.match(r"^\s*(\d+)\s+(.*)$", address)
-    if not m:
+    m = _HOUSE.match(address)
+    if not m or re.match(r"\s*\d+\s+1/2\s+ST(REET)?\b", address, re.I):  # "9 1/2 STREET NW AND ..." is a street name
         return address  # intersections and landmarks carry no house number
     base = int(m.group(1)) // 100 * 100
     # DC usage: numbers 1-99 are the "unit block".
