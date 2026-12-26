@@ -1,7 +1,7 @@
 {
  "slug": "vanness",
  "name": "Van Ness",
- "generated_at": "2026-12-25T07:39:29Z",
+ "generated_at": "2026-12-26T03:06:34Z",
  "boundary": {
   "source": "ANC single-member districts 3F01, 3F02 and 3F05 around the Van Ness-UDC Metro (Open Data DC). DC has no planning area named Van Ness.",
   "rings": [
@@ -3043,6 +3043,19 @@
  },
  "permits": [
   {
+   "id": "P2702654",
+   "issued": "2026-12-23T05:00:00Z",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "PLUMBING AND GAS",
+   "address": "4035 CONNECTICUT AVE NW 20008",
+   "work": "",
+   "zoning": "RA-4",
+   "lat": 38.94188,
+   "lon": -77.06182,
+   "smd": "3F05"
+  },
+  {
    "id": "P2702455",
    "issued": "2026-12-21T05:00:00Z",
    "group": "Electrical, plumbing & mechanical",
@@ -3069,11 +3082,11 @@
    "smd": "3F05"
   },
   {
-   "id": "BP2701290",
+   "id": "E2702714",
    "issued": "2026-12-17T05:00:00Z",
-   "group": "Minor work",
-   "type": "POST CARD",
-   "subtype": "BUILDING",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "ELECTRICAL",
    "address": "3608 VEAZEY ST NW 20008",
    "work": "",
    "zoning": "R-2",
@@ -3082,11 +3095,11 @@
    "smd": "3F01"
   },
   {
-   "id": "E2702714",
+   "id": "BP2701290",
    "issued": "2026-12-17T05:00:00Z",
-   "group": "Electrical, plumbing & mechanical",
-   "type": "SUPPLEMENTAL",
-   "subtype": "ELECTRICAL",
+   "group": "Minor work",
+   "type": "POST CARD",
+   "subtype": "BUILDING",
    "address": "3608 VEAZEY ST NW 20008",
    "work": "",
    "zoning": "R-2",
@@ -3200,23 +3213,23 @@
   }
  ],
  "requests": {
-  "total": 147,
+  "total": 145,
   "previous_total": 237,
   "by_type": [
-   {
-    "type": "Parking Enforcement",
-    "count": 30,
-    "previous": 47
-   },
    {
     "type": "Scheduled Yard Waste",
     "count": 29,
     "previous": 47
    },
    {
+    "type": "Parking Enforcement",
+    "count": 29,
+    "previous": 48
+   },
+   {
     "type": "Bulk Collection",
-    "count": 19,
-    "previous": 37
+    "count": 17,
+    "previous": 38
    },
    {
     "type": "Tree Inspection",
@@ -3372,10 +3385,25 @@
     "type": "Supercan - Delivery",
     "count": 1,
     "previous": 3
+   },
+   {
+    "type": "Dead Animal Collection",
+    "count": 1,
+    "previous": 2
    }
   ],
-  "open": 52,
+  "open": 53,
   "recent": [
+   {
+    "type": "Dead Animal Collection",
+    "agency": "DPW",
+    "added": "2026-12-25T20:31:05Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "35TH STREET NW AND ALBEMARLE STREET NW",
+    "lat": 38.948,
+    "lon": -77.067
+   },
    {
     "type": "Parking Enforcement",
     "agency": "DPW",
@@ -3865,20 +3893,11 @@
     "block": "TILDEN STREET NW AND CONNECTICUT AVENUE NW",
     "lat": 38.941,
     "lon": -77.062
-   },
-   {
-    "type": "Scheduled Yard Waste",
-    "agency": "DPW",
-    "added": "2026-12-14T19:56:25Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "4600 block of 30TH STREET NW",
-    "lat": 38.95,
-    "lon": -77.062
    }
   ],
   "mapped": {
    "types": [
+    "Dead Animal Collection",
     "Parking Enforcement",
     "Illegal Dumping",
     "Container Removal",
@@ -3916,24 +3935,37 @@
    ],
    "blocks": [
     {
+     "block": "35TH STREET NW AND ALBEMARLE STREET NW",
+     "lat": 38.948,
+     "lon": -77.067,
+     "r": [
+      [
+       0,
+       "2026-12-25",
+       null,
+       1
+      ]
+     ]
+    },
+    {
      "block": "4100 block of CONNECTICUT AVENUE NW",
      "lat": 38.943,
      "lon": -77.062,
      "r": [
       [
-       0,
+       1,
        "2026-12-25",
        "2026-12-25",
        0
       ],
       [
-       21,
+       22,
        "2026-12-07",
        null,
        1
       ],
       [
-       31,
+       32,
        "2026-11-30",
        "2026-11-30",
        0
@@ -3946,7 +3978,7 @@
      "lon": -77.058,
      "r": [
       [
-       1,
+       2,
        "2026-12-24",
        null,
        1
@@ -3959,7 +3991,7 @@
      "lon": -77.059,
      "r": [
       [
-       1,
+       2,
        "2026-12-24",
        null,
        1
@@ -3972,13 +4004,13 @@
      "lon": -77.062,
      "r": [
       [
-       0,
+       1,
        "2026-12-24",
        "2026-12-24",
        0
       ],
       [
-       29,
+       30,
        "2026-12-03",
        "2026-12-10",
        0
@@ -3991,31 +4023,31 @@
      "lon": -77.068,
      "r": [
       [
-       0,
+       1,
        "2026-12-24",
        "2026-12-24",
        0
       ],
       [
-       0,
+       1,
        "2026-12-11",
        "2026-12-11",
        0
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       0,
+       1,
        "2026-11-30",
        "2026-11-30",
        1
       ],
       [
-       0,
+       1,
        "2026-11-30",
        "2026-11-30",
        0
@@ -4028,13 +4060,13 @@
      "lon": -77.065,
      "r": [
       [
-       0,
+       1,
        "2026-12-23",
        "2026-12-24",
        0
       ],
       [
-       4,
+       5,
        "2026-12-14",
        "2026-12-14",
        0
@@ -4047,19 +4079,19 @@
      "lon": -77.068,
      "r": [
       [
-       2,
+       3,
        "2026-12-23",
        null,
        1
       ],
       [
-       2,
+       3,
        "2026-12-02",
        "2026-12-21",
        0
       ],
       [
-       0,
+       1,
        "2026-12-01",
        "2026-12-01",
        0
@@ -4072,7 +4104,7 @@
      "lon": -77.072,
      "r": [
       [
-       3,
+       4,
        "2026-12-23",
        null,
        1
@@ -4085,19 +4117,19 @@
      "lon": -77.067,
      "r": [
       [
-       4,
+       5,
        "2026-12-23",
        "2026-12-23",
        0
       ],
       [
-       13,
+       14,
        "2026-12-18",
        null,
        1
       ],
       [
-       15,
+       16,
        "2026-12-17",
        "2026-12-23",
        0
@@ -4110,7 +4142,7 @@
      "lon": -77.066,
      "r": [
       [
-       0,
+       1,
        "2026-12-23",
        "2026-12-23",
        0
@@ -4123,7 +4155,7 @@
      "lon": -77.062,
      "r": [
       [
-       5,
+       6,
        "2026-12-23",
        "2026-12-23",
        0
@@ -4136,43 +4168,43 @@
      "lon": -77.071,
      "r": [
       [
-       6,
-       "2026-12-22",
-       null,
-       1
-      ],
-      [
        7,
        "2026-12-22",
        null,
        1
       ],
       [
-       7,
+       8,
        "2026-12-22",
        null,
        1
       ],
       [
-       7,
+       8,
        "2026-12-22",
        null,
        1
       ],
       [
-       7,
+       8,
+       "2026-12-22",
+       null,
+       1
+      ],
+      [
+       8,
        "2026-12-09",
        "2026-12-14",
        0
       ],
       [
-       3,
+       4,
        "2026-12-06",
        null,
        1
       ],
       [
-       0,
+       1,
        "2026-11-27",
        "2026-11-27",
        0
@@ -4185,7 +4217,7 @@
      "lon": -77.067,
      "r": [
       [
-       7,
+       8,
        "2026-12-22",
        null,
        1
@@ -4198,7 +4230,7 @@
      "lon": -77.071,
      "r": [
       [
-       8,
+       9,
        "2026-12-21",
        "2026-12-21",
        0
@@ -4211,7 +4243,7 @@
      "lon": -77.064,
      "r": [
       [
-       3,
+       4,
        "2026-12-21",
        null,
        1
@@ -4224,7 +4256,7 @@
      "lon": -77.072,
      "r": [
       [
-       7,
+       8,
        "2026-12-20",
        null,
        1
@@ -4237,25 +4269,25 @@
      "lon": -77.059,
      "r": [
       [
-       7,
+       8,
        "2026-12-20",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-12-11",
        null,
        1
       ],
       [
-       4,
+       5,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       3,
+       4,
        "2026-11-29",
        "2026-12-22",
        0
@@ -4268,7 +4300,7 @@
      "lon": -77.071,
      "r": [
       [
-       9,
+       10,
        "2026-12-20",
        null,
        1
@@ -4281,13 +4313,13 @@
      "lon": -77.072,
      "r": [
       [
-       3,
+       4,
        "2026-12-20",
        null,
        1
       ],
       [
-       0,
+       1,
        "2026-12-12",
        "2026-12-12",
        0
@@ -4300,7 +4332,7 @@
      "lon": -77.066,
      "r": [
       [
-       10,
+       11,
        "2026-12-20",
        null,
        1
@@ -4313,13 +4345,13 @@
      "lon": -77.069,
      "r": [
       [
-       11,
+       12,
        "2026-12-19",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-12-03",
        null,
        1
@@ -4332,19 +4364,19 @@
      "lon": -77.064,
      "r": [
       [
-       0,
+       1,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       0,
+       1,
        "2026-12-04",
        "2026-12-04",
        0
       ],
       [
-       23,
+       24,
        "2026-11-30",
        "2026-11-30",
        0
@@ -4357,19 +4389,19 @@
      "lon": -77.061,
      "r": [
       [
-       0,
+       1,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       0,
+       1,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       0,
+       1,
        "2026-12-09",
        "2026-12-09",
        0
@@ -4382,25 +4414,25 @@
      "lon": -77.071,
      "r": [
       [
-       3,
+       4,
        "2026-12-19",
        null,
        1
       ],
       [
-       19,
+       20,
        "2026-12-15",
        "2026-12-23",
        0
       ],
       [
-       3,
+       4,
        "2026-12-13",
        null,
        1
       ],
       [
-       15,
+       16,
        "2026-12-03",
        "2026-12-03",
        0
@@ -4413,13 +4445,13 @@
      "lon": -77.068,
      "r": [
       [
-       0,
+       1,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       7,
+       8,
        "2026-12-04",
        "2026-12-08",
        0
@@ -4432,13 +4464,13 @@
      "lon": -77.061,
      "r": [
       [
-       0,
+       1,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       0,
+       1,
        "2026-11-30",
        "2026-11-30",
        0
@@ -4451,7 +4483,7 @@
      "lon": -77.072,
      "r": [
       [
-       12,
+       13,
        "2026-12-18",
        "2026-12-21",
        0
@@ -4464,13 +4496,13 @@
      "lon": -77.072,
      "r": [
       [
-       3,
+       4,
        "2026-12-18",
        null,
        1
       ],
       [
-       7,
+       8,
        "2026-12-18",
        null,
        1
@@ -4483,13 +4515,13 @@
      "lon": -77.067,
      "r": [
       [
-       14,
+       15,
        "2026-12-18",
        "2026-12-18",
        0
       ],
       [
-       14,
+       15,
        "2026-12-16",
        "2026-12-16",
        0
@@ -4502,13 +4534,13 @@
      "lon": -77.059,
      "r": [
       [
-       16,
+       17,
        "2026-12-17",
        "2026-12-18",
        0
       ],
       [
-       3,
+       4,
        "2026-12-08",
        null,
        1
@@ -4521,13 +4553,13 @@
      "lon": -77.066,
      "r": [
       [
-       17,
+       18,
        "2026-12-17",
        "2026-12-17",
        0
       ],
       [
-       0,
+       1,
        "2026-11-29",
        "2026-11-29",
        0
@@ -4540,7 +4572,7 @@
      "lon": -77.069,
      "r": [
       [
-       18,
+       19,
        "2026-12-16",
        null,
        1
@@ -4553,25 +4585,25 @@
      "lon": -77.071,
      "r": [
       [
-       5,
+       6,
        "2026-12-15",
        "2026-12-15",
        0
       ],
       [
-       20,
+       21,
        "2026-12-15",
        "2026-12-24",
        0
       ],
       [
-       5,
+       6,
        "2026-12-15",
        "2026-12-15",
        0
       ],
       [
-       3,
+       4,
        "2026-12-13",
        null,
        1
@@ -4584,7 +4616,7 @@
      "lon": -77.063,
      "r": [
       [
-       3,
+       4,
        "2026-12-15",
        null,
        1
@@ -4597,7 +4629,7 @@
      "lon": -77.059,
      "r": [
       [
-       16,
+       17,
        "2026-12-15",
        "2026-12-16",
        0
@@ -4610,19 +4642,19 @@
      "lon": -77.065,
      "r": [
       [
-       0,
+       1,
        "2026-12-15",
        "2026-12-15",
        1
       ],
       [
-       0,
+       1,
        "2026-12-15",
        "2026-12-15",
        0
       ],
       [
-       24,
+       25,
        "2026-12-08",
        "2026-12-09",
        0
@@ -4635,7 +4667,7 @@
      "lon": -77.062,
      "r": [
       [
-       20,
+       21,
        "2026-12-14",
        null,
        1
@@ -4648,7 +4680,7 @@
      "lon": -77.062,
      "r": [
       [
-       3,
+       4,
        "2026-12-14",
        null,
        1
@@ -4661,13 +4693,13 @@
      "lon": -77.067,
      "r": [
       [
-       21,
+       22,
        "2026-12-14",
        "2026-12-22",
        0
       ],
       [
-       30,
+       31,
        "2026-12-03",
        "2026-12-09",
        0
@@ -4680,7 +4712,7 @@
      "lon": -77.058,
      "r": [
       [
-       3,
+       4,
        "2026-12-14",
        null,
        1
@@ -4693,13 +4725,13 @@
      "lon": -77.072,
      "r": [
       [
-       7,
+       8,
        "2026-12-14",
        "2026-12-18",
        0
       ],
       [
-       23,
+       24,
        "2026-12-11",
        "2026-12-12",
        0
@@ -4712,13 +4744,13 @@
      "lon": -77.061,
      "r": [
       [
-       7,
+       8,
        "2026-12-13",
        "2026-12-18",
        0
       ],
       [
-       3,
+       4,
        "2026-12-06",
        null,
        1
@@ -4731,13 +4763,13 @@
      "lon": -77.071,
      "r": [
       [
-       7,
+       8,
        "2026-12-13",
        "2026-12-18",
        0
       ],
       [
-       31,
+       32,
        "2026-12-02",
        "2026-12-02",
        0
@@ -4750,7 +4782,7 @@
      "lon": -77.065,
      "r": [
       [
-       22,
+       23,
        "2026-12-12",
        "2026-12-14",
        0
@@ -4763,7 +4795,7 @@
      "lon": -77.062,
      "r": [
       [
-       16,
+       17,
        "2026-12-11",
        "2026-12-16",
        0
@@ -4776,13 +4808,13 @@
      "lon": -77.071,
      "r": [
       [
-       5,
+       6,
        "2026-12-11",
        "2026-12-11",
        0
       ],
       [
-       16,
+       17,
        "2026-12-11",
        "2026-12-16",
        0
@@ -4795,13 +4827,13 @@
      "lon": -77.071,
      "r": [
       [
-       7,
+       8,
        "2026-12-10",
        "2026-12-14",
        0
       ],
       [
-       3,
+       4,
        "2026-12-03",
        "2026-12-08",
        1
@@ -4814,13 +4846,13 @@
      "lon": -77.064,
      "r": [
       [
-       10,
+       11,
        "2026-12-10",
        null,
        1
       ],
       [
-       10,
+       11,
        "2026-12-08",
        null,
        1
@@ -4833,7 +4865,7 @@
      "lon": -77.065,
      "r": [
       [
-       22,
+       23,
        "2026-12-10",
        "2026-12-17",
        0
@@ -4846,7 +4878,7 @@
      "lon": -77.063,
      "r": [
       [
-       0,
+       1,
        "2026-12-10",
        "2026-12-10",
        0
@@ -4859,13 +4891,13 @@
      "lon": -77.065,
      "r": [
       [
-       18,
+       19,
        "2026-12-09",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-30",
        "2026-12-22",
        0
@@ -4878,7 +4910,7 @@
      "lon": -77.064,
      "r": [
       [
-       1,
+       2,
        "2026-12-09",
        "2026-12-17",
        0
@@ -4891,7 +4923,7 @@
      "lon": -77.068,
      "r": [
       [
-       19,
+       20,
        "2026-12-09",
        "2026-12-17",
        0
@@ -4904,7 +4936,7 @@
      "lon": -77.066,
      "r": [
       [
-       23,
+       24,
        "2026-12-09",
        "2026-12-09",
        0
@@ -4917,7 +4949,7 @@
      "lon": -77.069,
      "r": [
       [
-       3,
+       4,
        "2026-12-09",
        null,
        1
@@ -4930,13 +4962,13 @@
      "lon": -77.063,
      "r": [
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       24,
+       25,
        "2026-12-02",
        "2026-12-04",
        0
@@ -4949,7 +4981,7 @@
      "lon": -77.066,
      "r": [
       [
-       25,
+       26,
        "2026-12-08",
        null,
        1
@@ -4962,13 +4994,13 @@
      "lon": -77.064,
      "r": [
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       3,
+       4,
        "2026-12-01",
        "2026-12-15",
        0
@@ -4981,7 +5013,7 @@
      "lon": -77.064,
      "r": [
       [
-       22,
+       23,
        "2026-12-08",
        "2026-12-08",
        0
@@ -4994,28 +5026,22 @@
      "lon": -77.066,
      "r": [
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       27,
+       28,
        "2026-12-04",
        null,
        1
-      ],
-      [
-       0,
-       "2026-11-26",
-       "2026-11-26",
-       0
       ]
      ]
     },
@@ -5025,13 +5051,13 @@
      "lon": -77.064,
      "r": [
       [
-       26,
+       27,
        "2026-12-07",
        "2026-12-08",
        0
       ],
       [
-       26,
+       27,
        "2026-12-07",
        "2026-12-07",
        1
@@ -5044,7 +5070,7 @@
      "lon": -77.065,
      "r": [
       [
-       26,
+       27,
        "2026-12-07",
        "2026-12-08",
        0
@@ -5057,7 +5083,7 @@
      "lon": -77.066,
      "r": [
       [
-       17,
+       18,
        "2026-12-06",
        "2026-12-06",
        0
@@ -5070,7 +5096,7 @@
      "lon": -77.072,
      "r": [
       [
-       3,
+       4,
        "2026-12-06",
        null,
        1
@@ -5083,7 +5109,7 @@
      "lon": -77.07,
      "r": [
       [
-       3,
+       4,
        "2026-12-06",
        null,
        1
@@ -5096,7 +5122,7 @@
      "lon": -77.072,
      "r": [
       [
-       7,
+       8,
        "2026-12-06",
        "2026-12-14",
        0
@@ -5109,13 +5135,13 @@
      "lon": -77.06,
      "r": [
       [
-       3,
+       4,
        "2026-12-05",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-11-27",
        "2026-12-15",
        0
@@ -5128,7 +5154,7 @@
      "lon": -77.064,
      "r": [
       [
-       0,
+       1,
        "2026-12-05",
        "2026-12-05",
        0
@@ -5141,7 +5167,7 @@
      "lon": -77.064,
      "r": [
       [
-       10,
+       11,
        "2026-12-04",
        null,
        1
@@ -5154,7 +5180,7 @@
      "lon": -77.063,
      "r": [
       [
-       10,
+       11,
        "2026-12-04",
        null,
        1
@@ -5167,7 +5193,7 @@
      "lon": -77.058,
      "r": [
       [
-       28,
+       29,
        "2026-12-04",
        "2026-12-22",
        0
@@ -5180,7 +5206,7 @@
      "lon": -77.063,
      "r": [
       [
-       10,
+       11,
        "2026-12-04",
        null,
        1
@@ -5193,7 +5219,7 @@
      "lon": -77.065,
      "r": [
       [
-       3,
+       4,
        "2026-12-03",
        null,
        1
@@ -5206,7 +5232,7 @@
      "lon": -77.064,
      "r": [
       [
-       3,
+       4,
        "2026-12-03",
        null,
        1
@@ -5219,7 +5245,7 @@
      "lon": -77.07,
      "r": [
       [
-       3,
+       4,
        "2026-12-01",
        "2026-12-22",
        0
@@ -5232,25 +5258,25 @@
      "lon": -77.063,
      "r": [
       [
-       7,
+       8,
        "2026-12-01",
        "2026-12-08",
        0
       ],
       [
-       33,
+       34,
        "2026-11-30",
        "2026-12-01",
        0
       ],
       [
-       3,
+       4,
        "2026-11-30",
        "2026-12-22",
        0
       ],
       [
-       7,
+       8,
        "2026-11-30",
        "2026-12-08",
        0
@@ -5263,7 +5289,7 @@
      "lon": -77.07,
      "r": [
       [
-       30,
+       31,
        "2026-12-01",
        null,
        1
@@ -5276,7 +5302,7 @@
      "lon": -77.065,
      "r": [
       [
-       32,
+       33,
        "2026-11-30",
        "2026-12-15",
        0
@@ -5289,14 +5315,8 @@
      "lon": -77.068,
      "r": [
       [
-       7,
+       8,
        "2026-11-29",
-       "2026-12-02",
-       0
-      ],
-      [
-       7,
-       "2026-11-25",
        "2026-12-02",
        0
       ]
@@ -5308,7 +5328,7 @@
      "lon": -77.062,
      "r": [
       [
-       31,
+       32,
        "2026-11-28",
        "2026-11-28",
        0
@@ -5321,7 +5341,7 @@
      "lon": -77.072,
      "r": [
       [
-       31,
+       32,
        "2026-11-28",
        "2026-11-28",
        0
@@ -5334,7 +5354,7 @@
      "lon": -77.063,
      "r": [
       [
-       3,
+       4,
        "2026-11-28",
        "2026-12-22",
        0
@@ -5347,13 +5367,13 @@
      "lon": -77.063,
      "r": [
       [
-       5,
+       6,
        "2026-11-27",
        "2026-11-30",
        0
       ],
       [
-       5,
+       6,
        "2026-11-26",
        "2026-11-27",
        0
@@ -5366,7 +5386,7 @@
      "lon": -77.062,
      "r": [
       [
-       10,
+       11,
        "2026-11-26",
        "2026-12-04",
        0
@@ -5379,22 +5399,9 @@
      "lon": -77.06,
      "r": [
       [
-       5,
+       6,
        "2026-11-26",
        "2026-11-26",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4600 block of 29TH PLACE NW",
-     "lat": 38.951,
-     "lon": -77.061,
-     "r": [
-      [
-       7,
-       "2026-11-25",
-       "2026-12-02",
        0
       ]
      ]
@@ -5403,18 +5410,18 @@
   }
  },
  "crime": {
-  "total": 8,
-  "previous_total": 10,
+  "total": 9,
+  "previous_total": 9,
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
-    "count": 5,
+    "count": 6,
     "previous": 7
    },
    {
     "offense": "THEFT F/AUTO",
     "count": 2,
-    "previous": 2
+    "previous": 1
    },
    {
     "offense": "ROBBERY",
@@ -5457,7 +5464,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -5472,7 +5479,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Van Ness through OTR assessment neighborhoods Forest Hills, Wakefield and North Cleveland Park in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Van Ness boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-25): 46% of the 3,957 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Van Ness through OTR assessment neighborhoods Forest Hills, Wakefield and North Cleveland Park in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Van Ness boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-26): 46% of the 3,957 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -5493,7 +5500,7 @@
    "area_parcels": 3957,
    "area_share_inside": 0.455,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-25"
+   "measured": "2026-12-26"
   },
   "primary": "house",
   "house": {
@@ -5509,10 +5516,10 @@
    "count_prev_12mo": 46
   },
   "last_60d": {
-   "median": 1526250,
-   "count": 10,
-   "median_ppsf": 831,
-   "ppsf_count": 10
+   "median": 1515000,
+   "count": 9,
+   "median_ppsf": null,
+   "ppsf_count": 0
   },
   "above_assessment_12mo": {
    "n": 67,
@@ -5587,8 +5594,8 @@
     "date": "2026-12-09",
     "price": 2420000,
     "kind": "house",
-    "beds": 5,
-    "sqft": 2817,
+    "beds": null,
+    "sqft": null,
     "assessed": 1703960
    },
    {
@@ -5596,8 +5603,8 @@
     "date": "2026-12-08",
     "price": 1090000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1440,
+    "beds": null,
+    "sqft": null,
     "assessed": 907920
    },
    {
@@ -5605,8 +5612,8 @@
     "date": "2026-11-23",
     "price": 1515000,
     "kind": "house",
-    "beds": 5,
-    "sqft": 2126,
+    "beds": null,
+    "sqft": null,
     "assessed": 1344070
    },
    {
@@ -5623,8 +5630,8 @@
     "date": "2026-11-17",
     "price": 2150000,
     "kind": "house",
-    "beds": 5,
-    "sqft": 2146,
+    "beds": null,
+    "sqft": null,
     "assessed": 1807620
    },
    {
@@ -5632,8 +5639,8 @@
     "date": "2026-11-16",
     "price": 1050000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1672,
+    "beds": null,
+    "sqft": null,
     "assessed": 1170940
    },
    {
@@ -5668,8 +5675,8 @@
     "date": "2026-11-05",
     "price": 1600000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1992,
+    "beds": null,
+    "sqft": null,
     "assessed": 1435970
    },
    {
@@ -5677,8 +5684,8 @@
     "date": "2026-11-05",
     "price": 1485000,
     "kind": "house",
-    "beds": 4,
-    "sqft": 1362,
+    "beds": null,
+    "sqft": null,
     "assessed": 1370310
    },
    {
@@ -5704,8 +5711,8 @@
     "date": "2026-10-29",
     "price": 760000,
     "kind": "house",
-    "beds": 2,
-    "sqft": 1408,
+    "beds": null,
+    "sqft": null,
     "assessed": 1030050
    },
    {
@@ -5713,23 +5720,14 @@
     "date": "2026-10-27",
     "price": 1537500,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1620,
+    "beds": null,
+    "sqft": null,
     "assessed": 1467000
-   },
-   {
-    "address": "5148 Linnean Ter NW",
-    "date": "2026-10-26",
-    "price": 3000000,
-    "kind": "house",
-    "beds": 4,
-    "sqft": 2784,
-    "assessed": 1808030
    }
   ]
  },
  "streets": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -5753,7 +5751,7 @@
    "starting_next_7d": 2,
    "reserved_ft": 2464,
    "long_running_90d": 8,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-25: newest permit issued 2026-12-25, newest record update 2026-12-25, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-26: newest permit issued 2026-12-25, newest record update 2026-12-25, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Dumpsters",
@@ -5871,7 +5869,7 @@
    {
     "type": "Scheduled Yard Waste",
     "median_days": 7.79,
-    "city_median_days": 9.58,
+    "city_median_days": 9.57,
     "closed_n": 479
    },
    {
@@ -5907,7 +5905,7 @@
    {
     "type": "Roadway Signs",
     "median_days": 63.21,
-    "city_median_days": 8.9,
+    "city_median_days": 8.86,
     "closed_n": 52
    },
    {
@@ -5920,7 +5918,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -6037,9 +6035,9 @@
    }
   },
   "archive": {
-   "week_label": "December 19\u201325, 1926",
-   "week_start": "1926-12-19",
-   "week_end": "1926-12-25",
+   "week_label": "December 26, 1926 \u2013 January 1, 1927",
+   "week_start": "1926-12-26",
+   "week_end": "1927-01-01",
    "paper": "Evening Star",
    "terms": [
     "\"North Cleveland Park\"",
@@ -6049,11 +6047,11 @@
    ],
    "clips": [],
    "screened": 0,
-   "note": "No usable mentions in the Evening Star for December 19\u201325, 1926 (0 matching pages searched). Some weeks a neighborhood just isn't in the paper. Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
+   "note": "No usable mentions in the Evening Star for December 26, 1926 \u2013 January 1, 1927 (8 matching pages searched). Some weeks a neighborhood just isn't in the paper. Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
   }
  },
  "news": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "archive_days": 180,
   "sources": [
    {
@@ -6657,7 +6655,7 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "today": "2026-12-25",
   "days_ahead": 30,
   "sources": [
@@ -6830,7 +6828,7 @@
   ]
  },
  "blocks": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -16850,7 +16848,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",

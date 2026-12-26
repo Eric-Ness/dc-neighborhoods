@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-25T07:39:29Z",
+ "generated_at": "2026-12-26T03:06:34Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1087,23 +1087,18 @@
   }
  ],
  "requests": {
-  "total": 38,
-  "previous_total": 35,
+  "total": 37,
+  "previous_total": 33,
   "by_type": [
    {
     "type": "Parking Enforcement",
     "count": 13,
-    "previous": 18
+    "previous": 17
    },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
     "count": 4,
     "previous": 3
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "count": 3,
-    "previous": 1
    },
    {
     "type": "Pothole",
@@ -1121,6 +1116,11 @@
     "previous": 0
    },
    {
+    "type": "DOEE - LIHEAP",
+    "count": 2,
+    "previous": 1
+   },
+   {
     "type": "Public Space Litter Can-Collection",
     "count": 2,
     "previous": 0
@@ -1128,7 +1128,7 @@
    {
     "type": "Illegal Dumping",
     "count": 1,
-    "previous": 2
+    "previous": 1
    },
    {
     "type": "Bulk Collection",
@@ -1537,16 +1537,6 @@
     "block": "2500 block of INDEPENDENCE AVENUE SE",
     "lat": 38.888,
     "lon": -76.971
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-11-25T13:41:38Z",
-    "resolved": "2026-11-25T13:41:38Z",
-    "status": "Closed",
-    "block": "1900 block of C STREET SE",
-    "lat": 38.885,
-    "lon": -76.977
    }
   ],
   "mapped": {
@@ -1783,12 +1773,6 @@
        "2026-11-30",
        "2026-11-30",
        0
-      ],
-      [
-       13,
-       "2026-11-25",
-       "2026-11-25",
-       0
       ]
      ]
     },
@@ -1921,14 +1905,14 @@
     "previous": 2
    },
    {
-    "offense": "MOTOR VEHICLE THEFT",
-    "count": 1,
-    "previous": 0
-   },
-   {
     "offense": "THEFT/OTHER",
     "count": 1,
     "previous": 2
+   },
+   {
+    "offense": "MOTOR VEHICLE THEFT",
+    "count": 1,
+    "previous": 0
    },
    {
     "offense": "BURGLARY",
@@ -1971,7 +1955,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -1986,7 +1970,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-25): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-26): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -2003,7 +1987,7 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-25"
+   "measured": "2026-12-26"
   },
   "primary": "house",
   "house": {
@@ -2019,10 +2003,10 @@
    "count_prev_12mo": 22
   },
   "last_60d": {
-   "median": 780000,
-   "count": 9,
-   "median_ppsf": 652,
-   "ppsf_count": 9
+   "median": 783500,
+   "count": 8,
+   "median_ppsf": null,
+   "ppsf_count": 0
   },
   "above_assessment_12mo": {
    "n": 46,
@@ -2106,8 +2090,8 @@
     "date": "2026-12-09",
     "price": 414950,
     "kind": "house",
-    "beds": 2,
-    "sqft": 910,
+    "beds": null,
+    "sqft": null,
     "assessed": 666160
    },
    {
@@ -2115,8 +2099,8 @@
     "date": "2026-12-02",
     "price": 787000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1060,
+    "beds": null,
+    "sqft": null,
     "assessed": 745890
    },
    {
@@ -2124,8 +2108,8 @@
     "date": "2026-11-25",
     "price": 450000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1498,
+    "beds": null,
+    "sqft": null,
     "assessed": 817790
    },
    {
@@ -2133,8 +2117,8 @@
     "date": "2026-11-16",
     "price": 835000,
     "kind": "house",
-    "beds": 2,
-    "sqft": 1280,
+    "beds": null,
+    "sqft": null,
     "assessed": 832030
    },
    {
@@ -2142,8 +2126,8 @@
     "date": "2026-11-12",
     "price": 1520000,
     "kind": "house",
-    "beds": 4,
-    "sqft": 2074,
+    "beds": null,
+    "sqft": null,
     "assessed": 1256990
    },
    {
@@ -2151,8 +2135,8 @@
     "date": "2026-11-06",
     "price": 475000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1376,
+    "beds": null,
+    "sqft": null,
     "assessed": 732870
    },
    {
@@ -2160,8 +2144,8 @@
     "date": "2026-11-04",
     "price": 780000,
     "kind": "house",
-    "beds": 2,
-    "sqft": 1008,
+    "beds": null,
+    "sqft": null,
     "assessed": 770960
    },
    {
@@ -2178,8 +2162,8 @@
     "date": "2026-10-28",
     "price": 838000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1301,
+    "beds": null,
+    "sqft": null,
     "assessed": 809390
    },
    {
@@ -2190,20 +2174,11 @@
     "beds": null,
     "sqft": null,
     "assessed": 685000
-   },
-   {
-    "address": "35 17th St SE",
-    "date": "2026-10-26",
-    "price": 685000,
-    "kind": "house",
-    "beds": 2,
-    "sqft": 992,
-    "assessed": 643680
    }
   ]
  },
  "streets": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2227,7 +2202,7 @@
    "starting_next_7d": 0,
    "reserved_ft": 1144,
    "long_running_90d": 4,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-25: newest permit issued 2026-12-25, newest record update 2026-12-25, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-26: newest permit issued 2026-12-25, newest record update 2026-12-25, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -2295,7 +2270,7 @@
     {
      "species": "Red oak",
      "dbh_in": 61.2,
-     "block": "100 block of Block 22nd Street SE"
+     "block": "100 block of 22nd Street SE"
     },
     {
      "species": "Scarlet oak",
@@ -2305,7 +2280,7 @@
     {
      "species": "Red oak",
      "dbh_in": 49.0,
-     "block": "100 block of Block 22nd Street SE"
+     "block": "100 block of 22nd Street SE"
     },
     {
      "species": "Willow oak",
@@ -2373,7 +2348,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2434,9 +2409,9 @@
    }
   },
   "archive": {
-   "week_label": "December 19\u201325, 1926",
-   "week_start": "1926-12-19",
-   "week_end": "1926-12-25",
+   "week_label": "December 26, 1926 \u2013 January 1, 1927",
+   "week_start": "1926-12-26",
+   "week_end": "1927-01-01",
    "paper": "Evening Star",
    "terms": [
     "\"Congressional Cemetery\"",
@@ -2446,40 +2421,40 @@
    ],
    "clips": [
     {
-     "date": "1926-12-20",
-     "page": 2,
-     "text": "Wilson of the eleventh precinct re quested the Gallinger Hospital au thorities to keep the man in custody until the mystery surrounding his wife's disappearance is cleared up.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-20/ed-1/?sp=2"
+     "date": "1926-12-26",
+     "page": 5,
+     "text": "December 27. at 2 p.m. In terment Congressional Cemetery.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-26/ed-1/?sp=5"
     },
     {
-     "date": "1926-12-21",
-     "page": 31,
-     "text": "Following her exoneration Miss Bur roughs was returned to Gallinger Hospital.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-21/ed-1/?sp=31"
+     "date": "1926-12-27",
+     "page": 4,
+     "text": "During this time it became necessary to transfer him to Gallinger Hospital for treatment.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-27/ed-1/?sp=4"
     },
     {
-     "date": "1926-12-23",
-     "page": 1,
-     "text": "Dr. Knutt Houck, whose wife lias been missing since their mysterious j disappearance from their homo Wednesday a week ago, was put through a severe grilling by headquar ters detectives at Gallinger Hospital today, but the result, according to de tectives, gave them little additional Information toward a solution of Mrs. Houck\u2019s whereabouts.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-23/ed-1/?sp=1"
-    },
-    {
-     "date": "1926-12-23",
+     "date": "1926-12-29",
      "page": 9,
-     "text": "Charles Webster, 40, Gallinger Hospital Mercil Mary Jones. 4 months, Children's Hospital.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-23/ed-1/?sp=9"
+     "text": "Malinda Rucker, 60, 908 Westminister st William Butler. 60. 2568 Sherman ave. Moses W. D. Norman. 58. 1933 13th st. Benjamin Scott. 37. Gallinger Hospital.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-29/ed-1/?sp=9"
     },
     {
-     "date": "1926-12-25",
-     "page": 1,
-     "text": "Meanwhile, her husband, Dr. Knutt Houck, psychiatrist on the staff of St. Elizabeth\u2019s Hospital, awoke at Gallinger Municipal Hospital, where he is being held for observation and investigation in connection with Mrs. Houck\u2019s disappearance, to greet Christmas day in a happy and jovial frame of mind.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-25/ed-1/?sp=1"
+     "date": "1926-12-30",
+     "page": 7,
+     "text": "An accu rate description of the ornament was obtained from Dr. Houck at Gallinger Hospital by Detective Kuehling this morning in an interview.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-30/ed-1/?sp=7"
     },
     {
-     "date": "1926-12-25",
-     "page": 10,
-     "text": "Naroissa Turner. 65, 1336 W st Eca Stewart. 43. Gallinger Hospital.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-25/ed-1/?sp=10"
+     "date": "1926-12-31",
+     "page": 9,
+     "text": "Departed this life Wednesday, December 29. 1926, at Gallinger Hospital, VARDY, beloved husband of Queen Esther Griffin.",
+     "url": "https://www.loc.gov/resource/sn83045462/1926-12-31/ed-1/?sp=9"
+    },
+    {
+     "date": "1927-01-01",
+     "page": 4,
+     "text": "The girls were taken to Gallinger Hospital for treatment.",
+     "url": "https://www.loc.gov/resource/sn83045462/1927-01-01/ed-1/?sp=4"
     }
    ],
    "screened": 0,
@@ -2487,7 +2462,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "archive_days": 180,
   "sources": [
    {
@@ -3020,7 +2995,7 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "today": "2026-12-25",
   "days_ahead": 30,
   "sources": [
@@ -3119,7 +3094,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -14623,7 +14598,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-25T07:39:29Z",
+  "generated_at": "2026-12-26T03:06:34Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
