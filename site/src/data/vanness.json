@@ -1,7 +1,7 @@
 {
  "slug": "vanness",
  "name": "Van Ness",
- "generated_at": "2026-12-26T07:39:46Z",
+ "generated_at": "2026-12-27T07:39:35Z",
  "boundary": {
   "source": "ANC single-member districts 3F01, 3F02 and 3F05 around the Van Ness-UDC Metro (Open Data DC). DC has no planning area named Van Ness.",
   "rings": [
@@ -3213,7 +3213,7 @@
   }
  ],
  "requests": {
-  "total": 145,
+  "total": 143,
   "previous_total": 236,
   "by_type": [
    {
@@ -3224,22 +3224,22 @@
    {
     "type": "Parking Enforcement",
     "count": 29,
-    "previous": 48
+    "previous": 46
    },
    {
     "type": "Bulk Collection",
-    "count": 17,
+    "count": 18,
     "previous": 38
    },
    {
-    "type": "Tree Inspection",
-    "count": 7,
-    "previous": 0
+    "type": "Roadway Signs",
+    "count": 6,
+    "previous": 7
    },
    {
-    "type": "Roadway Signs",
-    "count": 7,
-    "previous": 6
+    "type": "Tree Inspection",
+    "count": 5,
+    "previous": 2
    },
    {
     "type": "OCTFME - Down Cable Wires",
@@ -3324,7 +3324,7 @@
    {
     "type": "Streetlight Repair Investigation",
     "count": 2,
-    "previous": 4
+    "previous": 3
    },
    {
     "type": "Trash Collection - Missed",
@@ -3395,11 +3395,21 @@
   "open": 53,
   "recent": [
    {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2026-12-26T20:25:33Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "3600 block of VEAZEY STREET NW",
+    "lat": 38.944,
+    "lon": -77.072
+   },
+   {
     "type": "Dead Animal Collection",
     "agency": "DPW",
     "added": "2026-12-25T20:31:05Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-26T18:42:05Z",
+    "status": "Closed",
     "block": "35TH STREET NW AND ALBEMARLE STREET NW",
     "lat": 38.948,
     "lon": -77.067
@@ -3883,20 +3893,11 @@
     "block": "3600 block of WARREN STREET NW",
     "lat": 38.945,
     "lon": -77.071
-   },
-   {
-    "type": "Sanitation Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-14T20:40:28Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "TILDEN STREET NW AND CONNECTICUT AVENUE NW",
-    "lat": 38.941,
-    "lon": -77.062
    }
   ],
   "mapped": {
    "types": [
+    "Bulk Collection",
     "Dead Animal Collection",
     "Parking Enforcement",
     "Illegal Dumping",
@@ -3905,7 +3906,6 @@
     "DMV - Vehicle Registration Issues",
     "Tree Inspection",
     "Supercan - Delivery",
-    "Bulk Collection",
     "DOEE - Report Construction Erosion Runoff",
     "Trash Cart Repair",
     "Roadway Signs",
@@ -3935,15 +3935,40 @@
    ],
    "blocks": [
     {
+     "block": "3600 block of VEAZEY STREET NW",
+     "lat": 38.944,
+     "lon": -77.072,
+     "r": [
+      [
+       0,
+       "2026-12-26",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-12-14",
+       "2026-12-18",
+       0
+      ],
+      [
+       24,
+       "2026-12-11",
+       "2026-12-12",
+       0
+      ]
+     ]
+    },
+    {
      "block": "35TH STREET NW AND ALBEMARLE STREET NW",
      "lat": 38.948,
      "lon": -77.067,
      "r": [
       [
-       0,
+       1,
        "2026-12-25",
-       null,
-       1
+       "2026-12-26",
+       0
       ]
      ]
     },
@@ -3953,7 +3978,7 @@
      "lon": -77.062,
      "r": [
       [
-       1,
+       2,
        "2026-12-25",
        "2026-12-25",
        0
@@ -3978,7 +4003,7 @@
      "lon": -77.058,
      "r": [
       [
-       2,
+       3,
        "2026-12-24",
        null,
        1
@@ -3991,7 +4016,7 @@
      "lon": -77.059,
      "r": [
       [
-       2,
+       3,
        "2026-12-24",
        null,
        1
@@ -4004,7 +4029,7 @@
      "lon": -77.062,
      "r": [
       [
-       1,
+       2,
        "2026-12-24",
        "2026-12-24",
        0
@@ -4023,31 +4048,31 @@
      "lon": -77.068,
      "r": [
       [
-       1,
+       2,
        "2026-12-24",
        "2026-12-24",
        0
       ],
       [
-       1,
+       2,
        "2026-12-11",
        "2026-12-11",
        0
       ],
       [
-       1,
+       2,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       1,
+       2,
        "2026-11-30",
        "2026-11-30",
        1
       ],
       [
-       1,
+       2,
        "2026-11-30",
        "2026-11-30",
        0
@@ -4060,13 +4085,13 @@
      "lon": -77.065,
      "r": [
       [
-       1,
+       2,
        "2026-12-23",
        "2026-12-24",
        0
       ],
       [
-       5,
+       6,
        "2026-12-14",
        "2026-12-14",
        0
@@ -4079,19 +4104,19 @@
      "lon": -77.068,
      "r": [
       [
-       3,
+       4,
        "2026-12-23",
        null,
        1
       ],
       [
-       3,
+       4,
        "2026-12-02",
        "2026-12-21",
        0
       ],
       [
-       1,
+       2,
        "2026-12-01",
        "2026-12-01",
        0
@@ -4104,7 +4129,7 @@
      "lon": -77.072,
      "r": [
       [
-       4,
+       5,
        "2026-12-23",
        null,
        1
@@ -4117,7 +4142,7 @@
      "lon": -77.067,
      "r": [
       [
-       5,
+       6,
        "2026-12-23",
        "2026-12-23",
        0
@@ -4142,7 +4167,7 @@
      "lon": -77.066,
      "r": [
       [
-       1,
+       2,
        "2026-12-23",
        "2026-12-23",
        0
@@ -4155,7 +4180,7 @@
      "lon": -77.062,
      "r": [
       [
-       6,
+       7,
        "2026-12-23",
        "2026-12-23",
        0
@@ -4168,43 +4193,43 @@
      "lon": -77.071,
      "r": [
       [
-       7,
-       "2026-12-22",
-       null,
-       1
-      ],
-      [
        8,
        "2026-12-22",
        null,
        1
       ],
       [
-       8,
+       0,
        "2026-12-22",
        null,
        1
       ],
       [
-       8,
+       0,
        "2026-12-22",
        null,
        1
       ],
       [
-       8,
+       0,
+       "2026-12-22",
+       null,
+       1
+      ],
+      [
+       0,
        "2026-12-09",
        "2026-12-14",
        0
       ],
       [
-       4,
+       5,
        "2026-12-06",
        null,
        1
       ],
       [
-       1,
+       2,
        "2026-11-27",
        "2026-11-27",
        0
@@ -4217,7 +4242,7 @@
      "lon": -77.067,
      "r": [
       [
-       8,
+       0,
        "2026-12-22",
        null,
        1
@@ -4243,7 +4268,7 @@
      "lon": -77.064,
      "r": [
       [
-       4,
+       5,
        "2026-12-21",
        null,
        1
@@ -4256,7 +4281,7 @@
      "lon": -77.072,
      "r": [
       [
-       8,
+       0,
        "2026-12-20",
        null,
        1
@@ -4269,25 +4294,25 @@
      "lon": -77.059,
      "r": [
       [
-       8,
+       0,
        "2026-12-20",
        null,
        1
       ],
       [
-       4,
+       5,
        "2026-12-11",
        null,
        1
       ],
       [
-       5,
+       6,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       4,
+       5,
        "2026-11-29",
        "2026-12-22",
        0
@@ -4313,13 +4338,13 @@
      "lon": -77.072,
      "r": [
       [
-       4,
+       5,
        "2026-12-20",
        null,
        1
       ],
       [
-       1,
+       2,
        "2026-12-12",
        "2026-12-12",
        0
@@ -4351,7 +4376,7 @@
        1
       ],
       [
-       4,
+       5,
        "2026-12-03",
        null,
        1
@@ -4364,13 +4389,13 @@
      "lon": -77.064,
      "r": [
       [
-       1,
+       2,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       1,
+       2,
        "2026-12-04",
        "2026-12-04",
        0
@@ -4389,19 +4414,19 @@
      "lon": -77.061,
      "r": [
       [
-       1,
+       2,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       1,
+       2,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       1,
+       2,
        "2026-12-09",
        "2026-12-09",
        0
@@ -4414,7 +4439,7 @@
      "lon": -77.071,
      "r": [
       [
-       4,
+       5,
        "2026-12-19",
        null,
        1
@@ -4426,7 +4451,7 @@
        0
       ],
       [
-       4,
+       5,
        "2026-12-13",
        null,
        1
@@ -4445,13 +4470,13 @@
      "lon": -77.068,
      "r": [
       [
-       1,
+       2,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       8,
+       0,
        "2026-12-04",
        "2026-12-08",
        0
@@ -4464,13 +4489,13 @@
      "lon": -77.061,
      "r": [
       [
-       1,
+       2,
        "2026-12-19",
        "2026-12-19",
        0
       ],
       [
-       1,
+       2,
        "2026-11-30",
        "2026-11-30",
        0
@@ -4496,13 +4521,13 @@
      "lon": -77.072,
      "r": [
       [
-       4,
+       5,
        "2026-12-18",
        null,
        1
       ],
       [
-       8,
+       0,
        "2026-12-18",
        null,
        1
@@ -4540,7 +4565,7 @@
        0
       ],
       [
-       4,
+       5,
        "2026-12-08",
        null,
        1
@@ -4559,7 +4584,7 @@
        0
       ],
       [
-       1,
+       2,
        "2026-11-29",
        "2026-11-29",
        0
@@ -4585,7 +4610,7 @@
      "lon": -77.071,
      "r": [
       [
-       6,
+       7,
        "2026-12-15",
        "2026-12-15",
        0
@@ -4597,13 +4622,13 @@
        0
       ],
       [
-       6,
+       7,
        "2026-12-15",
        "2026-12-15",
        0
       ],
       [
-       4,
+       5,
        "2026-12-13",
        null,
        1
@@ -4616,7 +4641,7 @@
      "lon": -77.063,
      "r": [
       [
-       4,
+       5,
        "2026-12-15",
        null,
        1
@@ -4642,13 +4667,13 @@
      "lon": -77.065,
      "r": [
       [
-       1,
+       2,
        "2026-12-15",
        "2026-12-15",
        1
       ],
       [
-       1,
+       2,
        "2026-12-15",
        "2026-12-15",
        0
@@ -4680,7 +4705,7 @@
      "lon": -77.062,
      "r": [
       [
-       4,
+       5,
        "2026-12-14",
        null,
        1
@@ -4712,29 +4737,10 @@
      "lon": -77.058,
      "r": [
       [
-       4,
+       5,
        "2026-12-14",
        null,
        1
-      ]
-     ]
-    },
-    {
-     "block": "3600 block of VEAZEY STREET NW",
-     "lat": 38.944,
-     "lon": -77.072,
-     "r": [
-      [
-       8,
-       "2026-12-14",
-       "2026-12-18",
-       0
-      ],
-      [
-       24,
-       "2026-12-11",
-       "2026-12-12",
-       0
       ]
      ]
     },
@@ -4744,13 +4750,13 @@
      "lon": -77.061,
      "r": [
       [
-       8,
+       0,
        "2026-12-13",
        "2026-12-18",
        0
       ],
       [
-       4,
+       5,
        "2026-12-06",
        null,
        1
@@ -4763,7 +4769,7 @@
      "lon": -77.071,
      "r": [
       [
-       8,
+       0,
        "2026-12-13",
        "2026-12-18",
        0
@@ -4808,7 +4814,7 @@
      "lon": -77.071,
      "r": [
       [
-       6,
+       7,
        "2026-12-11",
        "2026-12-11",
        0
@@ -4827,13 +4833,13 @@
      "lon": -77.071,
      "r": [
       [
-       8,
+       0,
        "2026-12-10",
        "2026-12-14",
        0
       ],
       [
-       4,
+       5,
        "2026-12-03",
        "2026-12-08",
        1
@@ -4878,7 +4884,7 @@
      "lon": -77.063,
      "r": [
       [
-       1,
+       2,
        "2026-12-10",
        "2026-12-10",
        0
@@ -4897,7 +4903,7 @@
        1
       ],
       [
-       4,
+       5,
        "2026-11-30",
        "2026-12-22",
        0
@@ -4910,7 +4916,7 @@
      "lon": -77.064,
      "r": [
       [
-       2,
+       3,
        "2026-12-09",
        "2026-12-17",
        0
@@ -4949,7 +4955,7 @@
      "lon": -77.069,
      "r": [
       [
-       4,
+       5,
        "2026-12-09",
        null,
        1
@@ -4962,7 +4968,7 @@
      "lon": -77.063,
      "r": [
       [
-       1,
+       2,
        "2026-12-08",
        "2026-12-08",
        0
@@ -4994,13 +5000,13 @@
      "lon": -77.064,
      "r": [
       [
-       1,
+       2,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       4,
+       5,
        "2026-12-01",
        "2026-12-15",
        0
@@ -5026,13 +5032,13 @@
      "lon": -77.066,
      "r": [
       [
-       1,
+       2,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       1,
+       2,
        "2026-12-08",
        "2026-12-08",
        0
@@ -5096,7 +5102,7 @@
      "lon": -77.072,
      "r": [
       [
-       4,
+       5,
        "2026-12-06",
        null,
        1
@@ -5109,7 +5115,7 @@
      "lon": -77.07,
      "r": [
       [
-       4,
+       5,
        "2026-12-06",
        null,
        1
@@ -5122,7 +5128,7 @@
      "lon": -77.072,
      "r": [
       [
-       8,
+       0,
        "2026-12-06",
        "2026-12-14",
        0
@@ -5135,13 +5141,13 @@
      "lon": -77.06,
      "r": [
       [
-       4,
+       5,
        "2026-12-05",
        null,
        1
       ],
       [
-       4,
+       5,
        "2026-11-27",
        "2026-12-15",
        0
@@ -5154,7 +5160,7 @@
      "lon": -77.064,
      "r": [
       [
-       1,
+       2,
        "2026-12-05",
        "2026-12-05",
        0
@@ -5219,7 +5225,7 @@
      "lon": -77.065,
      "r": [
       [
-       4,
+       5,
        "2026-12-03",
        null,
        1
@@ -5232,7 +5238,7 @@
      "lon": -77.064,
      "r": [
       [
-       4,
+       5,
        "2026-12-03",
        null,
        1
@@ -5245,7 +5251,7 @@
      "lon": -77.07,
      "r": [
       [
-       4,
+       5,
        "2026-12-01",
        "2026-12-22",
        0
@@ -5258,7 +5264,7 @@
      "lon": -77.063,
      "r": [
       [
-       8,
+       0,
        "2026-12-01",
        "2026-12-08",
        0
@@ -5270,13 +5276,13 @@
        0
       ],
       [
-       4,
+       5,
        "2026-11-30",
        "2026-12-22",
        0
       ],
       [
-       8,
+       0,
        "2026-11-30",
        "2026-12-08",
        0
@@ -5315,7 +5321,7 @@
      "lon": -77.068,
      "r": [
       [
-       8,
+       0,
        "2026-11-29",
        "2026-12-02",
        0
@@ -5354,7 +5360,7 @@
      "lon": -77.063,
      "r": [
       [
-       4,
+       5,
        "2026-11-28",
        "2026-12-22",
        0
@@ -5367,41 +5373,9 @@
      "lon": -77.063,
      "r": [
       [
-       6,
+       7,
        "2026-11-27",
        "2026-11-30",
-       0
-      ],
-      [
-       6,
-       "2026-11-26",
-       "2026-11-27",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4000 block of CONNECTICUT AVENUE NW",
-     "lat": 38.942,
-     "lon": -77.062,
-     "r": [
-      [
-       11,
-       "2026-11-26",
-       "2026-12-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "2900 block of DAVENPORT STREET NW",
-     "lat": 38.952,
-     "lon": -77.06,
-     "r": [
-      [
-       6,
-       "2026-11-26",
-       "2026-11-26",
        0
       ]
      ]
@@ -5410,12 +5384,12 @@
   }
  },
  "crime": {
-  "total": 9,
+  "total": 11,
   "previous_total": 9,
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
-    "count": 6,
+    "count": 7,
     "previous": 7
    },
    {
@@ -5424,14 +5398,14 @@
     "previous": 1
    },
    {
+    "offense": "BURGLARY",
+    "count": 1,
+    "previous": 1
+   },
+   {
     "offense": "ROBBERY",
     "count": 1,
     "previous": 0
-   },
-   {
-    "offense": "BURGLARY",
-    "count": 0,
-    "previous": 1
    }
   ],
   "note": "Preliminary MPD counts by DC Code offense; not FBI NIBRS totals."
@@ -5464,7 +5438,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-26T07:39:46Z",
+  "generated_at": "2026-12-27T07:39:35Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -5479,7 +5453,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Van Ness through OTR assessment neighborhoods Forest Hills, Wakefield and North Cleveland Park in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Van Ness boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-26): 46% of the 3,957 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Van Ness through OTR assessment neighborhoods Forest Hills, Wakefield and North Cleveland Park in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Van Ness boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-27): 46% of the 3,957 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -5500,7 +5474,7 @@
    "area_parcels": 3957,
    "area_share_inside": 0.455,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-26"
+   "measured": "2026-12-27"
   },
   "primary": "house",
   "house": {
@@ -5516,8 +5490,8 @@
    "count_prev_12mo": 46
   },
   "last_60d": {
-   "median": 1515000,
-   "count": 9,
+   "median": 1500000,
+   "count": 8,
    "median_ppsf": null,
    "ppsf_count": 0
   },
@@ -5714,20 +5688,11 @@
     "beds": null,
     "sqft": null,
     "assessed": 1030050
-   },
-   {
-    "address": "3620 Yuma St NW",
-    "date": "2026-10-27",
-    "price": 1537500,
-    "kind": "house",
-    "beds": null,
-    "sqft": null,
-    "assessed": 1467000
    }
   ]
  },
  "streets": {
-  "generated_at": "2026-12-26T07:39:46Z",
+  "generated_at": "2026-12-27T07:39:35Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -5751,7 +5716,7 @@
    "starting_next_7d": 2,
    "reserved_ft": 2464,
    "long_running_90d": 6,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-26: newest permit issued 2026-12-25, newest record update 2026-12-26, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-27: newest permit issued 2026-12-27, newest record update 2026-12-27, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Dumpsters",
@@ -5869,19 +5834,19 @@
    {
     "type": "Scheduled Yard Waste",
     "median_days": 7.79,
-    "city_median_days": 9.57,
+    "city_median_days": 9.56,
     "closed_n": 479
    },
    {
     "type": "Parking Enforcement",
     "median_days": 0.04,
     "city_median_days": 0.05,
-    "closed_n": 375
+    "closed_n": 374
    },
    {
     "type": "Bulk Collection",
     "median_days": 7.77,
-    "city_median_days": 6.89,
+    "city_median_days": 6.9,
     "closed_n": 372
    },
    {
@@ -5893,7 +5858,7 @@
    {
     "type": "Recycling Collection - Missed",
     "median_days": 3.78,
-    "city_median_days": 4.44,
+    "city_median_days": 4.43,
     "closed_n": 172
    },
    {
@@ -5905,20 +5870,20 @@
    {
     "type": "Roadway Signs",
     "median_days": 63.21,
-    "city_median_days": 8.86,
+    "city_median_days": 8.87,
     "closed_n": 52
    },
    {
     "type": "Missed Curbside Compost Collection",
     "median_days": 48.48,
-    "city_median_days": 4.72,
+    "city_median_days": 4.71,
     "closed_n": 40
    }
   ],
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-26T07:39:46Z",
+  "generated_at": "2026-12-27T07:39:35Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -6051,7 +6016,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-26T07:39:46Z",
+  "generated_at": "2026-12-27T07:39:35Z",
   "archive_days": 180,
   "sources": [
    {
@@ -6655,8 +6620,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-26T07:39:46Z",
-  "today": "2026-12-26",
+  "generated_at": "2026-12-27T07:39:35Z",
+  "today": "2026-12-27",
   "days_ahead": 30,
   "sources": [
    {
@@ -6681,15 +6646,6 @@
    }
   ],
   "events": [
-   {
-    "title": "New Morning Farm at Sheridan School (SAT)",
-    "place": "4400 36th St NW",
-    "time": "8:00 AM - 1:00 PM",
-    "url": "https://www.newmorningfarm.net",
-    "source": "DC farmers market list",
-    "kind": "market",
-    "date": "2026-12-26"
-   },
    {
     "title": "New Morning Farm at Sheridan School (SAT)",
     "place": "4400 36th St NW",
@@ -6828,7 +6784,7 @@
   ]
  },
  "blocks": {
-  "generated_at": "2026-12-26T07:39:46Z",
+  "generated_at": "2026-12-27T07:39:35Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -6923,20 +6879,6 @@
    ],
    "streets": [
     {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94629
-      ],
-      [
-       -77.07461,
-       38.9471
-      ]
-     ]
-    },
-    {
      "n": "30TH ST NW",
      "k": "minor",
      "p": [
@@ -6951,48 +6893,38 @@
      ]
     },
     {
-     "n": "GATES RD NW",
+     "n": "LINNEAN AVE NW",
      "k": "minor",
      "p": [
       [
-       -77.06293,
-       38.95023
+       -77.05722,
+       38.94968
       ],
       [
-       -77.06431,
-       38.95072
+       -77.05742,
+       38.95009
+      ],
+      [
+       -77.05765,
+       38.95044
       ]
      ],
-     "b": "3000-gates-rd-nw"
+     "b": "4600-linnean-ave-nw"
     },
     {
-     "n": "IDAHO AVE NW",
+     "n": "BRANDYWINE ST NW",
      "k": "minor",
      "p": [
       [
-       -77.07081,
-       38.94068
+       -77.05722,
+       38.94968
       ],
       [
-       -77.07076,
-       38.9413
-      ]
-     ]
-    },
-    {
-     "n": "ALTON PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94709
-      ],
-      [
-       -77.07235,
-       38.9471
+       -77.05841,
+       38.94968
       ]
      ],
-     "b": "3600-alton-pl-nw"
+     "b": "2800-brandywine-st-nw"
     },
     {
      "n": "38TH ST NW",
@@ -7000,542 +6932,11 @@
      "p": [
       [
        -77.07461,
-       38.9471
+       38.94317
       ],
       [
        -77.07461,
-       38.94791
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06501,
-       38.94674
-      ],
-      [
-       -77.06568,
-       38.9479
-      ]
-     ]
-    },
-    {
-     "n": "FORT DR NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0764,
-       38.9526
-      ],
-      [
-       -77.07616,
-       38.95243
-      ],
-      [
-       -77.07588,
-       38.95235
-      ],
-      [
-       -77.07434,
-       38.95235
-      ]
-     ]
-    },
-    {
-     "n": "ELLICOTT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06984,
-       38.95331
-      ],
-      [
-       -77.07191,
-       38.95329
-      ]
-     ]
-    },
-    {
-     "n": "DAVENPORT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06517,
-       38.95186
-      ],
-      [
-       -77.06812,
-       38.9521
-      ]
-     ]
-    },
-    {
-     "n": "GRANT RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06163,
-       38.95169
-      ],
-      [
-       -77.06417,
-       38.95128
-      ],
-      [
-       -77.06517,
-       38.95127
-      ]
-     ],
-     "b": "3000-grant-rd-nw"
-    },
-    {
-     "n": "30TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06163,
-       38.95186
-      ],
-      [
-       -77.06161,
-       38.95282
-      ]
-     ],
-     "b": "4800-30th-st-nw"
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05989,
-       38.95189
-      ],
-      [
-       -77.06161,
-       38.95282
-      ]
-     ]
-    },
-    {
-     "n": "ELLICOTT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05848,
-       38.95355
-      ],
-      [
-       -77.05848,
-       38.95355
-      ]
-     ]
-    },
-    {
-     "n": "INTERNATIONAL CT NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06771,
-       38.94306
-      ],
-      [
-       -77.06771,
-       38.94406
-      ],
-      [
-       -77.0678,
-       38.94431
-      ],
-      [
-       -77.06794,
-       38.94449
-      ],
-      [
-       -77.06812,
-       38.94463
-      ],
-      [
-       -77.06863,
-       38.94479
-      ]
-     ],
-     "b": "3500-international-ct-nw"
-    },
-    {
-     "n": "EVERETT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0696,
-       38.95398
-      ],
-      [
-       -77.07181,
-       38.95398
-      ],
-      [
-       -77.07215,
-       38.95402
-      ]
-     ]
-    },
-    {
-     "n": "IDAHO AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07236,
-       38.93704
-      ],
-      [
-       -77.07211,
-       38.93734
-      ]
-     ]
-    },
-    {
-     "n": "GATES RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06164,
-       38.94969
-      ],
-      [
-       -77.06169,
-       38.9498
-      ],
-      [
-       -77.06293,
-       38.95023
-      ]
-     ],
-     "b": "3000-gates-rd-nw"
-    },
-    {
-     "n": "GRANT RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07704,
-       38.94807
-      ],
-      [
-       -77.07628,
-       38.94842
-      ],
-      [
-       -77.07559,
-       38.94886
-      ],
-      [
-       -77.07534,
-       38.9497
-      ]
-     ]
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07362,
-       38.95228
-      ],
-      [
-       -77.07226,
-       38.95389
-      ]
-     ]
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07273,
-       38.9547
-      ],
-      [
-       -77.07322,
-       38.9547
-      ]
-     ]
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06766,
-       38.9547
-      ],
-      [
-       -77.06923,
-       38.9547
-      ]
-     ]
-    },
-    {
-     "n": "BROAD BRANCH TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06679,
-       38.95609
-      ],
-      [
-       -77.0676,
-       38.95651
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05671,
-       38.9479
-      ],
-      [
-       -77.05698,
-       38.94885
-      ]
-     ],
-     "b": "4500-linnean-ave-nw"
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05413,
-       38.94221
-      ],
-      [
-       -77.05409,
-       38.94235
-      ],
-      [
-       -77.05409,
-       38.94268
-      ],
-      [
-       -77.05447,
-       38.9437
-      ],
-      [
-       -77.0547,
-       38.94399
-      ],
-      [
-       -77.05533,
-       38.94447
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.9479
-      ],
-      [
-       -77.06985,
-       38.9488
-      ]
-     ],
-     "b": "4500-36th-st-nw"
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94629
-      ],
-      [
-       -77.06985,
-       38.94709
-      ]
-     ],
-     "b": "4400-36th-st-nw"
-    },
-    {
-     "n": "CHEVY CHASE PKWY NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07322,
-       38.9547
-      ],
-      [
-       -77.07295,
-       38.95507
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07578,
-       38.93703
-      ],
-      [
-       -77.07591,
-       38.93717
-      ],
-      [
-       -77.076,
-       38.93739
-      ]
-     ]
-    },
-    {
-     "n": "31ST ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06293,
-       38.94969
-      ],
-      [
-       -77.06293,
-       38.95023
-      ]
-     ],
-     "b": "4600-31st-st-nw"
-    },
-    {
-     "n": "37TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07236,
-       38.93704
-      ],
-      [
-       -77.07242,
-       38.93713
-      ],
-      [
-       -77.07242,
-       38.93734
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.05851,
-       38.93557
-      ],
-      [
-       -77.05925,
-       38.93683
-      ]
-     ]
-    },
-    {
-     "n": "ALTON PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.9471
-      ],
-      [
-       -77.07703,
-       38.9471
-      ]
-     ]
-    },
-    {
-     "n": "GRANT RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07534,
-       38.9497
-      ],
-      [
-       -77.07525,
-       38.95011
-      ]
-     ]
-    },
-    {
-     "n": "APPLETON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.9488
-      ],
-      [
-       -77.07236,
-       38.9488
-      ],
-      [
-       -77.07248,
-       38.94876
-      ]
-     ],
-     "b": "3600-appleton-st-nw"
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06923,
-       38.9547
-      ],
-      [
-       -77.06922,
-       38.95484
-      ],
-      [
-       -77.06898,
-       38.95551
-      ]
-     ]
-    },
-    {
-     "n": "CHESTERFIELD PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05634,
-       38.95282
-      ],
-      [
-       -77.05639,
-       38.95219
-      ],
-      [
-       -77.05659,
-       38.95178
-      ],
-      [
-       -77.0568,
-       38.95158
-      ],
-      [
-       -77.05799,
-       38.95078
+       38.94398
       ]
      ]
     },
@@ -7559,92 +6960,51 @@
      "b": "4400-35th-st-nw"
     },
     {
-     "n": "IDAHO AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07143,
-       38.93816
-      ],
-      [
-       -77.07065,
-       38.93908
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06982,
-       38.94404
-      ],
-      [
-       -77.06985,
-       38.94479
-      ]
-     ],
-     "b": "4200-36th-st-nw"
-    },
-    {
-     "n": "LENORE LN NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05541,
-       38.94459
-      ],
-      [
-       -77.05506,
-       38.94476
-      ],
-      [
-       -77.05482,
-       38.94494
-      ],
-      [
-       -77.05476,
-       38.9451
-      ],
-      [
-       -77.05481,
-       38.9453
-      ],
-      [
-       -77.05499,
-       38.94559
-      ],
-      [
-       -77.0552,
-       38.94571
-      ],
-      [
-       -77.05554,
-       38.94572
-      ],
-      [
-       -77.05599,
-       38.94561
-      ]
-     ]
-    },
-    {
      "n": "32ND ST NW",
      "k": "minor",
      "p": [
       [
        -77.06517,
-       38.95331
+       38.95127
       ],
       [
        -77.06517,
-       38.95427
+       38.95186
+      ]
+     ],
+     "b": "4700-32nd-st-nw"
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05765,
+       38.95044
+      ],
+      [
+       -77.05799,
+       38.95078
+      ]
+     ],
+     "b": "4600-linnean-ave-nw"
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07459,
+       38.95703
+      ],
+      [
+       -77.0746,
+       38.95769
       ]
      ]
     },
     {
-     "n": "33RD ST NW",
+     "n": "BROAD BRANCH TER NW",
      "k": "minor",
      "p": [
       [
@@ -7652,16 +7012,75 @@
        38.95574
       ],
       [
-       -77.06575,
-       38.95619
+       -77.06679,
+       38.95609
+      ]
+     ]
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06445,
+       38.9479
       ],
       [
-       -77.0651,
-       38.95674
+       -77.06568,
+       38.9479
+      ]
+     ],
+     "b": "3200-albemarle-st-nw"
+    },
+    {
+     "n": "BROAD BRANCH TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06679,
+       38.95609
       ],
       [
-       -77.06492,
-       38.957
+       -77.0676,
+       38.95651
+      ]
+     ]
+    },
+    {
+     "n": "CHEVY CHASE PKWY NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07295,
+       38.95507
+      ],
+      [
+       -77.07128,
+       38.95703
+      ]
+     ]
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07171,
+       38.95073
+      ],
+      [
+       -77.0746,
+       38.95074
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06566,
+       38.95743
       ],
       [
        -77.0648,
@@ -7670,263 +7089,30 @@
      ]
     },
     {
-     "n": "30TH ST NW",
+     "n": "DAVENPORT ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06098,
-       38.95331
-      ],
-      [
-       -77.06099,
-       38.95464
-      ]
-     ]
-    },
-    {
-     "n": "ELLICOTT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06253,
-       38.95331
-      ],
-      [
-       -77.06517,
-       38.95331
-      ]
-     ],
-     "b": "3000-ellicott-st-nw"
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05298,
-       38.95037
-      ],
-      [
-       -77.0536,
-       38.95048
-      ],
-      [
-       -77.05406,
-       38.95044
-      ],
-      [
-       -77.05431,
-       38.95036
-      ],
-      [
-       -77.05531,
-       38.94982
-      ],
-      [
-       -77.0557,
-       38.94972
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06773,
-       38.95142
-      ],
-      [
-       -77.06812,
+       -77.06985,
        38.9521
+      ],
+      [
+       -77.07152,
+       38.95211
       ]
      ]
     },
     {
-     "n": "GRANT RD NW",
+     "n": "33RD PL NW",
      "k": "minor",
      "p": [
       [
-       -77.05285,
-       38.95776
+       -77.06543,
+       38.93816
       ],
       [
-       -77.05404,
-       38.95772
-      ],
-      [
-       -77.05433,
-       38.95757
-      ],
-      [
-       -77.05508,
-       38.95695
-      ],
-      [
-       -77.05524,
-       38.95663
-      ],
-      [
-       -77.0556,
-       38.95614
-      ],
-      [
-       -77.0562,
-       38.95444
-      ],
-      [
-       -77.05621,
-       38.95395
-      ],
-      [
-       -77.0563,
-       38.95375
-      ]
-     ]
-    },
-    {
-     "n": "29TH PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06053,
-       38.95072
-      ],
-      [
-       -77.06045,
-       38.95097
-      ],
-      [
-       -77.06014,
-       38.95135
-      ],
-      [
-       -77.05997,
-       38.9518
-      ],
-      [
-       -77.05989,
-       38.95189
-      ]
-     ],
-     "b": "4600-29th-pl-nw"
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07111,
-       38.95723
-      ],
-      [
-       -77.07141,
-       38.95775
-      ]
-     ]
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07534,
-       38.9497
-      ],
-      [
-       -77.07568,
-       38.9497
-      ],
-      [
-       -77.0758,
-       38.94974
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06622,
-       38.94883
-      ],
-      [
-       -77.06672,
-       38.94969
-      ]
-     ],
-     "b": "4500-connecticut-ave-nw"
-    },
-    {
-     "n": "APPLETON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07248,
-       38.94876
-      ],
-      [
-       -77.0746,
-       38.94873
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05698,
-       38.94885
-      ],
-      [
-       -77.05722,
-       38.94968
-      ]
-     ],
-     "b": "4500-linnean-ave-nw"
-    },
-    {
-     "n": "37TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.94317
-      ],
-      [
-       -77.07241,
-       38.94398
-      ]
-     ],
-     "b": "4200-37th-st-nw"
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07432,
-       38.95148
-      ],
-      [
-       -77.07373,
-       38.95216
-      ]
-     ]
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06963,
-       38.9547
-      ],
-      [
-       -77.07156,
-       38.9547
+       -77.06543,
+       38.93861
       ]
      ]
     },
@@ -7945,161 +7131,80 @@
      ]
     },
     {
-     "n": "ALTON PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06691,
-       38.94709
-      ],
-      [
-       -77.06985,
-       38.94709
-      ]
-     ],
-     "b": "3500-alton-pl-nw"
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07156,
-       38.9547
-      ],
-      [
-       -77.07273,
-       38.9547
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06253,
-       38.95331
-      ],
-      [
-       -77.06287,
-       38.9535
-      ],
-      [
-       -77.06312,
-       38.9537
-      ],
-      [
-       -77.06333,
-       38.95395
-      ],
-      [
-       -77.06349,
-       38.95428
-      ]
-     ]
-    },
-    {
-     "n": "32ND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06517,
-       38.95127
-      ],
-      [
-       -77.06517,
-       38.95186
-      ]
-     ],
-     "b": "4700-32nd-st-nw"
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94317
-      ],
-      [
-       -77.07461,
-       38.94398
-      ]
-     ]
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07322,
-       38.9547
-      ],
-      [
-       -77.0746,
-       38.9547
-      ]
-     ]
-    },
-    {
-     "n": "CHEVY CHASE PKWY NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07111,
-       38.95723
-      ],
-      [
-       -77.0704,
-       38.95806
-      ],
-      [
-       -77.07019,
-       38.95839
-      ]
-     ]
-    },
-    {
-     "n": "DAVENPORT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05989,
-       38.95189
-      ],
-      [
-       -77.06163,
-       38.95186
-      ]
-     ],
-     "b": "2900-davenport-st-nw"
-    },
-    {
-     "n": "CUMBERLAND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07153,
-       38.95142
-      ],
-      [
-       -77.07371,
-       38.95142
-      ]
-     ]
-    },
-    {
      "n": "NEBRASKA AVE NW",
      "k": "major",
      "p": [
       [
-       -77.07495,
-       38.95074
+       -77.07373,
+       38.95216
       ],
       [
-       -77.07466,
-       38.95108
+       -77.07362,
+       38.95228
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06883,
+       38.95332
+      ],
+      [
+       -77.06924,
+       38.95402
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05874,
+       38.95486
+      ],
+      [
+       -77.05888,
+       38.95475
+      ],
+      [
+       -77.0593,
+       38.95465
+      ],
+      [
+       -77.06099,
+       38.95464
+      ]
+     ]
+    },
+    {
+     "n": "IDAHO AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07298,
+       38.93629
+      ],
+      [
+       -77.07236,
+       38.93704
+      ]
+     ]
+    },
+    {
+     "n": "GRANT RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07534,
+       38.9497
+      ],
+      [
+       -77.07525,
+       38.95011
       ]
      ]
     },
@@ -8162,189 +7267,74 @@
      ]
     },
     {
-     "n": "FESSENDEN ST NW",
+     "n": "ELLICOTT TER NW",
      "k": "minor",
      "p": [
       [
-       -77.06923,
-       38.9547
+       -77.05905,
+       38.95274
       ],
       [
-       -77.06963,
-       38.9547
+       -77.05925,
+       38.95267
+      ],
+      [
+       -77.05954,
+       38.95266
+      ],
+      [
+       -77.05999,
+       38.95286
+      ],
+      [
+       -77.06009,
+       38.95301
+      ],
+      [
+       -77.06013,
+       38.95338
       ]
      ]
-    },
-    {
-     "n": "HOWARD ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07434,
-       38.95235
-      ],
-      [
-       -77.0739,
-       38.95353
-      ]
-     ]
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.055,
-       38.95102
-      ],
-      [
-       -77.0558,
-       38.95061
-      ],
-      [
-       -77.0561,
-       38.95051
-      ],
-      [
-       -77.05765,
-       38.95044
-      ]
-     ]
-    },
-    {
-     "n": "INTERNATIONAL DR NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06489,
-       38.94317
-      ],
-      [
-       -77.0649,
-       38.94241
-      ]
-     ],
-     "b": "3400-international-dr-nw"
     },
     {
      "n": "LINNEAN AVE NW",
      "k": "minor",
      "p": [
       [
-       -77.05541,
-       38.94459
+       -77.05989,
+       38.95189
       ],
       [
-       -77.05599,
-       38.94561
+       -77.06161,
+       38.95282
       ]
      ]
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07258,
-       38.94791
-      ],
-      [
-       -77.07461,
-       38.94791
-      ]
-     ]
-    },
-    {
-     "n": "INTERNATIONAL PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06637,
-       38.94157
-      ],
-      [
-       -77.06637,
-       38.94226
-      ],
-      [
-       -77.06626,
-       38.94239
-      ],
-      [
-       -77.0649,
-       38.94241
-      ]
-     ],
-     "b": "3500-international-pl-nw"
     },
     {
      "n": "37TH ST NW",
      "k": "minor",
      "p": [
       [
-       -77.07241,
-       38.94222
-      ],
-      [
        -77.07242,
-       38.94317
-      ]
-     ],
-     "b": "4100-37th-st-nw"
-    },
-    {
-     "n": "35TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06864,
-       38.93816
-      ],
-      [
-       -77.06864,
-       38.93909
-      ]
-     ]
-    },
-    {
-     "n": "CHEVY CHASE PKWY NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07295,
-       38.95507
-      ],
-      [
-       -77.07128,
-       38.95703
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06786,
-       38.9562
-      ],
-      [
-       -77.0676,
-       38.95651
-      ]
-     ]
-    },
-    {
-     "n": "34TH ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06639,
        38.93734
       ],
       [
-       -77.06639,
+       -77.07242,
        38.93816
+      ]
+     ]
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0557,
+       38.94972
+      ],
+      [
+       -77.05722,
+       38.94968
       ]
      ]
     },
@@ -8363,165 +7353,6 @@
      ]
     },
     {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06292,
-       38.94316
-      ],
-      [
-       -77.06356,
-       38.94426
-      ]
-     ],
-     "b": "4200-connecticut-ave-nw"
-    },
-    {
-     "n": "31ST ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06296,
-       38.94891
-      ],
-      [
-       -77.06293,
-       38.94897
-      ],
-      [
-       -77.06293,
-       38.94969
-      ]
-     ],
-     "b": "4500-31st-st-nw"
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06161,
-       38.95282
-      ],
-      [
-       -77.06253,
-       38.95331
-      ]
-     ],
-     "b": "4800-linnean-ave-nw"
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06164,
-       38.9479
-      ],
-      [
-       -77.06445,
-       38.9479
-      ]
-     ],
-     "b": "3000-albemarle-st-nw"
-    },
-    {
-     "n": "HARRISON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07459,
-       38.95703
-      ],
-      [
-       -77.07714,
-       38.95703
-      ]
-     ]
-    },
-    {
-     "n": "30TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06163,
-       38.95169
-      ],
-      [
-       -77.06163,
-       38.95186
-      ]
-     ],
-     "b": "4700-30th-st-nw"
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06566,
-       38.95462
-      ],
-      [
-       -77.06611,
-       38.95471
-      ],
-      [
-       -77.06766,
-       38.9547
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05722,
-       38.94968
-      ],
-      [
-       -77.05742,
-       38.95009
-      ],
-      [
-       -77.05765,
-       38.95044
-      ]
-     ],
-     "b": "4600-linnean-ave-nw"
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.9547
-      ],
-      [
-       -77.07715,
-       38.95471
-      ]
-     ]
-    },
-    {
-     "n": "37TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.94479
-      ],
-      [
-       -77.07241,
-       38.94554
-      ]
-     ],
-     "b": "4300-37th-st-nw"
-    },
-    {
      "n": "BRANDYWINE ST NW",
      "k": "minor",
      "p": [
@@ -8537,267 +7368,16 @@
      "b": "3200-brandywine-st-nw"
     },
     {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05281,
-       38.94882
-      ],
-      [
-       -77.05416,
-       38.94835
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05765,
-       38.95044
-      ],
-      [
-       -77.05799,
-       38.95078
-      ]
-     ],
-     "b": "4600-linnean-ave-nw"
-    },
-    {
-     "n": "AUDUBON TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05913,
-       38.94644
-      ],
-      [
-       -77.06154,
-       38.9466
-      ],
-      [
-       -77.06192,
-       38.9467
-      ]
-     ]
-    },
-    {
-     "n": "IDAHO AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07298,
-       38.93629
-      ],
-      [
-       -77.07236,
-       38.93704
-      ]
-     ]
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06293,
-       38.94969
-      ],
-      [
-       -77.06422,
-       38.94969
-      ]
-     ],
-     "b": "3100-brandywine-st-nw"
-    },
-    {
-     "n": "28TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05416,
-       38.94835
-      ],
-      [
-       -77.05457,
-       38.94902
-      ],
-      [
-       -77.05478,
-       38.94915
-      ],
-      [
-       -77.05546,
-       38.9494
-      ],
-      [
-       -77.05561,
-       38.94954
-      ],
-      [
-       -77.0557,
-       38.94972
-      ]
-     ]
-    },
-    {
-     "n": "37TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07241,
-       38.94398
-      ],
-      [
-       -77.07242,
-       38.94479
-      ]
-     ],
-     "b": "4200-37th-st-nw"
-    },
-    {
-     "n": "28TH PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0577,
-       38.94097
-      ],
-      [
-       -77.05769,
-       38.9416
-      ]
-     ]
-    },
-    {
-     "n": "BROAD BRANCH RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05033,
-       38.94473
-      ],
-      [
-       -77.05095,
-       38.94529
-      ],
-      [
-       -77.05144,
-       38.94598
-      ],
-      [
-       -77.05164,
-       38.94645
-      ],
-      [
-       -77.05168,
-       38.94686
-      ],
-      [
-       -77.05145,
-       38.94806
-      ],
-      [
-       -77.05152,
-       38.94849
-      ],
-      [
-       -77.05166,
-       38.94887
-      ],
-      [
-       -77.05197,
-       38.94934
-      ],
-      [
-       -77.05252,
-       38.9498
-      ],
-      [
-       -77.05298,
-       38.95037
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07468,
-       38.93544
-      ],
-      [
-       -77.07443,
-       38.93573
-      ],
-      [
-       -77.07437,
-       38.93597
-      ],
-      [
-       -77.07441,
-       38.93614
-      ],
-      [
-       -77.07472,
-       38.93678
-      ]
-     ]
-    },
-    {
-     "n": "ELLICOTT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06883,
-       38.95332
-      ],
-      [
-       -77.06984,
-       38.95331
-      ]
-     ]
-    },
-    {
-     "n": "ELLICOTT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05848,
-       38.95355
-      ],
-      [
-       -77.0588,
-       38.95367
-      ],
-      [
-       -77.05925,
-       38.95367
-      ],
-      [
-       -77.05974,
-       38.95356
-      ],
-      [
-       -77.06013,
-       38.95338
-      ]
-     ]
-    },
-    {
-     "n": "34TH ST NW",
+     "n": "CONNECTICUT AVE NW",
      "k": "major",
      "p": [
       [
-       -77.06639,
-       38.9363
+       -77.06733,
+       38.95073
       ],
       [
-       -77.06639,
-       38.93711
+       -77.06773,
+       38.95142
       ]
      ]
     },
@@ -8806,43 +7386,33 @@
      "k": "major",
      "p": [
       [
-       -77.05925,
-       38.93683
+       -77.06501,
+       38.94674
       ],
       [
-       -77.06006,
-       38.93823
-      ]
-     ]
-    },
-    {
-     "n": "IDAHO AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07211,
-       38.93734
-      ],
-      [
-       -77.07143,
-       38.93816
-      ]
-     ]
-    },
-    {
-     "n": "35TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06691,
-       38.94709
-      ],
-      [
-       -77.06691,
+       -77.06568,
        38.9479
       ]
+     ]
+    },
+    {
+     "n": "APPLETON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.9488
+      ],
+      [
+       -77.07236,
+       38.9488
+      ],
+      [
+       -77.07248,
+       38.94876
+      ]
      ],
-     "b": "4400-35th-st-nw"
+     "b": "3600-appleton-st-nw"
     },
     {
      "n": "EVERETT ST NW",
@@ -8859,980 +7429,58 @@
      ]
     },
     {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06226,
-       38.94202
-      ],
-      [
-       -77.06292,
-       38.94316
-      ]
-     ],
-     "b": "4000-connecticut-ave-nw"
-    },
-    {
-     "n": "AUDUBON TER NW",
+     "n": "CHEVY CHASE PKWY NW",
      "k": "minor",
      "p": [
       [
-       -77.05704,
-       38.9462
+       -77.07128,
+       38.95703
       ],
       [
-       -77.05776,
-       38.94618
-      ],
-      [
-       -77.05913,
-       38.94644
+       -77.07111,
+       38.95723
       ]
      ]
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07226,
-       38.95389
-      ],
-      [
-       -77.07215,
-       38.95402
-      ]
-     ]
-    },
-    {
-     "n": "GRAMERCY ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.95627
-      ],
-      [
-       -77.07715,
-       38.95627
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05799,
-       38.95078
-      ],
-      [
-       -77.05848,
-       38.95113
-      ],
-      [
-       -77.05989,
-       38.95189
-      ]
-     ],
-     "b": "4700-linnean-ave-nw"
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06074,
-       38.9394
-      ],
-      [
-       -77.06166,
-       38.94098
-      ]
-     ]
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06445,
-       38.9479
-      ],
-      [
-       -77.06568,
-       38.9479
-      ]
-     ],
-     "b": "3200-albemarle-st-nw"
-    },
-    {
-     "n": "32ND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06445,
-       38.9479
-      ],
-      [
-       -77.06445,
-       38.94849
-      ],
-      [
-       -77.06434,
-       38.9489
-      ]
-     ],
-     "b": "4500-32nd-st-nw"
-    },
-    {
-     "n": "ALTON PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07235,
-       38.9471
-      ],
-      [
-       -77.07461,
-       38.9471
-      ]
-     ]
-    },
-    {
-     "n": "APPLETON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06296,
-       38.94891
-      ],
-      [
-       -77.06434,
-       38.9489
-      ]
-     ],
-     "b": "3100-appleton-st-nw"
-    },
-    {
-     "n": "CUMBERLAND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07371,
-       38.95142
-      ],
-      [
-       -77.0742,
-       38.95143
-      ],
-      [
-       -77.07432,
-       38.95148
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.95074
-      ],
-      [
-       -77.06985,
-       38.95142
-      ]
-     ]
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05799,
-       38.95078
-      ],
-      [
-       -77.05811,
-       38.95074
-      ],
-      [
-       -77.05936,
-       38.95072
-      ],
-      [
-       -77.05951,
-       38.95067
-      ]
-     ],
-     "b": "2900-chesapeake-st-nw"
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94969
-      ],
-      [
-       -77.06985,
-       38.95074
-      ]
-     ],
-     "b": "4600-36th-st-nw"
-    },
-    {
-     "n": "30TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06164,
-       38.94969
-      ],
-      [
-       -77.06163,
-       38.95169
-      ]
-     ],
-     "b": "4600-30th-st-nw"
-    },
-    {
-     "n": "29TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05913,
-       38.94644
-      ],
-      [
-       -77.0591,
-       38.94661
-      ],
-      [
-       -77.059,
-       38.94671
-      ],
-      [
-       -77.05835,
-       38.9468
-      ],
-      [
-       -77.05801,
-       38.94702
-      ],
-      [
-       -77.05791,
-       38.94727
-      ],
-      [
-       -77.05791,
-       38.9479
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06356,
-       38.94426
-      ],
-      [
-       -77.06428,
-       38.94549
-      ]
-     ],
-     "b": "4200-connecticut-ave-nw"
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94969
-      ],
-      [
-       -77.07534,
-       38.9497
-      ]
-     ]
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.95074
-      ],
-      [
-       -77.07495,
-       38.95074
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06349,
-       38.95428
-      ],
-      [
-       -77.06355,
-       38.95466
-      ],
-      [
-       -77.06346,
-       38.95554
-      ]
-     ]
-    },
-    {
-     "n": "BROAD BRANCH TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06566,
-       38.95462
-      ],
-      [
-       -77.06561,
-       38.95471
-      ],
-      [
-       -77.06562,
-       38.95479
-      ],
-      [
-       -77.06602,
-       38.95556
-      ],
-      [
-       -77.06618,
-       38.95574
-      ]
-     ]
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05416,
-       38.94835
-      ],
-      [
-       -77.0554,
-       38.94802
-      ],
-      [
-       -77.05671,
-       38.9479
-      ]
-     ]
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07466,
-       38.95108
-      ],
-      [
-       -77.07432,
-       38.95148
-      ]
-     ]
-    },
-    {
-     "n": "32ND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06434,
-       38.9489
-      ],
-      [
-       -77.06425,
-       38.94927
-      ],
-      [
-       -77.06422,
-       38.94969
-      ]
-     ],
-     "b": "4500-32nd-st-nw"
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94969
-      ],
-      [
-       -77.0746,
-       38.95074
-      ]
-     ]
-    },
-    {
-     "n": "FORT DR NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07434,
-       38.95235
-      ],
-      [
-       -77.07376,
-       38.95234
-      ],
-      [
-       -77.07362,
-       38.95228
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06166,
-       38.94098
-      ],
-      [
-       -77.06226,
-       38.94202
-      ]
-     ],
-     "b": "4000-connecticut-ave-nw"
-    },
-    {
-     "n": "INTERNATIONAL DR NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06637,
-       38.94157
-      ],
-      [
-       -77.06708,
-       38.94161
-      ],
-      [
-       -77.06735,
-       38.94171
-      ],
-      [
-       -77.06758,
-       38.94189
-      ],
-      [
-       -77.06769,
-       38.94205
-      ],
-      [
-       -77.06773,
-       38.94223
-      ],
-      [
-       -77.06771,
-       38.94306
-      ]
-     ],
-     "b": "3500-international-dr-nw"
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.9479
-      ],
-      [
-       -77.07258,
-       38.94791
-      ]
-     ],
-     "b": "3600-albemarle-st-nw"
-    },
-    {
-     "n": "34TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06728,
-       38.95549
-      ],
-      [
-       -77.06679,
-       38.95609
-      ]
-     ]
-    },
-    {
-     "n": "DAVENPORT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06163,
-       38.95186
-      ],
-      [
-       -77.06517,
-       38.95186
-      ]
-     ],
-     "b": "3000-davenport-st-nw"
-    },
-    {
-     "n": "37TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07241,
-       38.94554
-      ],
-      [
-       -77.07242,
-       38.94629
-      ]
-     ]
-    },
-    {
-     "n": "32ND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06517,
-       38.95186
-      ],
-      [
-       -77.06517,
-       38.95331
-      ]
-     ],
-     "b": "4800-32nd-st-nw"
-    },
-    {
-     "n": "HARRISON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06279,
-       38.95697
-      ],
-      [
-       -77.06342,
-       38.95701
-      ],
-      [
-       -77.06377,
-       38.95687
-      ]
-     ]
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06431,
-       38.95072
-      ],
-      [
-       -77.06517,
-       38.95073
-      ]
-     ],
-     "b": "3000-chesapeake-st-nw"
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.9555
-      ],
-      [
-       -77.0746,
-       38.95627
-      ]
-     ]
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06733,
-       38.95073
-      ],
-      [
-       -77.06985,
-       38.95074
-      ]
-     ],
-     "b": "3500-chesapeake-st-nw"
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.95074
-      ],
-      [
-       -77.07461,
-       38.951
-      ],
-      [
-       -77.07466,
-       38.95108
-      ]
-     ]
-    },
-    {
-     "n": "37TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.93816
-      ],
-      [
-       -77.07242,
-       38.94123
-      ]
-     ]
-    },
-    {
-     "n": "BROAD BRANCH RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05807,
-       38.95672
-      ],
-      [
-       -77.05817,
-       38.95689
-      ],
-      [
-       -77.05876,
-       38.95735
-      ],
-      [
-       -77.0593,
-       38.95757
-      ],
-      [
-       -77.0606,
-       38.95781
-      ],
-      [
-       -77.06337,
-       38.95803
-      ],
-      [
-       -77.06513,
-       38.95849
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0676,
-       38.95651
-      ],
-      [
-       -77.067,
-       38.95721
-      ],
-      [
-       -77.06674,
-       38.9574
-      ],
-      [
-       -77.06635,
-       38.95751
-      ],
-      [
-       -77.06566,
-       38.95743
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94479
-      ],
-      [
-       -77.07461,
-       38.94554
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.9488
-      ],
-      [
-       -77.06985,
-       38.94969
-      ]
-     ],
-     "b": "4500-36th-st-nw"
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94222
-      ],
-      [
-       -77.07461,
-       38.94317
-      ]
-     ]
-    },
-    {
-     "n": "ALLENDALE PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05571,
-       38.94856
-      ],
-      [
-       -77.05636,
-       38.94884
-      ],
-      [
-       -77.05698,
-       38.94885
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0648,
-       38.9573
-      ],
-      [
-       -77.06437,
-       38.95753
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94479
-      ],
-      [
-       -77.06985,
-       38.94629
-      ]
-     ],
-     "b": "4300-36th-st-nw"
-    },
-    {
-     "n": "35TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06863,
-       38.9363
-      ],
-      [
-       -77.06864,
-       38.93734
-      ]
-     ]
-    },
-    {
-     "n": "27TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05807,
-       38.95672
-      ],
-      [
-       -77.05753,
-       38.95674
-      ],
-      [
-       -77.05732,
-       38.95683
-      ],
-      [
-       -77.0572,
-       38.95701
-      ],
-      [
-       -77.05688,
-       38.95786
-      ],
-      [
-       -77.05672,
-       38.95804
-      ],
-      [
-       -77.05634,
-       38.95829
-      ],
-      [
-       -77.05606,
-       38.95868
-      ],
-      [
-       -77.05601,
-       38.95891
-      ],
-      [
-       -77.0562,
-       38.96001
-      ],
-      [
-       -77.0562,
-       38.96102
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.076,
-       38.93739
-      ],
-      [
-       -77.07607,
-       38.93777
-      ],
-      [
-       -77.07604,
-       38.93818
-      ],
-      [
-       -77.07597,
-       38.93848
-      ],
-      [
-       -77.07564,
-       38.9392
-      ],
-      [
-       -77.07564,
-       38.93935
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06898,
-       38.95551
-      ],
-      [
-       -77.06888,
-       38.95574
-      ],
-      [
-       -77.06811,
-       38.95694
-      ],
-      [
-       -77.06779,
-       38.95732
-      ],
-      [
-       -77.06726,
-       38.95778
-      ],
-      [
-       -77.06604,
-       38.95863
-      ]
-     ]
-    },
-    {
-     "n": "INTERNATIONAL DR NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0649,
-       38.94241
-      ],
-      [
-       -77.0649,
-       38.9417
-      ],
-      [
-       -77.06499,
-       38.94161
-      ],
-      [
-       -77.06512,
-       38.94157
-      ],
-      [
-       -77.06637,
-       38.94157
-      ]
-     ],
-     "b": "3400-international-dr-nw"
     },
     {
      "n": "FESSENDEN ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06349,
-       38.95428
+       -77.07273,
+       38.9547
       ],
       [
-       -77.06517,
-       38.95427
+       -77.07322,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.05851,
+       38.93557
+      ],
+      [
+       -77.05925,
+       38.93683
+      ]
+     ]
+    },
+    {
+     "n": "CUMBERLAND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06773,
+       38.95142
+      ],
+      [
+       -77.06985,
+       38.95142
       ]
      ]
     },
@@ -9841,128 +7489,15 @@
      "k": "minor",
      "p": [
       [
-       -77.05671,
+       -77.06568,
        38.9479
       ],
       [
-       -77.05791,
+       -77.06691,
        38.9479
       ]
      ],
-     "b": "2800-albemarle-st-nw"
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.95074
-      ],
-      [
-       -77.07171,
-       38.95073
-      ]
-     ]
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07707,
-       38.94826
-      ],
-      [
-       -77.0758,
-       38.94974
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06377,
-       38.95687
-      ],
-      [
-       -77.06437,
-       38.95753
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07459,
-       38.95703
-      ],
-      [
-       -77.0746,
-       38.95769
-      ]
-     ]
-    },
-    {
-     "n": "ELLICOTT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06517,
-       38.95331
-      ],
-      [
-       -77.06883,
-       38.95332
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.9547
-      ],
-      [
-       -77.0746,
-       38.9555
-      ]
-     ]
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06164,
-       38.94969
-      ],
-      [
-       -77.06293,
-       38.94969
-      ]
-     ],
-     "b": "3000-brandywine-st-nw"
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94554
-      ],
-      [
-       -77.07461,
-       38.94629
-      ]
-     ]
+     "b": "3400-albemarle-st-nw"
     },
     {
      "n": "APPLETON ST NW",
@@ -9984,246 +7519,81 @@
      "b": "3500-appleton-st-nw"
     },
     {
-     "n": "GARRISON ST NW",
+     "n": "37TH ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06099,
-       38.95464
+       -77.07242,
+       38.94123
       ],
       [
-       -77.06106,
-       38.95487
-      ],
-      [
-       -77.06129,
-       38.95503
-      ],
-      [
-       -77.06152,
-       38.95508
-      ],
-      [
-       -77.06212,
-       38.95507
+       -77.07241,
+       38.94222
       ]
      ]
     },
     {
-     "n": "30TH PL NW",
+     "n": "APPLETON ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06212,
-       38.95331
+       -77.06296,
+       38.94891
       ],
       [
-       -77.06212,
-       38.95507
-      ]
-     ]
-    },
-    {
-     "n": "32ND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06517,
-       38.95073
-      ],
-      [
-       -77.06517,
-       38.95127
-      ]
-     ]
-    },
-    {
-     "n": "INTERNATIONAL CT NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06875,
-       38.9438
-      ],
-      [
-       -77.0688,
-       38.94425
-      ],
-      [
-       -77.06863,
-       38.94479
+       -77.06434,
+       38.9489
       ]
      ],
-     "b": "3500-international-ct-nw"
+     "b": "3100-appleton-st-nw"
     },
     {
-     "n": "INTERNATIONAL CT NW",
+     "n": "FORT DR NW",
      "k": "minor",
      "p": [
       [
-       -77.06863,
-       38.94479
+       -77.07434,
+       38.95235
       ],
       [
-       -77.06858,
-       38.94497
+       -77.07376,
+       38.95234
       ],
       [
-       -77.06859,
-       38.94535
-      ]
-     ],
-     "b": "3500-international-ct-nw"
-    },
-    {
-     "n": "FESSENDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05874,
-       38.95486
-      ],
-      [
-       -77.05888,
-       38.95475
-      ],
-      [
-       -77.0593,
-       38.95465
-      ],
-      [
-       -77.06099,
-       38.95464
+       -77.07362,
+       38.95228
       ]
      ]
     },
     {
-     "n": "29TH ST NW",
+     "n": "DAVENPORT ST NW",
      "k": "minor",
      "p": [
       [
-       -77.05791,
-       38.9479
+       -77.05989,
+       38.95189
       ],
       [
-       -77.05841,
-       38.94968
+       -77.06163,
+       38.95186
       ]
      ],
-     "b": "4500-29th-st-nw"
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0696,
-       38.95398
-      ],
-      [
-       -77.06943,
-       38.95434
-      ]
-     ]
+     "b": "2900-davenport-st-nw"
     },
     {
      "n": "BRANDYWINE ST NW",
      "k": "minor",
      "p": [
       [
-       -77.0557,
-       38.94972
+       -77.06293,
+       38.94969
       ],
       [
-       -77.05722,
-       38.94968
-      ]
-     ]
-    },
-    {
-     "n": "CUMBERLAND ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.95142
-      ],
-      [
-       -77.07153,
-       38.95142
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.94873
-      ],
-      [
-       -77.07461,
+       -77.06422,
        38.94969
       ]
-     ]
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06568,
-       38.9479
-      ],
-      [
-       -77.06691,
-       38.9479
-      ]
      ],
-     "b": "3400-albemarle-st-nw"
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06812,
-       38.9521
-      ],
-      [
-       -77.06883,
-       38.95332
-      ]
-     ]
-    },
-    {
-     "n": "LINNEAN TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06566,
-       38.95743
-      ],
-      [
-       -77.0648,
-       38.9573
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06924,
-       38.95402
-      ],
-      [
-       -77.06943,
-       38.95434
-      ]
-     ]
+     "b": "3100-brandywine-st-nw"
     },
     {
      "n": "DAVENPORT ST NW",
@@ -10264,87 +7634,39 @@
      ]
     },
     {
-     "n": "LINNEAN AVE NW",
+     "n": "36TH ST NW",
      "k": "minor",
      "p": [
       [
-       -77.05646,
-       38.94696
+       -77.06985,
+       38.94969
       ],
       [
-       -77.05671,
-       38.9479
+       -77.06985,
+       38.95074
       ]
-     ]
+     ],
+     "b": "4600-36th-st-nw"
     },
     {
      "n": "CHESAPEAKE ST NW",
      "k": "minor",
      "p": [
       [
-       -77.07495,
-       38.95074
+       -77.055,
+       38.95102
       ],
       [
-       -77.07852,
-       38.95074
-      ]
-     ]
-    },
-    {
-     "n": "29TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05863,
-       38.94098
+       -77.0558,
+       38.95061
       ],
       [
-       -77.05864,
-       38.94206
-      ]
-     ],
-     "b": "4000-29th-st-nw"
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06733,
-       38.95073
+       -77.0561,
+       38.95051
       ],
       [
-       -77.06773,
-       38.95142
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07041,
-       38.95604
-      ],
-      [
-       -77.07111,
-       38.95723
-      ]
-     ]
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07212,
-       38.94969
-      ],
-      [
-       -77.07461,
-       38.94969
+       -77.05765,
+       38.95044
       ]
      ]
     },
@@ -10353,12 +7675,16 @@
      "k": "minor",
      "p": [
       [
-       -77.07461,
-       38.94791
+       -77.07578,
+       38.93703
       ],
       [
-       -77.0746,
-       38.94873
+       -77.07591,
+       38.93717
+      ],
+      [
+       -77.076,
+       38.93739
       ]
      ]
     },
@@ -10368,188 +7694,54 @@
      "p": [
       [
        -77.06985,
-       38.95142
-      ],
-      [
-       -77.06985,
        38.9521
+      ],
+      [
+       -77.06984,
+       38.95331
       ]
      ]
     },
     {
-     "n": "NEBRASKA AVE NW",
+     "n": "CONNECTICUT AVE NW",
      "k": "major",
      "p": [
       [
-       -77.07373,
-       38.95216
+       -77.06428,
+       38.94549
       ],
       [
-       -77.07362,
-       38.95228
-      ]
-     ]
-    },
-    {
-     "n": "34TH ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06639,
-       38.93711
-      ],
-      [
-       -77.06639,
-       38.93734
-      ]
-     ]
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07041,
-       38.95604
-      ],
-      [
-       -77.06847,
-       38.95832
-      ]
-     ]
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.0758,
-       38.94974
-      ],
-      [
-       -77.07495,
-       38.95074
-      ]
-     ]
-    },
-    {
-     "n": "34TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06766,
-       38.9547
-      ],
-      [
-       -77.06753,
-       38.95506
-      ],
-      [
-       -77.06728,
-       38.95549
-      ]
-     ]
-    },
-    {
-     "n": "38TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94398
-      ],
-      [
-       -77.07461,
-       38.94479
-      ]
-     ]
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05841,
-       38.94968
-      ],
-      [
-       -77.06164,
-       38.94969
+       -77.06501,
+       38.94674
       ]
      ],
-     "b": "2900-brandywine-st-nw"
-    },
-    {
-     "n": "GARRISON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0746,
-       38.9555
-      ],
-      [
-       -77.07715,
-       38.95551
-      ]
-     ]
+     "b": "4300-connecticut-ave-nw"
     },
     {
      "n": "ELLICOTT ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06098,
+       -77.06517,
        38.95331
       ],
       [
-       -77.06212,
-       38.95331
+       -77.06883,
+       38.95332
       ]
      ]
     },
     {
-     "n": "36TH ST NW",
+     "n": "HOWARD ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06943,
-       38.95434
+       -77.07434,
+       38.95235
       ],
       [
-       -77.06931,
-       38.95445
-      ],
-      [
-       -77.06923,
-       38.9547
-      ]
-     ]
-    },
-    {
-     "n": "34TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06679,
-       38.95609
-      ],
-      [
-       -77.06566,
-       38.95743
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06006,
-       38.93823
-      ],
-      [
-       -77.06074,
-       38.9394
+       -77.0739,
+       38.95353
       ]
      ]
     },
@@ -10558,150 +7750,19 @@
      "k": "minor",
      "p": [
       [
-       -77.05533,
-       38.94447
+       -77.05799,
+       38.95078
       ],
       [
-       -77.05541,
-       38.94459
-      ]
-     ]
-    },
-    {
-     "n": "37TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.94123
+       -77.05848,
+       38.95113
       ],
       [
-       -77.07241,
-       38.94222
-      ]
-     ]
-    },
-    {
-     "n": "CHEVY CHASE PKWY NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07128,
-       38.95703
-      ],
-      [
-       -77.07111,
-       38.95723
-      ]
-     ]
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07171,
-       38.95073
-      ],
-      [
-       -77.0746,
-       38.95074
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06984,
-       38.95331
-      ],
-      [
-       -77.0696,
-       38.95398
-      ]
-     ]
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94791
-      ],
-      [
-       -77.07703,
-       38.94791
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94709
-      ],
-      [
-       -77.06985,
-       38.9479
+       -77.05989,
+       38.95189
       ]
      ],
-     "b": "4400-36th-st-nw"
-    },
-    {
-     "n": "GARRISON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06212,
-       38.95507
-      ],
-      [
-       -77.06281,
-       38.95515
-      ],
-      [
-       -77.06333,
-       38.95551
-      ],
-      [
-       -77.06346,
-       38.95554
-      ]
-     ]
-    },
-    {
-     "n": "30TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06164,
-       38.9479
-      ],
-      [
-       -77.06164,
-       38.94969
-      ]
-     ],
-     "b": "4500-30th-st-nw"
-    },
-    {
-     "n": "DAVENPORT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.9521
-      ],
-      [
-       -77.07152,
-       38.95211
-      ]
-     ]
+     "b": "4700-linnean-ave-nw"
     },
     {
      "n": "35TH ST NW",
@@ -10709,140 +7770,11 @@
      "p": [
       [
        -77.06864,
-       38.93734
+       38.93816
       ],
       [
        -77.06864,
-       38.93816
-      ]
-     ]
-    },
-    {
-     "n": "ALBEMARLE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05791,
-       38.9479
-      ],
-      [
-       -77.06164,
-       38.9479
-      ]
-     ],
-     "b": "2900-albemarle-st-nw"
-    },
-    {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07156,
-       38.9547
-      ],
-      [
-       -77.07041,
-       38.95604
-      ]
-     ]
-    },
-    {
-     "n": "CHESAPEAKE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06517,
-       38.95073
-      ],
-      [
-       -77.06733,
-       38.95073
-      ]
-     ],
-     "b": "3200-chesapeake-st-nw"
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06346,
-       38.95554
-      ],
-      [
-       -77.06341,
-       38.95599
-      ],
-      [
-       -77.06343,
-       38.95627
-      ],
-      [
-       -77.06357,
-       38.9566
-      ],
-      [
-       -77.06377,
-       38.95687
-      ]
-     ]
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94969
-      ],
-      [
-       -77.07212,
-       38.94969
-      ]
-     ],
-     "b": "3600-brandywine-st-nw"
-    },
-    {
-     "n": "LINNEAN AVE NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05501,
-       38.94067
-      ],
-      [
-       -77.0548,
-       38.94089
-      ],
-      [
-       -77.05467,
-       38.94112
-      ],
-      [
-       -77.05451,
-       38.94177
-      ],
-      [
-       -77.05413,
-       38.94221
-      ]
-     ]
-    },
-    {
-     "n": "ELLICOTT ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06013,
-       38.95338
-      ],
-      [
-       -77.06042,
-       38.95332
-      ],
-      [
-       -77.06098,
-       38.95331
+       38.93909
       ]
      ]
     },
@@ -10851,44 +7783,26 @@
      "k": "major",
      "p": [
       [
-       -77.06943,
-       38.95434
+       -77.05925,
+       38.93683
       ],
       [
-       -77.06963,
-       38.9547
+       -77.06006,
+       38.93823
       ]
      ]
     },
     {
-     "n": "DAVENPORT ST NW",
+     "n": "IDAHO AVE NW",
      "k": "minor",
      "p": [
       [
-       -77.07287,
-       38.95211
+       -77.07081,
+       38.94068
       ],
       [
-       -77.07361,
-       38.95211
-      ],
-      [
-       -77.07373,
-       38.95216
-      ]
-     ]
-    },
-    {
-     "n": "36TH ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07088,
-       38.9363
-      ],
-      [
-       -77.07089,
-       38.93734
+       -77.07076,
+       38.9413
       ]
      ]
     },
@@ -10947,147 +7861,103 @@
      ]
     },
     {
-     "n": "HARRISON ST NW",
+     "n": "ALTON PL NW",
      "k": "minor",
      "p": [
       [
-       -77.07128,
-       38.95703
+       -77.07235,
+       38.9471
       ],
       [
-       -77.07459,
-       38.95703
+       -77.07461,
+       38.9471
       ]
      ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06883,
-       38.95332
-      ],
-      [
-       -77.06924,
-       38.95402
-      ]
-     ]
-    },
-    {
-     "n": "CONNECTICUT AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06672,
-       38.94969
-      ],
-      [
-       -77.06733,
-       38.95073
-      ]
-     ],
-     "b": "4600-connecticut-ave-nw"
     },
     {
      "n": "ALBEMARLE ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06691,
+       -77.05791,
        38.9479
       ],
       [
-       -77.06985,
+       -77.06164,
        38.9479
       ]
      ],
-     "b": "3500-albemarle-st-nw"
+     "b": "2900-albemarle-st-nw"
     },
     {
-     "n": "CUMBERLAND ST NW",
+     "n": "38TH ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06773,
-       38.95142
+       -77.0746,
+       38.9547
       ],
       [
-       -77.06985,
-       38.95142
+       -77.0746,
+       38.9555
       ]
      ]
     },
     {
-     "n": "ELLICOTT TER NW",
+     "n": "LINNEAN TER NW",
      "k": "minor",
      "p": [
       [
-       -77.05905,
-       38.95274
+       -77.0648,
+       38.9573
       ],
       [
-       -77.05925,
-       38.95267
-      ],
-      [
-       -77.05954,
-       38.95266
-      ],
-      [
-       -77.05999,
-       38.95286
-      ],
-      [
-       -77.06009,
-       38.95301
-      ],
-      [
-       -77.06013,
-       38.95338
+       -77.06437,
+       38.95753
       ]
      ]
     },
     {
-     "n": "BROAD BRANCH TER NW",
+     "n": "INTERNATIONAL DR NW",
      "k": "minor",
      "p": [
       [
-       -77.06618,
-       38.95574
+       -77.06489,
+       38.94317
       ],
       [
-       -77.06679,
-       38.95609
-      ]
-     ]
-    },
-    {
-     "n": "BRANDYWINE ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05722,
-       38.94968
-      ],
-      [
-       -77.05841,
-       38.94968
+       -77.0649,
+       38.94241
       ]
      ],
-     "b": "2800-brandywine-st-nw"
+     "b": "3400-international-dr-nw"
     },
     {
-     "n": "ELLICOTT ST NW",
+     "n": "30TH ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06212,
-       38.95331
+       -77.06164,
+       38.94969
       ],
       [
-       -77.06253,
-       38.95331
+       -77.06163,
+       38.95169
+      ]
+     ],
+     "b": "4600-30th-st-nw"
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0746,
+       38.94873
+      ],
+      [
+       -77.07461,
+       38.94969
       ]
      ]
     },
@@ -11096,27 +7966,44 @@
      "k": "major",
      "p": [
       [
-       -77.06428,
-       38.94549
+       -77.06963,
+       38.9547
       ],
       [
-       -77.06501,
-       38.94674
+       -77.07041,
+       38.95604
       ]
-     ],
-     "b": "4300-connecticut-ave-nw"
+     ]
     },
     {
-     "n": "33RD PL NW",
+     "n": "CUMBERLAND ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06543,
-       38.93816
+       -77.07153,
+       38.95142
       ],
       [
-       -77.06543,
-       38.93861
+       -77.07371,
+       38.95142
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06349,
+       38.95428
+      ],
+      [
+       -77.06355,
+       38.95466
+      ],
+      [
+       -77.06346,
+       38.95554
       ]
      ]
     },
@@ -11125,12 +8012,399 @@
      "k": "minor",
      "p": [
       [
-       -77.07152,
-       38.95211
+       -77.06812,
+       38.9521
       ],
+      [
+       -77.06985,
+       38.9521
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94629
+      ],
+      [
+       -77.07461,
+       38.9471
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06766,
+       38.9547
+      ],
+      [
+       -77.06923,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "35TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06691,
+       38.94709
+      ],
+      [
+       -77.06691,
+       38.9479
+      ]
+     ],
+     "b": "4400-35th-st-nw"
+    },
+    {
+     "n": "30TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06098,
+       38.95331
+      ],
+      [
+       -77.06099,
+       38.95464
+      ]
+     ]
+    },
+    {
+     "n": "GATES RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06164,
+       38.94969
+      ],
+      [
+       -77.06169,
+       38.9498
+      ],
+      [
+       -77.06293,
+       38.95023
+      ]
+     ],
+     "b": "3000-gates-rd-nw"
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07432,
+       38.95148
+      ],
+      [
+       -77.07373,
+       38.95216
+      ]
+     ]
+    },
+    {
+     "n": "GARRISON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06099,
+       38.95464
+      ],
+      [
+       -77.06106,
+       38.95487
+      ],
+      [
+       -77.06129,
+       38.95503
+      ],
+      [
+       -77.06152,
+       38.95508
+      ],
+      [
+       -77.06212,
+       38.95507
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05646,
+       38.94696
+      ],
+      [
+       -77.05671,
+       38.9479
+      ]
+     ]
+    },
+    {
+     "n": "DAVENPORT ST NW",
+     "k": "minor",
+     "p": [
       [
        -77.07287,
        38.95211
+      ],
+      [
+       -77.07361,
+       38.95211
+      ],
+      [
+       -77.07373,
+       38.95216
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05413,
+       38.94221
+      ],
+      [
+       -77.05409,
+       38.94235
+      ],
+      [
+       -77.05409,
+       38.94268
+      ],
+      [
+       -77.05447,
+       38.9437
+      ],
+      [
+       -77.0547,
+       38.94399
+      ],
+      [
+       -77.05533,
+       38.94447
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06517,
+       38.95427
+      ],
+      [
+       -77.06566,
+       38.95462
+      ]
+     ]
+    },
+    {
+     "n": "GRAMERCY ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0746,
+       38.95627
+      ],
+      [
+       -77.07715,
+       38.95627
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06074,
+       38.9394
+      ],
+      [
+       -77.06166,
+       38.94098
+      ]
+     ]
+    },
+    {
+     "n": "ALTON PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06691,
+       38.94709
+      ],
+      [
+       -77.06985,
+       38.94709
+      ]
+     ],
+     "b": "3500-alton-pl-nw"
+    },
+    {
+     "n": "35TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06864,
+       38.93734
+      ],
+      [
+       -77.06864,
+       38.93816
+      ]
+     ]
+    },
+    {
+     "n": "ALLENDALE PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05571,
+       38.94856
+      ],
+      [
+       -77.05636,
+       38.94884
+      ],
+      [
+       -77.05698,
+       38.94885
+      ]
+     ]
+    },
+    {
+     "n": "APPLETON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07248,
+       38.94876
+      ],
+      [
+       -77.0746,
+       38.94873
+      ]
+     ]
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05848,
+       38.95355
+      ],
+      [
+       -77.05848,
+       38.95355
+      ]
+     ]
+    },
+    {
+     "n": "LENORE LN NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05541,
+       38.94459
+      ],
+      [
+       -77.05506,
+       38.94476
+      ],
+      [
+       -77.05482,
+       38.94494
+      ],
+      [
+       -77.05476,
+       38.9451
+      ],
+      [
+       -77.05481,
+       38.9453
+      ],
+      [
+       -77.05499,
+       38.94559
+      ],
+      [
+       -77.0552,
+       38.94571
+      ],
+      [
+       -77.05554,
+       38.94572
+      ],
+      [
+       -77.05599,
+       38.94561
+      ]
+     ]
+    },
+    {
+     "n": "27TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05807,
+       38.95672
+      ],
+      [
+       -77.05753,
+       38.95674
+      ],
+      [
+       -77.05732,
+       38.95683
+      ],
+      [
+       -77.0572,
+       38.95701
+      ],
+      [
+       -77.05688,
+       38.95786
+      ],
+      [
+       -77.05672,
+       38.95804
+      ],
+      [
+       -77.05634,
+       38.95829
+      ],
+      [
+       -77.05606,
+       38.95868
+      ],
+      [
+       -77.05601,
+       38.95891
+      ],
+      [
+       -77.0562,
+       38.96001
+      ],
+      [
+       -77.0562,
+       38.96102
       ]
      ]
     },
@@ -11150,11 +8424,494 @@
      "b": "3500-brandywine-st-nw"
     },
     {
+     "n": "33RD ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06618,
+       38.95574
+      ],
+      [
+       -77.06575,
+       38.95619
+      ],
+      [
+       -77.0651,
+       38.95674
+      ],
+      [
+       -77.06492,
+       38.957
+      ],
+      [
+       -77.0648,
+       38.9573
+      ]
+     ]
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05799,
+       38.95078
+      ],
+      [
+       -77.05811,
+       38.95074
+      ],
+      [
+       -77.05936,
+       38.95072
+      ],
+      [
+       -77.05951,
+       38.95067
+      ]
+     ],
+     "b": "2900-chesapeake-st-nw"
+    },
+    {
+     "n": "CHESTERFIELD PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05634,
+       38.95282
+      ],
+      [
+       -77.05639,
+       38.95219
+      ],
+      [
+       -77.05659,
+       38.95178
+      ],
+      [
+       -77.0568,
+       38.95158
+      ],
+      [
+       -77.05799,
+       38.95078
+      ]
+     ]
+    },
+    {
+     "n": "GRANT RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05285,
+       38.95776
+      ],
+      [
+       -77.05404,
+       38.95772
+      ],
+      [
+       -77.05433,
+       38.95757
+      ],
+      [
+       -77.05508,
+       38.95695
+      ],
+      [
+       -77.05524,
+       38.95663
+      ],
+      [
+       -77.0556,
+       38.95614
+      ],
+      [
+       -77.0562,
+       38.95444
+      ],
+      [
+       -77.05621,
+       38.95395
+      ],
+      [
+       -77.0563,
+       38.95375
+      ]
+     ]
+    },
+    {
+     "n": "29TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05913,
+       38.94644
+      ],
+      [
+       -77.0591,
+       38.94661
+      ],
+      [
+       -77.059,
+       38.94671
+      ],
+      [
+       -77.05835,
+       38.9468
+      ],
+      [
+       -77.05801,
+       38.94702
+      ],
+      [
+       -77.05791,
+       38.94727
+      ],
+      [
+       -77.05791,
+       38.9479
+      ]
+     ]
+    },
+    {
+     "n": "34TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06766,
+       38.9547
+      ],
+      [
+       -77.06753,
+       38.95506
+      ],
+      [
+       -77.06728,
+       38.95549
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06963,
+       38.9547
+      ],
+      [
+       -77.07156,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "37TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07241,
+       38.94222
+      ],
+      [
+       -77.07242,
+       38.94317
+      ]
+     ],
+     "b": "4100-37th-st-nw"
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07534,
+       38.9497
+      ],
+      [
+       -77.07568,
+       38.9497
+      ],
+      [
+       -77.0758,
+       38.94974
+      ]
+     ]
+    },
+    {
+     "n": "CUMBERLAND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07371,
+       38.95142
+      ],
+      [
+       -77.0742,
+       38.95143
+      ],
+      [
+       -77.07432,
+       38.95148
+      ]
+     ]
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06982,
+       38.94404
+      ],
+      [
+       -77.06985,
+       38.94479
+      ]
+     ],
+     "b": "4200-36th-st-nw"
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.076,
+       38.93739
+      ],
+      [
+       -77.07607,
+       38.93777
+      ],
+      [
+       -77.07604,
+       38.93818
+      ],
+      [
+       -77.07597,
+       38.93848
+      ],
+      [
+       -77.07564,
+       38.9392
+      ],
+      [
+       -77.07564,
+       38.93935
+      ]
+     ]
+    },
+    {
+     "n": "CHEVY CHASE PKWY NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07111,
+       38.95723
+      ],
+      [
+       -77.0704,
+       38.95806
+      ],
+      [
+       -77.07019,
+       38.95839
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94969
+      ],
+      [
+       -77.0746,
+       38.95074
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0746,
+       38.9555
+      ],
+      [
+       -77.0746,
+       38.95627
+      ]
+     ]
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05841,
+       38.94968
+      ],
+      [
+       -77.06164,
+       38.94969
+      ]
+     ],
+     "b": "2900-brandywine-st-nw"
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06377,
+       38.95687
+      ],
+      [
+       -77.06437,
+       38.95753
+      ]
+     ]
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07707,
+       38.94826
+      ],
+      [
+       -77.0758,
+       38.94974
+      ]
+     ]
+    },
+    {
+     "n": "GATES RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06293,
+       38.95023
+      ],
+      [
+       -77.06431,
+       38.95072
+      ]
+     ],
+     "b": "3000-gates-rd-nw"
+    },
+    {
      "n": "CONNECTICUT AVE NW",
      "k": "major",
      "p": [
       [
-       -77.06963,
+       -77.06226,
+       38.94202
+      ],
+      [
+       -77.06292,
+       38.94316
+      ]
+     ],
+     "b": "4000-connecticut-ave-nw"
+    },
+    {
+     "n": "34TH ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06639,
+       38.93711
+      ],
+      [
+       -77.06639,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.95142
+      ],
+      [
+       -77.06985,
+       38.9521
+      ]
+     ]
+    },
+    {
+     "n": "DAVENPORT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07152,
+       38.95211
+      ],
+      [
+       -77.07287,
+       38.95211
+      ]
+     ]
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.9479
+      ],
+      [
+       -77.06985,
+       38.9488
+      ]
+     ],
+     "b": "4500-36th-st-nw"
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06773,
+       38.95142
+      ],
+      [
+       -77.06812,
+       38.9521
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07322,
+       38.9547
+      ],
+      [
+       -77.0746,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07156,
        38.9547
       ],
       [
@@ -11164,18 +8921,1174 @@
      ]
     },
     {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06984,
+       38.95331
+      ],
+      [
+       -77.0696,
+       38.95398
+      ]
+     ]
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06431,
+       38.95072
+      ],
+      [
+       -77.06517,
+       38.95073
+      ]
+     ],
+     "b": "3000-chesapeake-st-nw"
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94969
+      ],
+      [
+       -77.07534,
+       38.9497
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06166,
+       38.94098
+      ],
+      [
+       -77.06226,
+       38.94202
+      ]
+     ],
+     "b": "4000-connecticut-ave-nw"
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07362,
+       38.95228
+      ],
+      [
+       -77.07226,
+       38.95389
+      ]
+     ]
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06212,
+       38.95331
+      ],
+      [
+       -77.06253,
+       38.95331
+      ]
+     ]
+    },
+    {
+     "n": "CHEVY CHASE PKWY NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07322,
+       38.9547
+      ],
+      [
+       -77.07295,
+       38.95507
+      ]
+     ]
+    },
+    {
      "n": "FESSENDEN ST NW",
      "k": "minor",
      "p": [
       [
+       -77.06923,
+       38.9547
+      ],
+      [
+       -77.06963,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94479
+      ],
+      [
+       -77.07461,
+       38.94554
+      ]
+     ]
+    },
+    {
+     "n": "GARRISON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0746,
+       38.9555
+      ],
+      [
+       -77.07715,
+       38.95551
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94554
+      ],
+      [
+       -77.07461,
+       38.94629
+      ]
+     ]
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.94479
+      ],
+      [
+       -77.06985,
+       38.94629
+      ]
+     ],
+     "b": "4300-36th-st-nw"
+    },
+    {
+     "n": "29TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05863,
+       38.94098
+      ],
+      [
+       -77.05864,
+       38.94206
+      ]
+     ],
+     "b": "4000-29th-st-nw"
+    },
+    {
+     "n": "IDAHO AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07143,
+       38.93816
+      ],
+      [
+       -77.07065,
+       38.93908
+      ]
+     ]
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06733,
+       38.95073
+      ],
+      [
+       -77.06985,
+       38.95074
+      ]
+     ],
+     "b": "3500-chesapeake-st-nw"
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05848,
+       38.95355
+      ],
+      [
+       -77.0588,
+       38.95367
+      ],
+      [
+       -77.05925,
+       38.95367
+      ],
+      [
+       -77.05974,
+       38.95356
+      ],
+      [
+       -77.06013,
+       38.95338
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.9471
+      ],
+      [
+       -77.07461,
+       38.94791
+      ]
+     ]
+    },
+    {
+     "n": "32ND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06517,
+       38.95331
+      ],
+      [
        -77.06517,
        38.95427
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06786,
+       38.9562
       ],
+      [
+       -77.0676,
+       38.95651
+      ]
+     ]
+    },
+    {
+     "n": "CUMBERLAND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.95142
+      ],
+      [
+       -77.07153,
+       38.95142
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07111,
+       38.95723
+      ],
+      [
+       -77.07141,
+       38.95775
+      ]
+     ]
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06517,
+       38.95073
+      ],
+      [
+       -77.06733,
+       38.95073
+      ]
+     ],
+     "b": "3200-chesapeake-st-nw"
+    },
+    {
+     "n": "32ND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06434,
+       38.9489
+      ],
+      [
+       -77.06425,
+       38.94927
+      ],
+      [
+       -77.06422,
+       38.94969
+      ]
+     ],
+     "b": "4500-32nd-st-nw"
+    },
+    {
+     "n": "30TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06164,
+       38.9479
+      ],
+      [
+       -77.06164,
+       38.94969
+      ]
+     ],
+     "b": "4500-30th-st-nw"
+    },
+    {
+     "n": "34TH ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06639,
+       38.9363
+      ],
+      [
+       -77.06639,
+       38.93711
+      ]
+     ]
+    },
+    {
+     "n": "30TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06163,
+       38.95186
+      ],
+      [
+       -77.06161,
+       38.95282
+      ]
+     ],
+     "b": "4800-30th-st-nw"
+    },
+    {
+     "n": "37TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07241,
+       38.94554
+      ],
+      [
+       -77.07242,
+       38.94629
+      ]
+     ]
+    },
+    {
+     "n": "37TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07241,
+       38.94398
+      ],
+      [
+       -77.07242,
+       38.94479
+      ]
+     ],
+     "b": "4200-37th-st-nw"
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94791
+      ],
+      [
+       -77.07703,
+       38.94791
+      ]
+     ]
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0746,
+       38.95074
+      ],
+      [
+       -77.07495,
+       38.95074
+      ]
+     ]
+    },
+    {
+     "n": "GRANT RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07704,
+       38.94807
+      ],
+      [
+       -77.07628,
+       38.94842
+      ],
+      [
+       -77.07559,
+       38.94886
+      ],
+      [
+       -77.07534,
+       38.9497
+      ]
+     ]
+    },
+    {
+     "n": "BROAD BRANCH RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05033,
+       38.94473
+      ],
+      [
+       -77.05095,
+       38.94529
+      ],
+      [
+       -77.05144,
+       38.94598
+      ],
+      [
+       -77.05164,
+       38.94645
+      ],
+      [
+       -77.05168,
+       38.94686
+      ],
+      [
+       -77.05145,
+       38.94806
+      ],
+      [
+       -77.05152,
+       38.94849
+      ],
+      [
+       -77.05166,
+       38.94887
+      ],
+      [
+       -77.05197,
+       38.94934
+      ],
+      [
+       -77.05252,
+       38.9498
+      ],
+      [
+       -77.05298,
+       38.95037
+      ]
+     ]
+    },
+    {
+     "n": "IDAHO AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07236,
+       38.93704
+      ],
+      [
+       -77.07211,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07258,
+       38.94791
+      ],
+      [
+       -77.07461,
+       38.94791
+      ]
+     ]
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06098,
+       38.95331
+      ],
+      [
+       -77.06212,
+       38.95331
+      ]
+     ]
+    },
+    {
+     "n": "37TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07242,
+       38.94479
+      ],
+      [
+       -77.07241,
+       38.94554
+      ]
+     ],
+     "b": "4300-37th-st-nw"
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06568,
+       38.9479
+      ],
+      [
+       -77.06622,
+       38.94883
+      ]
+     ],
+     "b": "4500-connecticut-ave-nw"
+    },
+    {
+     "n": "INTERNATIONAL DR NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0649,
+       38.94241
+      ],
+      [
+       -77.0649,
+       38.9417
+      ],
+      [
+       -77.06499,
+       38.94161
+      ],
+      [
+       -77.06512,
+       38.94157
+      ],
+      [
+       -77.06637,
+       38.94157
+      ]
+     ],
+     "b": "3400-international-dr-nw"
+    },
+    {
+     "n": "EVERETT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0696,
+       38.95398
+      ],
+      [
+       -77.07181,
+       38.95398
+      ],
+      [
+       -77.07215,
+       38.95402
+      ]
+     ]
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.94709
+      ],
+      [
+       -77.06985,
+       38.9479
+      ]
+     ],
+     "b": "4400-36th-st-nw"
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0696,
+       38.95398
+      ],
+      [
+       -77.06943,
+       38.95434
+      ]
+     ]
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07466,
+       38.95108
+      ],
+      [
+       -77.07432,
+       38.95148
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05533,
+       38.94447
+      ],
+      [
+       -77.05541,
+       38.94459
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
       [
        -77.06566,
        38.95462
+      ],
+      [
+       -77.06611,
+       38.95471
+      ],
+      [
+       -77.06766,
+       38.9547
       ]
      ]
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06164,
+       38.94969
+      ],
+      [
+       -77.06293,
+       38.94969
+      ]
+     ],
+     "b": "3000-brandywine-st-nw"
+    },
+    {
+     "n": "37TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07242,
+       38.93816
+      ],
+      [
+       -77.07242,
+       38.94123
+      ]
+     ]
+    },
+    {
+     "n": "32ND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06517,
+       38.95073
+      ],
+      [
+       -77.06517,
+       38.95127
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94791
+      ],
+      [
+       -77.0746,
+       38.94873
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06672,
+       38.94969
+      ],
+      [
+       -77.06733,
+       38.95073
+      ]
+     ],
+     "b": "4600-connecticut-ave-nw"
+    },
+    {
+     "n": "30TH PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06212,
+       38.95331
+      ],
+      [
+       -77.06212,
+       38.95507
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06924,
+       38.95402
+      ],
+      [
+       -77.06943,
+       38.95434
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07156,
+       38.9547
+      ],
+      [
+       -77.07273,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06253,
+       38.95331
+      ],
+      [
+       -77.06287,
+       38.9535
+      ],
+      [
+       -77.06312,
+       38.9537
+      ],
+      [
+       -77.06333,
+       38.95395
+      ],
+      [
+       -77.06349,
+       38.95428
+      ]
+     ]
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.95074
+      ],
+      [
+       -77.07171,
+       38.95073
+      ]
+     ]
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06923,
+       38.9547
+      ],
+      [
+       -77.06922,
+       38.95484
+      ],
+      [
+       -77.06898,
+       38.95551
+      ]
+     ]
+    },
+    {
+     "n": "INTERNATIONAL CT NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06771,
+       38.94306
+      ],
+      [
+       -77.06771,
+       38.94406
+      ],
+      [
+       -77.0678,
+       38.94431
+      ],
+      [
+       -77.06794,
+       38.94449
+      ],
+      [
+       -77.06812,
+       38.94463
+      ],
+      [
+       -77.06863,
+       38.94479
+      ]
+     ],
+     "b": "3500-international-ct-nw"
+    },
+    {
+     "n": "AUDUBON TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05913,
+       38.94644
+      ],
+      [
+       -77.06154,
+       38.9466
+      ],
+      [
+       -77.06192,
+       38.9467
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06622,
+       38.94883
+      ],
+      [
+       -77.06672,
+       38.94969
+      ]
+     ],
+     "b": "4500-connecticut-ave-nw"
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06253,
+       38.95331
+      ],
+      [
+       -77.06517,
+       38.95331
+      ]
+     ],
+     "b": "3000-ellicott-st-nw"
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.9488
+      ],
+      [
+       -77.06985,
+       38.94969
+      ]
+     ],
+     "b": "4500-36th-st-nw"
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07215,
+       38.95402
+      ],
+      [
+       -77.07156,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "INTERNATIONAL DR NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06637,
+       38.94157
+      ],
+      [
+       -77.06708,
+       38.94161
+      ],
+      [
+       -77.06735,
+       38.94171
+      ],
+      [
+       -77.06758,
+       38.94189
+      ],
+      [
+       -77.06769,
+       38.94205
+      ],
+      [
+       -77.06773,
+       38.94223
+      ],
+      [
+       -77.06771,
+       38.94306
+      ]
+     ],
+     "b": "3500-international-dr-nw"
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.94629
+      ],
+      [
+       -77.06985,
+       38.94709
+      ]
+     ],
+     "b": "4400-36th-st-nw"
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06356,
+       38.94426
+      ],
+      [
+       -77.06428,
+       38.94549
+      ]
+     ],
+     "b": "4200-connecticut-ave-nw"
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.94969
+      ],
+      [
+       -77.07212,
+       38.94969
+      ]
+     ],
+     "b": "3600-brandywine-st-nw"
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05541,
+       38.94459
+      ],
+      [
+       -77.05599,
+       38.94561
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07468,
+       38.93544
+      ],
+      [
+       -77.07443,
+       38.93573
+      ],
+      [
+       -77.07437,
+       38.93597
+      ],
+      [
+       -77.07441,
+       38.93614
+      ],
+      [
+       -77.07472,
+       38.93678
+      ]
+     ]
+    },
+    {
+     "n": "31ST ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06293,
+       38.94969
+      ],
+      [
+       -77.06293,
+       38.95023
+      ]
+     ],
+     "b": "4600-31st-st-nw"
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06898,
+       38.95551
+      ],
+      [
+       -77.06888,
+       38.95574
+      ],
+      [
+       -77.06811,
+       38.95694
+      ],
+      [
+       -77.06779,
+       38.95732
+      ],
+      [
+       -77.06726,
+       38.95778
+      ],
+      [
+       -77.06604,
+       38.95863
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05671,
+       38.9479
+      ],
+      [
+       -77.05698,
+       38.94885
+      ]
+     ],
+     "b": "4500-linnean-ave-nw"
     },
     {
      "n": "GRANT RD NW",
@@ -11200,30 +10113,30 @@
      ]
     },
     {
-     "n": "37TH ST NW",
+     "n": "ALTON PL NW",
      "k": "minor",
      "p": [
       [
-       -77.07242,
-       38.93734
+       -77.07461,
+       38.9471
       ],
       [
-       -77.07242,
-       38.93816
+       -77.07703,
+       38.9471
       ]
      ]
     },
     {
-     "n": "NEBRASKA AVE NW",
-     "k": "major",
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
      "p": [
       [
-       -77.07215,
-       38.95402
+       -77.05281,
+       38.94882
       ],
       [
-       -77.07156,
-       38.9547
+       -77.05416,
+       38.94835
       ]
      ]
     },
@@ -11232,70 +10145,311 @@
      "k": "major",
      "p": [
       [
-       -77.06568,
-       38.9479
+       -77.06292,
+       38.94316
       ],
       [
-       -77.06622,
-       38.94883
+       -77.06356,
+       38.94426
       ]
      ],
-     "b": "4500-connecticut-ave-nw"
+     "b": "4200-connecticut-ave-nw"
     },
     {
-     "n": "UPTON ST NW",
+     "n": "29TH PL NW",
      "k": "minor",
      "p": [
       [
-       -77.05864,
-       38.94206
+       -77.06053,
+       38.95072
       ],
       [
-       -77.06209,
-       38.94206
+       -77.06045,
+       38.95097
       ],
       [
-       -77.06226,
-       38.94202
+       -77.06014,
+       38.95135
+      ],
+      [
+       -77.05997,
+       38.9518
+      ],
+      [
+       -77.05989,
+       38.95189
       ]
      ],
-     "b": "2900-upton-st-nw"
+     "b": "4600-29th-pl-nw"
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06346,
+       38.95554
+      ],
+      [
+       -77.06341,
+       38.95599
+      ],
+      [
+       -77.06343,
+       38.95627
+      ],
+      [
+       -77.06357,
+       38.9566
+      ],
+      [
+       -77.06377,
+       38.95687
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07041,
+       38.95604
+      ],
+      [
+       -77.07111,
+       38.95723
+      ]
+     ]
+    },
+    {
+     "n": "AUDUBON TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05704,
+       38.9462
+      ],
+      [
+       -77.05776,
+       38.94618
+      ],
+      [
+       -77.05913,
+       38.94644
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06161,
+       38.95282
+      ],
+      [
+       -77.06253,
+       38.95331
+      ]
+     ],
+     "b": "4800-linnean-ave-nw"
+    },
+    {
+     "n": "37TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07236,
+       38.93704
+      ],
+      [
+       -77.07242,
+       38.93713
+      ],
+      [
+       -77.07242,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05298,
+       38.95037
+      ],
+      [
+       -77.0536,
+       38.95048
+      ],
+      [
+       -77.05406,
+       38.95044
+      ],
+      [
+       -77.05431,
+       38.95036
+      ],
+      [
+       -77.05531,
+       38.94982
+      ],
+      [
+       -77.0557,
+       38.94972
+      ]
+     ]
     },
     {
      "n": "36TH ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06985,
-       38.9521
+       -77.06943,
+       38.95434
       ],
       [
-       -77.06984,
-       38.95331
+       -77.06931,
+       38.95445
+      ],
+      [
+       -77.06923,
+       38.9547
       ]
      ]
     },
     {
-     "n": "DAVENPORT ST NW",
+     "n": "30TH ST NW",
      "k": "minor",
+     "p": [
+      [
+       -77.06163,
+       38.95169
+      ],
+      [
+       -77.06163,
+       38.95186
+      ]
+     ],
+     "b": "4700-30th-st-nw"
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0746,
+       38.9547
+      ],
+      [
+       -77.07715,
+       38.95471
+      ]
+     ]
+    },
+    {
+     "n": "32ND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06517,
+       38.95186
+      ],
+      [
+       -77.06517,
+       38.95331
+      ]
+     ],
+     "b": "4800-32nd-st-nw"
+    },
+    {
+     "n": "34TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06728,
+       38.95549
+      ],
+      [
+       -77.06679,
+       38.95609
+      ]
+     ]
+    },
+    {
+     "n": "INTERNATIONAL CT NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06863,
+       38.94479
+      ],
+      [
+       -77.06858,
+       38.94497
+      ],
+      [
+       -77.06859,
+       38.94535
+      ]
+     ],
+     "b": "3500-international-ct-nw"
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
      "p": [
       [
        -77.06812,
        38.9521
       ],
       [
-       -77.06985,
-       38.9521
+       -77.06883,
+       38.95332
       ]
      ]
     },
     {
-     "n": "TILDEN PL NW",
+     "n": "GRANT RD NW",
      "k": "minor",
      "p": [
       [
-       -77.05359,
-       38.94199
+       -77.06163,
+       38.95169
+      ],
+      [
+       -77.06417,
+       38.95128
+      ],
+      [
+       -77.06517,
+       38.95127
+      ]
+     ],
+     "b": "3000-grant-rd-nw"
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05501,
+       38.94067
+      ],
+      [
+       -77.0548,
+       38.94089
+      ],
+      [
+       -77.05467,
+       38.94112
+      ],
+      [
+       -77.05451,
+       38.94177
       ],
       [
        -77.05413,
@@ -11304,16 +10458,826 @@
      ]
     },
     {
-     "n": "RENO RD NW",
+     "n": "29TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05791,
+       38.9479
+      ],
+      [
+       -77.05841,
+       38.94968
+      ]
+     ],
+     "b": "4500-29th-st-nw"
+    },
+    {
+     "n": "35TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06863,
+       38.9363
+      ],
+      [
+       -77.06864,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "INTERNATIONAL PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06637,
+       38.94157
+      ],
+      [
+       -77.06637,
+       38.94226
+      ],
+      [
+       -77.06626,
+       38.94239
+      ],
+      [
+       -77.0649,
+       38.94241
+      ]
+     ],
+     "b": "3500-international-pl-nw"
+    },
+    {
+     "n": "37TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07242,
+       38.94317
+      ],
+      [
+       -77.07241,
+       38.94398
+      ]
+     ],
+     "b": "4200-37th-st-nw"
+    },
+    {
+     "n": "34TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06679,
+       38.95609
+      ],
+      [
+       -77.06566,
+       38.95743
+      ]
+     ]
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06013,
+       38.95338
+      ],
+      [
+       -77.06042,
+       38.95332
+      ],
+      [
+       -77.06098,
+       38.95331
+      ]
+     ]
+    },
+    {
+     "n": "HARRISON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06279,
+       38.95697
+      ],
+      [
+       -77.06342,
+       38.95701
+      ],
+      [
+       -77.06377,
+       38.95687
+      ]
+     ]
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06164,
+       38.9479
+      ],
+      [
+       -77.06445,
+       38.9479
+      ]
+     ],
+     "b": "3000-albemarle-st-nw"
+    },
+    {
+     "n": "HARRISON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07128,
+       38.95703
+      ],
+      [
+       -77.07459,
+       38.95703
+      ]
+     ]
+    },
+    {
+     "n": "GARRISON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06212,
+       38.95507
+      ],
+      [
+       -77.06281,
+       38.95515
+      ],
+      [
+       -77.06333,
+       38.95551
+      ],
+      [
+       -77.06346,
+       38.95554
+      ]
+     ]
+    },
+    {
+     "n": "BRANDYWINE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07212,
+       38.94969
+      ],
+      [
+       -77.07461,
+       38.94969
+      ]
+     ]
+    },
+    {
+     "n": "NEBRASKA AVE NW",
      "k": "major",
      "p": [
       [
-       -77.07153,
-       38.95142
+       -77.07041,
+       38.95604
       ],
       [
-       -77.07152,
-       38.95211
+       -77.06847,
+       38.95832
+      ]
+     ]
+    },
+    {
+     "n": "INTERNATIONAL CT NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06875,
+       38.9438
+      ],
+      [
+       -77.0688,
+       38.94425
+      ],
+      [
+       -77.06863,
+       38.94479
+      ]
+     ],
+     "b": "3500-international-ct-nw"
+    },
+    {
+     "n": "DAVENPORT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06517,
+       38.95186
+      ],
+      [
+       -77.06812,
+       38.9521
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0746,
+       38.95074
+      ],
+      [
+       -77.07461,
+       38.951
+      ],
+      [
+       -77.07466,
+       38.95108
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94398
+      ],
+      [
+       -77.07461,
+       38.94479
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0676,
+       38.95651
+      ],
+      [
+       -77.067,
+       38.95721
+      ],
+      [
+       -77.06674,
+       38.9574
+      ],
+      [
+       -77.06635,
+       38.95751
+      ],
+      [
+       -77.06566,
+       38.95743
+      ]
+     ]
+    },
+    {
+     "n": "BROAD BRANCH RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05807,
+       38.95672
+      ],
+      [
+       -77.05817,
+       38.95689
+      ],
+      [
+       -77.05876,
+       38.95735
+      ],
+      [
+       -77.0593,
+       38.95757
+      ],
+      [
+       -77.0606,
+       38.95781
+      ],
+      [
+       -77.06337,
+       38.95803
+      ],
+      [
+       -77.06513,
+       38.95849
+      ]
+     ]
+    },
+    {
+     "n": "38TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94222
+      ],
+      [
+       -77.07461,
+       38.94317
+      ]
+     ]
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07495,
+       38.95074
+      ],
+      [
+       -77.07466,
+       38.95108
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06943,
+       38.95434
+      ],
+      [
+       -77.06963,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "ALTON PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.94709
+      ],
+      [
+       -77.07235,
+       38.9471
+      ]
+     ],
+     "b": "3600-alton-pl-nw"
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06883,
+       38.95332
+      ],
+      [
+       -77.06984,
+       38.95331
+      ]
+     ]
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.95074
+      ],
+      [
+       -77.06985,
+       38.95142
+      ]
+     ]
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05671,
+       38.9479
+      ],
+      [
+       -77.05791,
+       38.9479
+      ]
+     ],
+     "b": "2800-albemarle-st-nw"
+    },
+    {
+     "n": "CHESAPEAKE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07495,
+       38.95074
+      ],
+      [
+       -77.07852,
+       38.95074
+      ]
+     ]
+    },
+    {
+     "n": "32ND ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06445,
+       38.9479
+      ],
+      [
+       -77.06445,
+       38.94849
+      ],
+      [
+       -77.06434,
+       38.9489
+      ]
+     ],
+     "b": "4500-32nd-st-nw"
+    },
+    {
+     "n": "BROAD BRANCH TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06566,
+       38.95462
+      ],
+      [
+       -77.06561,
+       38.95471
+      ],
+      [
+       -77.06562,
+       38.95479
+      ],
+      [
+       -77.06602,
+       38.95556
+      ],
+      [
+       -77.06618,
+       38.95574
+      ]
+     ]
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.9479
+      ],
+      [
+       -77.07258,
+       38.94791
+      ]
+     ],
+     "b": "3600-albemarle-st-nw"
+    },
+    {
+     "n": "FORT DR NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0764,
+       38.9526
+      ],
+      [
+       -77.07616,
+       38.95243
+      ],
+      [
+       -77.07588,
+       38.95235
+      ],
+      [
+       -77.07434,
+       38.95235
+      ]
+     ]
+    },
+    {
+     "n": "FESSENDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06349,
+       38.95428
+      ],
+      [
+       -77.06517,
+       38.95427
+      ]
+     ]
+    },
+    {
+     "n": "LINNEAN AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05698,
+       38.94885
+      ],
+      [
+       -77.05722,
+       38.94968
+      ]
+     ],
+     "b": "4500-linnean-ave-nw"
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.0758,
+       38.94974
+      ],
+      [
+       -77.07495,
+       38.95074
+      ]
+     ]
+    },
+    {
+     "n": "ELLICOTT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06984,
+       38.95331
+      ],
+      [
+       -77.07191,
+       38.95329
+      ]
+     ]
+    },
+    {
+     "n": "NEBRASKA AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07226,
+       38.95389
+      ],
+      [
+       -77.07215,
+       38.95402
+      ]
+     ]
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05416,
+       38.94835
+      ],
+      [
+       -77.0554,
+       38.94802
+      ],
+      [
+       -77.05671,
+       38.9479
+      ]
+     ]
+    },
+    {
+     "n": "28TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05416,
+       38.94835
+      ],
+      [
+       -77.05457,
+       38.94902
+      ],
+      [
+       -77.05478,
+       38.94915
+      ],
+      [
+       -77.05546,
+       38.9494
+      ],
+      [
+       -77.05561,
+       38.94954
+      ],
+      [
+       -77.0557,
+       38.94972
+      ]
+     ]
+    },
+    {
+     "n": "31ST ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06296,
+       38.94891
+      ],
+      [
+       -77.06293,
+       38.94897
+      ],
+      [
+       -77.06293,
+       38.94969
+      ]
+     ],
+     "b": "4500-31st-st-nw"
+    },
+    {
+     "n": "36TH ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07088,
+       38.9363
+      ],
+      [
+       -77.07089,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "CONNECTICUT AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06006,
+       38.93823
+      ],
+      [
+       -77.06074,
+       38.9394
+      ]
+     ]
+    },
+    {
+     "n": "34TH ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06639,
+       38.93734
+      ],
+      [
+       -77.06639,
+       38.93816
+      ]
+     ]
+    },
+    {
+     "n": "DAVENPORT ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06163,
+       38.95186
+      ],
+      [
+       -77.06517,
+       38.95186
+      ]
+     ],
+     "b": "3000-davenport-st-nw"
+    },
+    {
+     "n": "UPTON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06888,
+       38.94222
+      ],
+      [
+       -77.07241,
+       38.94222
+      ]
+     ],
+     "b": "3600-upton-st-nw"
+    },
+    {
+     "n": "ALBEMARLE ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06691,
+       38.9479
+      ],
+      [
+       -77.06985,
+       38.9479
+      ]
+     ],
+     "b": "3500-albemarle-st-nw"
+    },
+    {
+     "n": "IDAHO AVE NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07211,
+       38.93734
+      ],
+      [
+       -77.07143,
+       38.93816
+      ]
+     ]
+    },
+    {
+     "n": "HARRISON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07459,
+       38.95703
+      ],
+      [
+       -77.07714,
+       38.95703
+      ]
+     ]
+    },
+    {
+     "n": "28TH PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0577,
+       38.94097
+      ],
+      [
+       -77.05769,
+       38.9416
+      ]
+     ]
+    },
+    {
+     "n": "QUEBEC PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06436,
+       38.93771
+      ],
+      [
+       -77.06521,
+       38.9377
+      ],
+      [
+       -77.06559,
+       38.93774
+      ],
+      [
+       -77.06587,
+       38.93784
+      ],
+      [
+       -77.06639,
+       38.93816
+      ]
+     ]
+    },
+    {
+     "n": "VEAZEY ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07241,
+       38.94398
+      ],
+      [
+       -77.07461,
+       38.94398
       ]
      ]
     },
@@ -11322,19 +11286,81 @@
      "k": "major",
      "p": [
       [
-       -77.07235,
-       38.9471
+       -77.06888,
+       38.94222
       ],
       [
-       -77.07251,
-       38.94751
-      ],
-      [
-       -77.07258,
-       38.94791
+       -77.06932,
+       38.94317
       ]
      ],
-     "b": "4400-reno-rd-nw"
+     "b": "4100-reno-rd-nw"
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06766,
+       38.94046
+      ],
+      [
+       -77.06785,
+       38.94088
+      ]
+     ]
+    },
+    {
+     "n": "VAN NESS ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06052,
+       38.94323
+      ],
+      [
+       -77.06079,
+       38.94316
+      ],
+      [
+       -77.06292,
+       38.94316
+      ]
+     ],
+     "b": "2900-van-ness-st-nw"
+    },
+    {
+     "n": "QUEBEC ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06639,
+       38.93816
+      ],
+      [
+       -77.06864,
+       38.93816
+      ]
+     ]
+    },
+    {
+     "n": "VEAZEY ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06982,
+       38.94404
+      ],
+      [
+       -77.06991,
+       38.94398
+      ],
+      [
+       -77.07241,
+       38.94398
+      ]
+     ],
+     "b": "3600-veazey-st-nw"
     },
     {
      "n": "RENO RD NW",
@@ -11355,50 +11381,12 @@
      "k": "major",
      "p": [
       [
-       -77.06639,
-       38.93734
+       -77.05877,
+       38.9368
       ],
       [
-       -77.06864,
-       38.93734
-      ]
-     ]
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06107,
-       38.93716
-      ],
-      [
-       -77.06189,
-       38.93732
-      ],
-      [
-       -77.06308,
-       38.93739
-      ],
-      [
-       -77.0636,
-       38.93734
-      ],
-      [
-       -77.06436,
-       38.93713
-      ],
-      [
-       -77.06468,
-       38.9371
-      ],
-      [
-       -77.06578,
-       38.93731
-      ],
-      [
-       -77.06639,
-       38.93734
+       -77.05925,
+       38.93683
       ]
      ]
     },
@@ -11421,198 +11409,23 @@
      ]
     },
     {
-     "n": "VEAZEY ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07241,
-       38.94398
-      ],
-      [
-       -77.07461,
-       38.94398
-      ]
-     ]
-    },
-    {
-     "n": "PLATTSBURG CT NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.076,
-       38.93739
-      ],
-      [
-       -77.07628,
-       38.93731
-      ]
-     ]
-    },
-    {
-     "n": "QUEBEC ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.93816
-      ],
-      [
-       -77.07426,
-       38.93814
-      ]
-     ]
-    },
-    {
-     "n": "QUEBEC ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07143,
-       38.93816
-      ],
-      [
-       -77.07242,
-       38.93816
-      ]
-     ]
-    },
-    {
-     "n": "WISCONSIN AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07651,
-       38.94222
-      ],
-      [
-       -77.07703,
-       38.94317
-      ]
-     ]
-    },
-    {
-     "n": "TILDEN ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.05863,
-       38.94098
-      ],
-      [
-       -77.06166,
-       38.94098
-      ]
-     ],
-     "b": "2900-tilden-st-nw"
-    },
-    {
-     "n": "VEAZEY TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06356,
-       38.94426
-      ],
-      [
-       -77.06373,
-       38.94432
-      ],
-      [
-       -77.06465,
-       38.94432
-      ]
-     ],
-     "b": "3100-veazey-ter-nw"
-    },
-    {
-     "n": "VEAZEY ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06982,
-       38.94404
-      ],
-      [
-       -77.06991,
-       38.94398
-      ],
-      [
-       -77.07241,
-       38.94398
-      ]
-     ],
-     "b": "3600-veazey-st-nw"
-    },
-    {
-     "n": "VAN NESS ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06489,
-       38.94317
-      ],
-      [
-       -77.06685,
-       38.94316
-      ],
-      [
-       -77.06771,
-       38.94306
-      ]
-     ],
-     "b": "3300-van-ness-st-nw"
-    },
-    {
      "n": "RENO RD NW",
      "k": "major",
      "p": [
       [
-       -77.07273,
-       38.9547
+       -77.07174,
+       38.94629
       ],
       [
-       -77.07295,
-       38.95507
+       -77.07211,
+       38.94671
+      ],
+      [
+       -77.07235,
+       38.9471
       ]
-     ]
-    },
-    {
-     "n": "UPTON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05533,
-       38.94447
-      ],
-      [
-       -77.05521,
-       38.94402
-      ],
-      [
-       -77.05524,
-       38.94358
-      ],
-      [
-       -77.05591,
-       38.94234
-      ],
-      [
-       -77.05605,
-       38.9422
-      ],
-      [
-       -77.05627,
-       38.9421
-      ],
-      [
-       -77.05647,
-       38.94206
-      ],
-      [
-       -77.05864,
-       38.94206
-      ]
-     ]
+     ],
+     "b": "4400-reno-rd-nw"
     },
     {
      "n": "RENO RD NW",
@@ -11630,47 +11443,18 @@
      "b": "4300-reno-rd-nw"
     },
     {
-     "n": "PORTER ST NW",
+     "n": "TILDEN ST NW",
      "k": "minor",
      "p": [
       [
-       -77.07578,
-       38.93703
+       -77.06948,
+       38.94143
       ],
       [
-       -77.07628,
-       38.93731
+       -77.07076,
+       38.9413
       ]
      ]
-    },
-    {
-     "n": "WISCONSIN AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07426,
-       38.93814
-      ],
-      [
-       -77.07504,
-       38.93955
-      ]
-     ]
-    },
-    {
-     "n": "WARREN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94479
-      ],
-      [
-       -77.07031,
-       38.94479
-      ]
-     ],
-     "b": "3600-warren-st-nw"
     },
     {
      "n": "WINDOM PL NW",
@@ -11692,92 +11476,47 @@
      "b": "3000-windom-pl-nw"
     },
     {
-     "n": "RIDGE SQ NW",
+     "n": "WINDOM PL NW",
      "k": "minor",
      "p": [
       [
-       -77.07594,
-       38.9412
+       -77.07461,
+       38.94554
       ],
       [
-       -77.07664,
-       38.94119
-      ],
-      [
-       -77.07815,
-       38.94068
-      ],
-      [
-       -77.07782,
-       38.94003
-      ],
-      [
-       -77.07731,
-       38.94022
-      ],
-      [
-       -77.07764,
-       38.94086
+       -77.07703,
+       38.94554
       ]
      ]
     },
     {
-     "n": "RODMAN ST NW",
+     "n": "PORTER ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06864,
-       38.93909
+       -77.07578,
+       38.93703
       ],
       [
-       -77.07065,
-       38.93908
+       -77.07628,
+       38.93731
       ]
      ]
     },
     {
-     "n": "QUEBEC ST NW",
-     "k": "minor",
+     "n": "RENO RD NW",
+     "k": "major",
      "p": [
       [
-       -77.06639,
-       38.93816
+       -77.07248,
+       38.94876
       ],
       [
-       -77.06864,
-       38.93816
-      ]
-     ]
-    },
-    {
-     "n": "YUMA ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06985,
-       38.94629
-      ],
-      [
-       -77.07174,
-       38.94629
+       -77.07212,
+       38.94969
       ]
      ],
-     "b": "3600-yuma-st-nw"
-    },
-    {
-     "n": "VAN NESS ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06932,
-       38.94317
-      ],
-      [
-       -77.07242,
-       38.94317
-      ]
-     ],
-     "b": "3500-van-ness-st-nw"
+     "b": "4500-reno-rd-nw"
     },
     {
      "n": "TILDEN ST NW",
@@ -11802,44 +11541,28 @@
      ]
     },
     {
-     "n": "ROWLAND PL NW",
+     "n": "SEDGWICK ST NW",
      "k": "minor",
      "p": [
       [
-       -77.06543,
-       38.93861
+       -77.06074,
+       38.9394
       ],
       [
-       -77.06646,
-       38.93859
-      ]
-     ]
-    },
-    {
-     "n": "WARREN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.94479
+       -77.0611,
+       38.93938
       ],
       [
-       -77.07461,
-       38.94479
-      ]
-     ]
-    },
-    {
-     "n": "UPTON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07651,
-       38.94222
+       -77.06199,
+       38.93958
       ],
       [
-       -77.07829,
-       38.94224
+       -77.064,
+       38.94043
+      ],
+      [
+       -77.06417,
+       38.94058
       ]
      ]
     },
@@ -11848,38 +11571,26 @@
      "k": "minor",
      "p": [
       [
-       -77.06006,
-       38.93823
+       -77.07504,
+       38.93955
       ],
       [
-       -77.06058,
-       38.93819
-      ],
-      [
-       -77.06136,
-       38.93824
-      ],
-      [
-       -77.06198,
-       38.93836
-      ],
-      [
-       -77.06269,
-       38.93857
+       -77.07564,
+       38.93935
       ]
      ]
     },
     {
-     "n": "WINDOM PL NW",
+     "n": "WARREN ST NW",
      "k": "minor",
      "p": [
       [
        -77.07461,
-       38.94554
+       38.94479
       ],
       [
-       -77.07703,
-       38.94554
+       -77.07704,
+       38.94479
       ]
      ]
     },
@@ -11920,1237 +11631,19 @@
      ]
     },
     {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07174,
-       38.94629
-      ],
-      [
-       -77.07211,
-       38.94671
-      ],
-      [
-       -77.07235,
-       38.9471
-      ]
-     ],
-     "b": "4400-reno-rd-nw"
-    },
-    {
-     "n": "QUEBEC ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06864,
-       38.93816
-      ],
-      [
-       -77.07143,
-       38.93816
-      ]
-     ]
-    },
-    {
-     "n": "VAN NESS ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94317
-      ],
-      [
-       -77.07703,
-       38.94317
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07248,
-       38.94876
-      ],
-      [
-       -77.07212,
-       38.94969
-      ]
-     ],
-     "b": "4500-reno-rd-nw"
-    },
-    {
-     "n": "WISCONSIN AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07504,
-       38.93955
-      ],
-      [
-       -77.07594,
-       38.9412
-      ]
-     ]
-    },
-    {
-     "n": "VAN NESS ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06292,
-       38.94316
-      ],
-      [
-       -77.06489,
-       38.94317
-      ]
-     ],
-     "b": "3000-van-ness-st-nw"
-    },
-    {
-     "n": "VEAZEY TER NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06172,
-       38.94448
-      ],
-      [
-       -77.06246,
-       38.94427
-      ],
-      [
-       -77.06356,
-       38.94426
-      ]
-     ]
-    },
-    {
-     "n": "SPRINGLAND LN NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06766,
-       38.94046
-      ],
-      [
-       -77.06837,
-       38.94029
-      ],
-      [
-       -77.0689,
-       38.94024
-      ],
-      [
-       -77.07035,
-       38.93991
-      ],
-      [
-       -77.07047,
-       38.93985
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07171,
-       38.95073
-      ],
-      [
-       -77.07153,
-       38.95142
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07295,
-       38.95507
-      ],
-      [
-       -77.07326,
-       38.95558
-      ],
-      [
-       -77.0737,
-       38.95616
-      ],
-      [
-       -77.07459,
-       38.95703
-      ]
-     ]
-    },
-    {
      "n": "YUMA ST NW",
      "k": "minor",
      "p": [
-      [
-       -77.06501,
-       38.94674
-      ],
-      [
-       -77.06624,
-       38.94625
-      ],
-      [
-       -77.06728,
-       38.94623
-      ],
-      [
-       -77.06765,
-       38.94626
-      ]
-     ],
-     "b": "3400-yuma-st-nw"
-    },
-    {
-     "n": "VAN NESS ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06052,
-       38.94323
-      ],
-      [
-       -77.06079,
-       38.94316
-      ],
-      [
-       -77.06292,
-       38.94316
-      ]
-     ],
-     "b": "2900-van-ness-st-nw"
-    },
-    {
-     "n": "TILDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07076,
-       38.9413
-      ],
-      [
-       -77.07242,
-       38.94123
-      ]
-     ]
-    },
-    {
-     "n": "TILDEN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06948,
-       38.94143
-      ],
-      [
-       -77.07076,
-       38.9413
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06982,
-       38.94404
-      ],
-      [
-       -77.07031,
-       38.94479
-      ]
-     ],
-     "b": "4200-reno-rd-nw"
-    },
-    {
-     "n": "YUMA ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94629
-      ],
-      [
-       -77.07703,
-       38.94629
-      ]
-     ]
-    },
-    {
-     "n": "QUEBEC PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06436,
-       38.93771
-      ],
-      [
-       -77.06521,
-       38.9377
-      ],
-      [
-       -77.06559,
-       38.93774
-      ],
-      [
-       -77.06587,
-       38.93784
-      ],
-      [
-       -77.06639,
-       38.93816
-      ]
-     ]
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06864,
-       38.93734
-      ],
-      [
-       -77.07089,
-       38.93734
-      ]
-     ]
-    },
-    {
-     "n": "WARREN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07031,
-       38.94479
-      ],
-      [
-       -77.07242,
-       38.94479
-      ]
-     ],
-     "b": "3600-warren-st-nw"
-    },
-    {
-     "n": "UPTON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06888,
-       38.94222
-      ],
-      [
-       -77.07241,
-       38.94222
-      ]
-     ],
-     "b": "3600-upton-st-nw"
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07459,
-       38.95703
-      ],
-      [
-       -77.07555,
-       38.9577
-      ]
-     ]
-    },
-    {
-     "n": "SHOEMAKER ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05275,
-       38.9397
-      ],
-      [
-       -77.0526,
-       38.94027
-      ],
-      [
-       -77.0524,
-       38.94046
-      ]
-     ]
-    },
-    {
-     "n": "RIDGE RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05217,
-       38.9558
-      ],
-      [
-       -77.05244,
-       38.95614
-      ],
-      [
-       -77.05263,
-       38.9565
-      ],
-      [
-       -77.05285,
-       38.95776
-      ]
-     ]
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.05925,
-       38.93683
-      ],
-      [
-       -77.06008,
-       38.93687
-      ],
-      [
-       -77.06107,
-       38.93716
-      ]
-     ]
-    },
-    {
-     "n": "WINDOM PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07241,
-       38.94554
-      ],
-      [
-       -77.07461,
-       38.94554
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0659,
-       38.9363
-      ],
-      [
-       -77.06623,
-       38.93676
-      ],
-      [
-       -77.06639,
-       38.93711
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.0668,
-       38.93909
-      ],
-      [
-       -77.06732,
-       38.93968
-      ],
-      [
-       -77.06766,
-       38.94046
-      ]
-     ]
-    },
-    {
-     "n": "WISCONSIN AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07594,
-       38.9412
-      ],
-      [
-       -77.07651,
-       38.94222
-      ]
-     ]
-    },
-    {
-     "n": "WINDOM PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06217,
-       38.94526
-      ],
-      [
-       -77.06297,
-       38.94531
-      ],
-      [
-       -77.06371,
-       38.94546
-      ],
-      [
-       -77.06412,
-       38.94544
-      ],
-      [
-       -77.06428,
-       38.94549
-      ]
-     ]
-    },
-    {
-     "n": "VAN NESS ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06771,
-       38.94306
-      ],
-      [
-       -77.06862,
-       38.94316
-      ],
-      [
-       -77.06932,
-       38.94317
-      ]
-     ],
-     "b": "3500-van-ness-st-nw"
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07472,
-       38.93678
-      ],
-      [
-       -77.07534,
-       38.93683
-      ],
-      [
-       -77.07578,
-       38.93703
-      ]
-     ]
-    },
-    {
-     "n": "WISCONSIN AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07315,
-       38.93608
-      ],
-      [
-       -77.0738,
-       38.93729
-      ]
-     ]
-    },
-    {
-     "n": "RODMAN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0668,
-       38.93909
-      ],
-      [
-       -77.06864,
-       38.93909
-      ]
-     ]
-    },
-    {
-     "n": "RODMAN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06269,
-       38.93857
-      ],
-      [
-       -77.06346,
-       38.93887
-      ],
-      [
-       -77.06435,
-       38.93905
-      ],
-      [
-       -77.0668,
-       38.93909
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06932,
-       38.94317
-      ],
-      [
-       -77.06982,
-       38.94404
-      ]
-     ],
-     "b": "4200-reno-rd-nw"
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06888,
-       38.94222
-      ],
-      [
-       -77.06932,
-       38.94317
-      ]
-     ],
-     "b": "4100-reno-rd-nw"
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07031,
-       38.94479
-      ],
-      [
-       -77.071,
-       38.94557
-      ]
-     ],
-     "b": "4300-reno-rd-nw"
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.05257,
-       38.93437
-      ],
-      [
-       -77.05427,
-       38.93513
-      ],
-      [
-       -77.05642,
-       38.93591
-      ],
-      [
-       -77.05761,
-       38.93624
-      ],
-      [
-       -77.05831,
-       38.93665
-      ],
-      [
-       -77.05877,
-       38.9368
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06646,
-       38.93859
-      ],
-      [
-       -77.0666,
-       38.93887
-      ],
-      [
-       -77.0668,
-       38.93909
-      ]
-     ]
-    },
-    {
-     "n": "PLATTSBURG CT NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07516,
-       38.93758
-      ],
-      [
-       -77.076,
-       38.93739
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07226,
-       38.95389
-      ],
-      [
-       -77.07273,
-       38.9547
-      ]
-     ]
-    },
-    {
-     "n": "YUMA ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07174,
-       38.94629
-      ],
-      [
-       -77.07242,
-       38.94629
-      ]
-     ]
-    },
-    {
-     "n": "QUEBEC PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06269,
-       38.93857
-      ],
-      [
-       -77.06262,
-       38.93834
-      ],
-      [
-       -77.06263,
-       38.93818
-      ],
-      [
-       -77.06272,
-       38.93804
-      ],
-      [
-       -77.06287,
-       38.93794
-      ],
-      [
-       -77.06363,
-       38.93775
-      ],
-      [
-       -77.06436,
-       38.93771
-      ]
-     ]
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.05877,
-       38.9368
-      ],
-      [
-       -77.05925,
-       38.93683
-      ]
-     ]
-    },
-    {
-     "n": "YUMA ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06765,
-       38.94626
-      ],
       [
        -77.06985,
        38.94629
-      ]
-     ],
-     "b": "3500-yuma-st-nw"
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07628,
-       38.93731
       ],
       [
-       -77.07709,
-       38.9377
-      ],
-      [
-       -77.07783,
-       38.93789
-      ]
-     ]
-    },
-    {
-     "n": "TILDEN ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06417,
-       38.94058
-      ],
-      [
-       -77.0651,
-       38.94048
-      ],
-      [
-       -77.0661,
-       38.94051
-      ],
-      [
-       -77.06736,
-       38.94072
-      ],
-      [
-       -77.06785,
-       38.94088
-      ]
-     ],
-     "b": "3000-tilden-st-nw"
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07152,
-       38.95211
-      ],
-      [
-       -77.07164,
-       38.95267
-      ],
-      [
-       -77.07191,
-       38.95329
-      ]
-     ]
-    },
-    {
-     "n": "SEDGWICK ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06074,
-       38.9394
-      ],
-      [
-       -77.0611,
-       38.93938
-      ],
-      [
-       -77.06199,
-       38.93958
-      ],
-      [
-       -77.064,
-       38.94043
-      ],
-      [
-       -77.06417,
-       38.94058
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06766,
-       38.94046
-      ],
-      [
-       -77.06785,
-       38.94088
-      ]
-     ]
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07211,
-       38.93734
-      ],
-      [
-       -77.07242,
-       38.93734
-      ]
-     ]
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07242,
-       38.93734
-      ],
-      [
-       -77.07366,
-       38.93733
-      ],
-      [
-       -77.0738,
-       38.93729
-      ]
-     ]
-    },
-    {
-     "n": "RODMAN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07504,
-       38.93955
-      ],
-      [
-       -77.07564,
-       38.93935
-      ]
-     ]
-    },
-    {
-     "n": "ROWLAND PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.06436,
-       38.93771
-      ],
-      [
-       -77.06407,
-       38.93782
-      ],
-      [
-       -77.06391,
-       38.938
-      ],
-      [
-       -77.06389,
-       38.93825
-      ],
-      [
-       -77.06404,
-       38.93847
-      ],
-      [
-       -77.06441,
-       38.93861
-      ],
-      [
-       -77.06543,
-       38.93861
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07258,
-       38.94791
-      ],
-      [
-       -77.07258,
-       38.94835
-      ],
-      [
-       -77.07248,
-       38.94876
-      ]
-     ],
-     "b": "4500-reno-rd-nw"
-    },
-    {
-     "n": "UPTON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07241,
-       38.94222
-      ],
-      [
-       -77.07461,
-       38.94222
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06639,
-       38.93816
-      ],
-      [
-       -77.06646,
-       38.93859
-      ]
-     ]
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.07212,
-       38.94969
-      ],
-      [
-       -77.07171,
-       38.95073
-      ]
-     ]
-    },
-    {
-     "n": "YUMA ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.94629
-      ],
-      [
-       -77.07461,
+       -77.07174,
        38.94629
       ]
-     ]
-    },
-    {
-     "n": "WARREN ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94479
-      ],
-      [
-       -77.07704,
-       38.94479
-      ]
-     ]
-    },
-    {
-     "n": "VAN NESS ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07242,
-       38.94317
-      ],
-      [
-       -77.07461,
-       38.94317
-      ]
-     ]
-    },
-    {
-     "n": "SPRING OF FREEDOM ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.05275,
-       38.9397
-      ],
-      [
-       -77.05453,
-       38.93979
-      ],
-      [
-       -77.05478,
-       38.93985
-      ],
-      [
-       -77.05496,
-       38.93998
-      ],
-      [
-       -77.05509,
-       38.94019
-      ],
-      [
-       -77.0551,
-       38.94037
-      ],
-      [
-       -77.05501,
-       38.94067
-      ]
-     ]
-    },
-    {
-     "n": "TILDEN ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06166,
-       38.94098
-      ],
-      [
-       -77.06271,
-       38.9409
-      ],
-      [
-       -77.06417,
-       38.94058
-      ]
-     ]
-    },
-    {
-     "n": "TILDEN ST NW",
-     "k": "major",
-     "p": [
-      [
-       -77.0577,
-       38.94097
-      ],
-      [
-       -77.05863,
-       38.94098
-      ]
-     ]
-    },
-    {
-     "n": "VEAZEY ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94398
-      ],
-      [
-       -77.07704,
-       38.94398
-      ]
-     ]
-    },
-    {
-     "n": "PORTER ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.0738,
-       38.93729
-      ],
-      [
-       -77.07419,
-       38.93715
-      ],
-      [
-       -77.07472,
-       38.93678
-      ]
-     ]
-    },
-    {
-     "n": "UPTON ST NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.07461,
-       38.94222
-      ],
-      [
-       -77.07651,
-       38.94222
-      ]
-     ]
-    },
-    {
-     "n": "WINDOM PL NW",
-     "k": "minor",
-     "p": [
-      [
-       -77.071,
-       38.94557
-      ],
-      [
-       -77.07241,
-       38.94554
-      ]
      ],
-     "b": "3600-windom-pl-nw"
-    },
-    {
-     "n": "RENO RD NW",
-     "k": "major",
-     "p": [
-      [
-       -77.06785,
-       38.94088
-      ],
-      [
-       -77.0686,
-       38.94169
-      ],
-      [
-       -77.06888,
-       38.94222
-      ]
-     ],
-     "b": "3900-reno-rd-nw"
-    },
-    {
-     "n": "WISCONSIN AVE NW",
-     "k": "major",
-     "p": [
-      [
-       -77.0738,
-       38.93729
-      ],
-      [
-       -77.07426,
-       38.93814
-      ]
-     ]
+     "b": "3600-yuma-st-nw"
     },
     {
      "n": "QUEBEC ST NW",
@@ -13215,6 +11708,1469 @@
       [
        -77.05877,
        38.9368
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07152,
+       38.95211
+      ],
+      [
+       -77.07164,
+       38.95267
+      ],
+      [
+       -77.07191,
+       38.95329
+      ]
+     ]
+    },
+    {
+     "n": "TILDEN PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05359,
+       38.94199
+      ],
+      [
+       -77.05413,
+       38.94221
+      ]
+     ]
+    },
+    {
+     "n": "TILDEN ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06417,
+       38.94058
+      ],
+      [
+       -77.0651,
+       38.94048
+      ],
+      [
+       -77.0661,
+       38.94051
+      ],
+      [
+       -77.06736,
+       38.94072
+      ],
+      [
+       -77.06785,
+       38.94088
+      ]
+     ],
+     "b": "3000-tilden-st-nw"
+    },
+    {
+     "n": "RODMAN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06864,
+       38.93909
+      ],
+      [
+       -77.07065,
+       38.93908
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07212,
+       38.94969
+      ],
+      [
+       -77.07171,
+       38.95073
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07211,
+       38.93734
+      ],
+      [
+       -77.07242,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "QUEBEC PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06269,
+       38.93857
+      ],
+      [
+       -77.06262,
+       38.93834
+      ],
+      [
+       -77.06263,
+       38.93818
+      ],
+      [
+       -77.06272,
+       38.93804
+      ],
+      [
+       -77.06287,
+       38.93794
+      ],
+      [
+       -77.06363,
+       38.93775
+      ],
+      [
+       -77.06436,
+       38.93771
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07235,
+       38.9471
+      ],
+      [
+       -77.07251,
+       38.94751
+      ],
+      [
+       -77.07258,
+       38.94791
+      ]
+     ],
+     "b": "4400-reno-rd-nw"
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06646,
+       38.93859
+      ],
+      [
+       -77.0666,
+       38.93887
+      ],
+      [
+       -77.0668,
+       38.93909
+      ]
+     ]
+    },
+    {
+     "n": "UPTON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05864,
+       38.94206
+      ],
+      [
+       -77.06209,
+       38.94206
+      ],
+      [
+       -77.06226,
+       38.94202
+      ]
+     ],
+     "b": "2900-upton-st-nw"
+    },
+    {
+     "n": "VAN NESS ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06771,
+       38.94306
+      ],
+      [
+       -77.06862,
+       38.94316
+      ],
+      [
+       -77.06932,
+       38.94317
+      ]
+     ],
+     "b": "3500-van-ness-st-nw"
+    },
+    {
+     "n": "SHOEMAKER ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05275,
+       38.9397
+      ],
+      [
+       -77.0526,
+       38.94027
+      ],
+      [
+       -77.0524,
+       38.94046
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07628,
+       38.93731
+      ],
+      [
+       -77.07709,
+       38.9377
+      ],
+      [
+       -77.07783,
+       38.93789
+      ]
+     ]
+    },
+    {
+     "n": "VAN NESS ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06489,
+       38.94317
+      ],
+      [
+       -77.06685,
+       38.94316
+      ],
+      [
+       -77.06771,
+       38.94306
+      ]
+     ],
+     "b": "3300-van-ness-st-nw"
+    },
+    {
+     "n": "RODMAN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06006,
+       38.93823
+      ],
+      [
+       -77.06058,
+       38.93819
+      ],
+      [
+       -77.06136,
+       38.93824
+      ],
+      [
+       -77.06198,
+       38.93836
+      ],
+      [
+       -77.06269,
+       38.93857
+      ]
+     ]
+    },
+    {
+     "n": "YUMA ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94629
+      ],
+      [
+       -77.07703,
+       38.94629
+      ]
+     ]
+    },
+    {
+     "n": "UPTON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94222
+      ],
+      [
+       -77.07651,
+       38.94222
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.05925,
+       38.93683
+      ],
+      [
+       -77.06008,
+       38.93687
+      ],
+      [
+       -77.06107,
+       38.93716
+      ]
+     ]
+    },
+    {
+     "n": "WARREN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07242,
+       38.94479
+      ],
+      [
+       -77.07461,
+       38.94479
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07242,
+       38.93734
+      ],
+      [
+       -77.07366,
+       38.93733
+      ],
+      [
+       -77.0738,
+       38.93729
+      ]
+     ]
+    },
+    {
+     "n": "VEAZEY TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06356,
+       38.94426
+      ],
+      [
+       -77.06373,
+       38.94432
+      ],
+      [
+       -77.06465,
+       38.94432
+      ]
+     ],
+     "b": "3100-veazey-ter-nw"
+    },
+    {
+     "n": "WINDOM PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.071,
+       38.94557
+      ],
+      [
+       -77.07241,
+       38.94554
+      ]
+     ],
+     "b": "3600-windom-pl-nw"
+    },
+    {
+     "n": "WISCONSIN AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07426,
+       38.93814
+      ],
+      [
+       -77.07504,
+       38.93955
+      ]
+     ]
+    },
+    {
+     "n": "YUMA ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06765,
+       38.94626
+      ],
+      [
+       -77.06985,
+       38.94629
+      ]
+     ],
+     "b": "3500-yuma-st-nw"
+    },
+    {
+     "n": "VAN NESS ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06292,
+       38.94316
+      ],
+      [
+       -77.06489,
+       38.94317
+      ]
+     ],
+     "b": "3000-van-ness-st-nw"
+    },
+    {
+     "n": "WARREN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07031,
+       38.94479
+      ],
+      [
+       -77.07242,
+       38.94479
+      ]
+     ],
+     "b": "3600-warren-st-nw"
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07295,
+       38.95507
+      ],
+      [
+       -77.07326,
+       38.95558
+      ],
+      [
+       -77.0737,
+       38.95616
+      ],
+      [
+       -77.07459,
+       38.95703
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06639,
+       38.93734
+      ],
+      [
+       -77.06864,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07171,
+       38.95073
+      ],
+      [
+       -77.07153,
+       38.95142
+      ]
+     ]
+    },
+    {
+     "n": "ROWLAND PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06543,
+       38.93861
+      ],
+      [
+       -77.06646,
+       38.93859
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07226,
+       38.95389
+      ],
+      [
+       -77.07273,
+       38.9547
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06785,
+       38.94088
+      ],
+      [
+       -77.0686,
+       38.94169
+      ],
+      [
+       -77.06888,
+       38.94222
+      ]
+     ],
+     "b": "3900-reno-rd-nw"
+    },
+    {
+     "n": "PLATTSBURG CT NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07516,
+       38.93758
+      ],
+      [
+       -77.076,
+       38.93739
+      ]
+     ]
+    },
+    {
+     "n": "WISCONSIN AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07504,
+       38.93955
+      ],
+      [
+       -77.07594,
+       38.9412
+      ]
+     ]
+    },
+    {
+     "n": "RODMAN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0668,
+       38.93909
+      ],
+      [
+       -77.06864,
+       38.93909
+      ]
+     ]
+    },
+    {
+     "n": "YUMA ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07174,
+       38.94629
+      ],
+      [
+       -77.07242,
+       38.94629
+      ]
+     ]
+    },
+    {
+     "n": "WISCONSIN AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.0738,
+       38.93729
+      ],
+      [
+       -77.07426,
+       38.93814
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07031,
+       38.94479
+      ],
+      [
+       -77.071,
+       38.94557
+      ]
+     ],
+     "b": "4300-reno-rd-nw"
+    },
+    {
+     "n": "TILDEN ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.0577,
+       38.94097
+      ],
+      [
+       -77.05863,
+       38.94098
+      ]
+     ]
+    },
+    {
+     "n": "ROWLAND PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06436,
+       38.93771
+      ],
+      [
+       -77.06407,
+       38.93782
+      ],
+      [
+       -77.06391,
+       38.938
+      ],
+      [
+       -77.06389,
+       38.93825
+      ],
+      [
+       -77.06404,
+       38.93847
+      ],
+      [
+       -77.06441,
+       38.93861
+      ],
+      [
+       -77.06543,
+       38.93861
+      ]
+     ]
+    },
+    {
+     "n": "YUMA ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06501,
+       38.94674
+      ],
+      [
+       -77.06624,
+       38.94625
+      ],
+      [
+       -77.06728,
+       38.94623
+      ],
+      [
+       -77.06765,
+       38.94626
+      ]
+     ],
+     "b": "3400-yuma-st-nw"
+    },
+    {
+     "n": "RIDGE RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05217,
+       38.9558
+      ],
+      [
+       -77.05244,
+       38.95614
+      ],
+      [
+       -77.05263,
+       38.9565
+      ],
+      [
+       -77.05285,
+       38.95776
+      ]
+     ]
+    },
+    {
+     "n": "PLATTSBURG CT NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.076,
+       38.93739
+      ],
+      [
+       -77.07628,
+       38.93731
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06982,
+       38.94404
+      ],
+      [
+       -77.07031,
+       38.94479
+      ]
+     ],
+     "b": "4200-reno-rd-nw"
+    },
+    {
+     "n": "QUEBEC ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07242,
+       38.93816
+      ],
+      [
+       -77.07426,
+       38.93814
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0738,
+       38.93729
+      ],
+      [
+       -77.07419,
+       38.93715
+      ],
+      [
+       -77.07472,
+       38.93678
+      ]
+     ]
+    },
+    {
+     "n": "VEAZEY TER NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06172,
+       38.94448
+      ],
+      [
+       -77.06246,
+       38.94427
+      ],
+      [
+       -77.06356,
+       38.94426
+      ]
+     ]
+    },
+    {
+     "n": "WARREN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06985,
+       38.94479
+      ],
+      [
+       -77.07031,
+       38.94479
+      ]
+     ],
+     "b": "3600-warren-st-nw"
+    },
+    {
+     "n": "UPTON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07241,
+       38.94222
+      ],
+      [
+       -77.07461,
+       38.94222
+      ]
+     ]
+    },
+    {
+     "n": "TILDEN ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06166,
+       38.94098
+      ],
+      [
+       -77.06271,
+       38.9409
+      ],
+      [
+       -77.06417,
+       38.94058
+      ]
+     ]
+    },
+    {
+     "n": "RIDGE SQ NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07594,
+       38.9412
+      ],
+      [
+       -77.07664,
+       38.94119
+      ],
+      [
+       -77.07815,
+       38.94068
+      ],
+      [
+       -77.07782,
+       38.94003
+      ],
+      [
+       -77.07731,
+       38.94022
+      ],
+      [
+       -77.07764,
+       38.94086
+      ]
+     ]
+    },
+    {
+     "n": "TILDEN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07076,
+       38.9413
+      ],
+      [
+       -77.07242,
+       38.94123
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07273,
+       38.9547
+      ],
+      [
+       -77.07295,
+       38.95507
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07153,
+       38.95142
+      ],
+      [
+       -77.07152,
+       38.95211
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06864,
+       38.93734
+      ],
+      [
+       -77.07089,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "VAN NESS ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06932,
+       38.94317
+      ],
+      [
+       -77.07242,
+       38.94317
+      ]
+     ],
+     "b": "3500-van-ness-st-nw"
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.0668,
+       38.93909
+      ],
+      [
+       -77.06732,
+       38.93968
+      ],
+      [
+       -77.06766,
+       38.94046
+      ]
+     ]
+    },
+    {
+     "n": "WISCONSIN AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07651,
+       38.94222
+      ],
+      [
+       -77.07703,
+       38.94317
+      ]
+     ]
+    },
+    {
+     "n": "VAN NESS ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07242,
+       38.94317
+      ],
+      [
+       -77.07461,
+       38.94317
+      ]
+     ]
+    },
+    {
+     "n": "UPTON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05533,
+       38.94447
+      ],
+      [
+       -77.05521,
+       38.94402
+      ],
+      [
+       -77.05524,
+       38.94358
+      ],
+      [
+       -77.05591,
+       38.94234
+      ],
+      [
+       -77.05605,
+       38.9422
+      ],
+      [
+       -77.05627,
+       38.9421
+      ],
+      [
+       -77.05647,
+       38.94206
+      ],
+      [
+       -77.05864,
+       38.94206
+      ]
+     ]
+    },
+    {
+     "n": "VEAZEY ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94398
+      ],
+      [
+       -77.07704,
+       38.94398
+      ]
+     ]
+    },
+    {
+     "n": "YUMA ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07242,
+       38.94629
+      ],
+      [
+       -77.07461,
+       38.94629
+      ]
+     ]
+    },
+    {
+     "n": "WINDOM PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07241,
+       38.94554
+      ],
+      [
+       -77.07461,
+       38.94554
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07258,
+       38.94791
+      ],
+      [
+       -77.07258,
+       38.94835
+      ],
+      [
+       -77.07248,
+       38.94876
+      ]
+     ],
+     "b": "4500-reno-rd-nw"
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.05257,
+       38.93437
+      ],
+      [
+       -77.05427,
+       38.93513
+      ],
+      [
+       -77.05642,
+       38.93591
+      ],
+      [
+       -77.05761,
+       38.93624
+      ],
+      [
+       -77.05831,
+       38.93665
+      ],
+      [
+       -77.05877,
+       38.9368
+      ]
+     ]
+    },
+    {
+     "n": "VAN NESS ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07461,
+       38.94317
+      ],
+      [
+       -77.07703,
+       38.94317
+      ]
+     ]
+    },
+    {
+     "n": "QUEBEC ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06864,
+       38.93816
+      ],
+      [
+       -77.07143,
+       38.93816
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07472,
+       38.93678
+      ],
+      [
+       -77.07534,
+       38.93683
+      ],
+      [
+       -77.07578,
+       38.93703
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06639,
+       38.93816
+      ],
+      [
+       -77.06646,
+       38.93859
+      ]
+     ]
+    },
+    {
+     "n": "WISCONSIN AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07315,
+       38.93608
+      ],
+      [
+       -77.0738,
+       38.93729
+      ]
+     ]
+    },
+    {
+     "n": "WINDOM PL NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06217,
+       38.94526
+      ],
+      [
+       -77.06297,
+       38.94531
+      ],
+      [
+       -77.06371,
+       38.94546
+      ],
+      [
+       -77.06412,
+       38.94544
+      ],
+      [
+       -77.06428,
+       38.94549
+      ]
+     ]
+    },
+    {
+     "n": "RODMAN ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06269,
+       38.93857
+      ],
+      [
+       -77.06346,
+       38.93887
+      ],
+      [
+       -77.06435,
+       38.93905
+      ],
+      [
+       -77.0668,
+       38.93909
+      ]
+     ]
+    },
+    {
+     "n": "UPTON ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07651,
+       38.94222
+      ],
+      [
+       -77.07829,
+       38.94224
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.0659,
+       38.9363
+      ],
+      [
+       -77.06623,
+       38.93676
+      ],
+      [
+       -77.06639,
+       38.93711
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06932,
+       38.94317
+      ],
+      [
+       -77.06982,
+       38.94404
+      ]
+     ],
+     "b": "4200-reno-rd-nw"
+    },
+    {
+     "n": "WISCONSIN AVE NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07594,
+       38.9412
+      ],
+      [
+       -77.07651,
+       38.94222
+      ]
+     ]
+    },
+    {
+     "n": "SPRINGLAND LN NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.06766,
+       38.94046
+      ],
+      [
+       -77.06837,
+       38.94029
+      ],
+      [
+       -77.0689,
+       38.94024
+      ],
+      [
+       -77.07035,
+       38.93991
+      ],
+      [
+       -77.07047,
+       38.93985
+      ]
+     ]
+    },
+    {
+     "n": "SPRING OF FREEDOM ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.05275,
+       38.9397
+      ],
+      [
+       -77.05453,
+       38.93979
+      ],
+      [
+       -77.05478,
+       38.93985
+      ],
+      [
+       -77.05496,
+       38.93998
+      ],
+      [
+       -77.05509,
+       38.94019
+      ],
+      [
+       -77.0551,
+       38.94037
+      ],
+      [
+       -77.05501,
+       38.94067
+      ]
+     ]
+    },
+    {
+     "n": "PORTER ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.06107,
+       38.93716
+      ],
+      [
+       -77.06189,
+       38.93732
+      ],
+      [
+       -77.06308,
+       38.93739
+      ],
+      [
+       -77.0636,
+       38.93734
+      ],
+      [
+       -77.06436,
+       38.93713
+      ],
+      [
+       -77.06468,
+       38.9371
+      ],
+      [
+       -77.06578,
+       38.93731
+      ],
+      [
+       -77.06639,
+       38.93734
+      ]
+     ]
+    },
+    {
+     "n": "TILDEN ST NW",
+     "k": "major",
+     "p": [
+      [
+       -77.05863,
+       38.94098
+      ],
+      [
+       -77.06166,
+       38.94098
+      ]
+     ],
+     "b": "2900-tilden-st-nw"
+    },
+    {
+     "n": "QUEBEC ST NW",
+     "k": "minor",
+     "p": [
+      [
+       -77.07143,
+       38.93816
+      ],
+      [
+       -77.07242,
+       38.93816
+      ]
+     ]
+    },
+    {
+     "n": "RENO RD NW",
+     "k": "major",
+     "p": [
+      [
+       -77.07459,
+       38.95703
+      ],
+      [
+       -77.07555,
+       38.9577
       ]
      ]
     }
@@ -13613,10 +13569,10 @@
     "hundred": 4500,
     "street": "32ND ST NW",
     "name": "4500 block of 32nd St NW",
-    "from": "Albemarle St NW",
+    "from": "Appleton St NW",
     "to": "Brandywine St NW",
-    "lat": 38.94841,
-    "lon": -77.06445,
+    "lat": 38.94929,
+    "lon": -77.06425,
     "major": false,
     "snow_emergency": false,
     "speed": null,
@@ -13624,7 +13580,7 @@
     "protected_bike_lane": false,
     "bus_lane": false,
     "slow_street": false,
-    "pavement": "Excellent",
+    "pavement": "Good",
     "pavement_checked": "2023",
     "smd": "3F02",
     "trash_day": "Monday",
@@ -13871,9 +13827,9 @@
     "hundred": 4400,
     "street": "36TH ST NW",
     "name": "4400 block of 36th St NW",
-    "from": "Yuma St NW",
+    "from": "Alton Pl NW",
     "to": "Albemarle St NW",
-    "lat": 38.94669,
+    "lat": 38.9475,
     "lon": -77.06985,
     "major": false,
     "snow_emergency": false,
@@ -13882,7 +13838,7 @@
     "protected_bike_lane": false,
     "bus_lane": false,
     "slow_street": true,
-    "pavement": "Excellent",
+    "pavement": "Fair",
     "pavement_checked": "2023",
     "smd": "3F01",
     "trash_day": "Monday",
@@ -14043,10 +13999,10 @@
     "hundred": 4200,
     "street": "37TH ST NW",
     "name": "4200 block of 37th St NW",
-    "from": "Van Ness St NW",
+    "from": "Veazey St NW",
     "to": "Warren St NW",
-    "lat": 38.94358,
-    "lon": -77.07241,
+    "lat": 38.94438,
+    "lon": -77.07242,
     "major": false,
     "snow_emergency": false,
     "speed": 15,
@@ -14054,7 +14010,7 @@
     "protected_bike_lane": false,
     "bus_lane": false,
     "slow_street": false,
-    "pavement": "Fair",
+    "pavement": "Poor",
     "pavement_checked": "2023",
     "smd": "3E05",
     "trash_day": "Monday",
@@ -15161,10 +15117,10 @@
     "hundred": 4200,
     "street": "CONNECTICUT AVE NW",
     "name": "4200 block of Connecticut Ave NW",
-    "from": "Van Ness St NW",
+    "from": "Veazey Ter NW",
     "to": "Windom Pl NW",
-    "lat": 38.94371,
-    "lon": -77.06324,
+    "lat": 38.94487,
+    "lon": -77.06392,
     "major": true,
     "snow_emergency": true,
     "speed": 25,
@@ -15174,10 +15130,10 @@
     "slow_street": false,
     "pavement": "Excellent",
     "pavement_checked": "2022",
-    "smd": "3F05",
+    "smd": "3F03",
     "trash_day": "Monday",
     "recycling_day": "Monday",
-    "leaf_zone": "3A",
+    "leaf_zone": "3C",
     "leaf_done": false,
     "schools": {
      "elementary": "dcps_258",
@@ -15247,10 +15203,10 @@
     "hundred": 4500,
     "street": "CONNECTICUT AVE NW",
     "name": "4500 block of Connecticut Ave NW",
-    "from": "Appleton St NW",
+    "from": "Albemarle St NW",
     "to": "Brandywine St NW",
-    "lat": 38.94926,
-    "lon": -77.06647,
+    "lat": 38.94837,
+    "lon": -77.06595,
     "major": true,
     "snow_emergency": true,
     "speed": 30,
@@ -15462,10 +15418,10 @@
     "hundred": 3000,
     "street": "GATES RD NW",
     "name": "3000 block of Gates Rd NW",
-    "from": "31st St NW",
+    "from": "30th St NW / Brandywine St NW",
     "to": "Chesapeake St NW",
-    "lat": 38.95048,
-    "lon": -77.06362,
+    "lat": 38.95,
+    "lon": -77.06225,
     "major": false,
     "snow_emergency": false,
     "speed": null,
@@ -15473,8 +15429,8 @@
     "protected_bike_lane": false,
     "bus_lane": false,
     "slow_street": false,
-    "pavement": "Good",
-    "pavement_checked": "2023",
+    "pavement": null,
+    "pavement_checked": null,
     "smd": "3F02",
     "trash_day": "Monday",
     "recycling_day": "Monday",
@@ -15549,7 +15505,7 @@
     "street": "INTERNATIONAL CT NW",
     "name": "3500 block of International Ct NW",
     "from": "International Dr NW / Van Ness St NW",
-    "to": "Dead End",
+    "to": "International Ct NW",
     "lat": 38.94418,
     "lon": -77.06776,
     "major": false,
@@ -16076,10 +16032,10 @@
     "hundred": 4400,
     "street": "RENO RD NW",
     "name": "4400 block of Reno Rd NW",
-    "from": "Alton Pl NW",
+    "from": "Yuma St NW",
     "to": "Albemarle St NW",
-    "lat": 38.94749,
-    "lon": -77.0725,
+    "lat": 38.94667,
+    "lon": -77.07208,
     "major": true,
     "snow_emergency": false,
     "speed": 25,
@@ -16087,7 +16043,7 @@
     "protected_bike_lane": false,
     "bus_lane": false,
     "slow_street": false,
-    "pavement": "Poor",
+    "pavement": "Excellent",
     "pavement_checked": "2023",
     "smd": "3E05",
     "trash_day": "Monday",
@@ -16463,20 +16419,20 @@
     "hundred": 3500,
     "street": "VAN NESS ST NW",
     "name": "3500 block of Van Ness St NW",
-    "from": "Reno Rd NW",
+    "from": "International Ct NW / International Dr NW",
     "to": "37th St NW",
-    "lat": 38.94317,
-    "lon": -77.07087,
+    "lat": 38.94315,
+    "lon": -77.06851,
     "major": false,
     "snow_emergency": false,
     "speed": 20,
-    "bike_lanes": 0,
+    "bike_lanes": 3,
     "protected_bike_lane": true,
     "bus_lane": false,
     "slow_street": false,
     "pavement": "Good",
     "pavement_checked": "2023",
-    "smd": "3F01",
+    "smd": "3F05",
     "trash_day": "Monday",
     "recycling_day": "Monday",
     "leaf_zone": "3C",
@@ -16592,10 +16548,10 @@
     "hundred": 3600,
     "street": "WARREN ST NW",
     "name": "3600 block of Warren St NW",
-    "from": "36th St NW",
+    "from": "Reno Rd NW",
     "to": "37th St NW",
     "lat": 38.94479,
-    "lon": -77.07008,
+    "lon": -77.07136,
     "major": false,
     "snow_emergency": false,
     "speed": 20,
@@ -16848,7 +16804,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-26T07:39:46Z",
+  "generated_at": "2026-12-27T07:39:35Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
