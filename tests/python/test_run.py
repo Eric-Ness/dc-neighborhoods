@@ -206,6 +206,14 @@ class BuildAndCheck(Case):
     def test_a_confirmed_zero_passes(self):
         self.assertNotIn("no permits", "\n".join(self.check(self.build(fetch_permits=([], True)))))
 
+    def test_check_reports_a_missing_boundary_or_a_file_from_another_run(self):
+        data = self.build(fetch_smds=[])
+        data["boundary"] = {"rings": []}
+        self.check(data)
+        text = "\n".join(run.check({"petworth": {**data, "generated_at": "later"}}))
+        for want in ("no SMDs", "empty boundary", "does not match this run"):
+            self.assertIn(want, text)
+
 
 if __name__ == "__main__":
     unittest.main()

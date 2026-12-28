@@ -165,6 +165,39 @@ class Build(Case):
         for want in ("outside the window", "extra fields", "incomplete", "farmers market list not read"):
             self.assertIn(want, text)
 
+    def test_a_later_page_down_keeps_the_earlier_ones(self):
+        def event(title, start):
+            return {"title": title, "start_date": start}
+        self.pages["page=2"] = TimeoutError()
+        self.pages["brightwoodcommunity"] = json.dumps({"total_pages": 2, "events": [event("Meeting", "2026-12-22 19:00:00"), event("No date", "soon")]}).encode()
+        rows, state = events.build_tribe("bca", TODAY)
+        self.assertEqual((state, [r["title"] for r in rows]), ("ok", ["Meeting"]))
+        self.assertEqual(self.slept, [10, 10])  # this site asks for ten seconds between requests
+
+    def test_calendars_down_are_named_on_the_page(self):
+        self.oanc()
+        for slug, name in (("brightwood", "Brightwood Community Association"), ("tenleytown", "Tenleytown Main Street")):
+            got = self.build(slug)
+            self.assertIn((name, "error: TimeoutError"), [(c["name"], c["state"]) for c in got["calendars"]])
+            self.assertEqual(events.check(got), [])
+
+    def test_anc_agenda_feed(self):
+        self.assertEqual(events.build_anc("friendshipheights", TODAY), ([], "error: TimeoutError"))
+        item = "<item><title>{}</title><link>https://anc3e.org/{}</link><pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate></item>"
+        self.pages["anc3e.org"] = f"<rss>{item.format('Snow news', 1)}{item.format('January 14, 2027 Meeting Agenda', 2)}</rss>".encode()
+        self.assertEqual([e["url"] for e in events.build_anc("friendshipheights", TODAY)[0]], ["https://anc3e.org/2"])
+
+
+class Previous(Case):
+    def test_last_nights_page(self):
+        root = self.project(events)
+        self.assertEqual(events.previous("petworth"), {})
+        (root / "site" / "src" / "data" / "petworth.json").write_text('{"events": {"today": "2026-12-20"}}', encoding="utf-8")
+        self.assertEqual(events.previous("petworth"), {"today": "2026-12-20"})
+
+    def test_check_names_what_is_missing(self):
+        self.assertIn("events: missing calendars", events.check({}))
+
 
 if __name__ == "__main__":
     unittest.main()

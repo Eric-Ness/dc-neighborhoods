@@ -1,4 +1,5 @@
 import io
+import json
 import re
 import unittest
 import urllib.error
@@ -76,6 +77,13 @@ class Robots(Case):
         with self.assertRaises(news.CrawlDelayed):
             news.fetch("https://x.org/2")
         self.assertEqual(self.slept, [])
+
+    def test_an_unreachable_robots_file_does_not_stop_us(self):
+        self.patch("urllib.request.urlopen", lambda *a, **kw: (_ for _ in ()).throw(TimeoutError()))
+        self.assertTrue(news.allowed("https://x.org/feed"))
+
+    def test_lines_that_are_not_rules_are_skipped(self):
+        self.assertEqual(news.parse_crawl_delay("hello\nUser-agent: *\nCrawl-delay: 4"), 4)
 
 
 RSS = b"""<?xml version="1.0"?><rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel>
@@ -161,6 +169,22 @@ class Headlines(Case):
         self.assertEqual(len(items), 1)
         self.assertEqual([s["state"] for s in status], ["error: TimeoutError", "skipped: robots.txt", "partial"])
 
+    def test_an_outlet_whose_first_page_failed_is_partial(self):
+        _, status = self.build([("Half", "down", "h", "all"), ("Half", "a", "h", "all")], texts={"a": self.feed(("Story", "x/1", -1))})
+        self.assertEqual((status[0]["state"], status[0]["matched"]), ("partial", 1))
+
+    def test_a_namesake_elsewhere_is_left_out_unless_the_story_is_local(self):
+        self.patch_on(news, "TERMS", {})
+        feeds = [("A", "a", "h", "match")]
+        texts = {"a": self.feed(("Petworth House, England", "x/1", -1), ("Petworth House, England, and Upshur Street", "x/2", -2))}
+        original = self.patch_on
+
+        def patch_on(obj, name, new):
+            return original(obj, name, {"petworth": (re.compile("England"), re.compile("Upshur"))} if name == "NOT_HERE" else new)
+        self.patch_on = patch_on
+        items, _ = self.build(feeds, texts=texts)
+        self.assertEqual([i["url"] for i in items], ["https://x/2"])
+
 
 def lic(number, name="Bar", address="1 A ST NW"):
     return {"LICENSE": number, "TRADE_NAME": name, "ADDRESS": address, "TYPE": "Restaurant", "STATUS": "Active", "CANCELLATION_DATE": None}
@@ -222,6 +246,26 @@ class Check(unittest.TestCase):
         for want in ("no active liquor licenses", "extra fields", "only 0 of 3"):
             self.assertIn(want, errors)
         self.assertEqual(news.check({}), [f"news: missing {k}" for k in ("generated_at", "sources", "outlets", "items", "licenses")])
+
+
+class Section(Case):
+    def test_build_starts_from_last_nights_page(self):
+        root = self.project(news)
+        self.patch_on(news, "FEEDS", {"petworth": [("Paper", "u", "https://paper", "all")]})
+        self.patch_on(news, "allowed", lambda url: False)
+        self.patch_on(dcdata, "query_features", lambda layer, *a: [lic("ABRA-131000")] if layer == news.LICENSES else [])
+        page = root / "site" / "src" / "data" / "petworth.json"
+        old = {"title": "Kept", "url": "https://x/9", "source": "Paper", "published": iso(ms(-5)), "first_seen": iso(ms(-5))}
+        for text, want in ((None, []), ("not json", []), (json.dumps({"news": {"items": [old]}}), ["Kept"])):
+            if text:
+                page.write_text(text, encoding="utf-8")
+            got = news.build(SQUARE, {"slug": "petworth"}, NOW)
+            self.assertEqual([i["title"] for i in got["items"]], want)
+        self.assertEqual((got["outlets"][0]["state"], got["licenses"]["active"]), ("skipped: robots.txt", 1))
+        self.assertIn({"name": "Paper", "url": "https://paper"}, got["sources"])
+
+    def test_check_catches_a_story_without_a_link(self):
+        self.assertIn("news: incomplete item None", news.check({**Check.GOOD, "items": [{"title": "t"}]}))
 
 
 if __name__ == "__main__":

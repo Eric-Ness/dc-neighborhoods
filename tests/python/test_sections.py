@@ -96,6 +96,39 @@ class Homes(Case):
         for want in ("house.median_12mo implausible", "last_60d.count is zero", "inconsistent", "not newest first", "forbidden key"):
             self.assertIn(want, text)
 
+    def test_long_lists_are_paged(self):
+        self.dc(lambda u, p: features([{"SSL": str(p["resultOffset"])}], exceededTransferLimit=p["resultOffset"] < 2))
+        self.assertEqual([r["SSL"] for r in homes._query("L", "1=1", ["SSL"])], ["0", "1", "2"])
+
+    def test_boundary_fit_falls_back_to_the_last_measurement(self):
+        root = self.project(homes)
+        self.patch_on(dcdata, "resolve_yearly_layer", lambda t, y: f"https://{t}/0")
+        self.dc(lambda u, p: features([]))
+        hood = {"slug": "petworth", "name": "Petworth"}
+        got = homes.build(SQUARE, hood, NOW)
+        self.assertEqual(got["boundary_fit"], {})
+        self.assertIn("could not be measured", got["area_note"])
+        fit = {"squares": 9, "area_parcels": 1200, "area_share_inside": .9, "boundary_share_in_area": .8}
+        (root / "site" / "src" / "data" / "petworth.json").write_text(json.dumps({"homes": {"boundary_fit": fit}}), encoding="utf-8")
+        got = homes.build(SQUARE, hood, NOW)
+        self.assertEqual(got["boundary_fit"], {**fit, "measured": "an earlier run"})
+        self.assertIn("90% of the 1,200", got["area_note"])
+
+    def test_a_neighborhood_without_a_tax_area_is_an_error(self):
+        with self.assertRaisesRegex(KeyError, "add it to HOODS"):
+            homes.build(SQUARE, {"slug": "elsewhere"}, NOW)
+
+    def test_check_more(self):
+        self.assertIn("missing by_month", homes.check({}))
+        kind = {"median_12mo": 500_000, "count_12mo": 5, "median_prev_12mo": 500_000, "count_prev_12mo": 5}
+        good = {"generated_at": 1, "sources": [{"name": "a", "url": "b"}], "area_note": "", "house": kind, "condo": kind,
+                "last_60d": {"count": 1, "median": 500_000, "median_ppsf": 500}, "above_assessment_12mo": {"n": 1, "of": 2}, "by_month_basis": "",
+                "by_month": [{"median": 500_000, "month": "m"}] * 12, "recent_sales": [{"date": "2026-01-01"}]}
+        self.assertEqual(homes.check(good), [])
+        for change, want in (({"sources": [{"name": "a"}]}, "sources incomplete"), ({"last_60d": {**good["last_60d"], "median_ppsf": 9}}, "median_ppsf implausible"),
+                             ({"recent_sales": []}, "recent_sales is empty"), ({"recent_sales": good["recent_sales"] * (homes.RECENT_CAP + 1)}, "over cap")):
+            self.assertIn(want, "\n".join(homes.check({**good, **change})))
+
 
 class Streets(Case):
     def test_block_never_shows_a_house_number(self):
@@ -161,6 +194,41 @@ class Streets(Case):
         for want in ("missing generated_at", "active_this_week is zero", "trees.total is zero", "service has 0 rows"):
             self.assertIn(want, text)
 
+    def test_missing_layers_are_errors(self):
+        self.patch_on(dcdata, "resolve_yearly_layer", lambda t, y: None)
+        with self.assertRaisesRegex(RuntimeError, "layer not found"):
+            streets._find_layer("t")
+        with self.assertRaisesRegex(RuntimeError, "no 311 layer"):
+            streets.build_service(SQUARE, NOW)
+
+    def test_no_closed_requests(self):
+        self.patch_on(dcdata, "resolve_yearly_layer", lambda t, y: "https://sr" if y == 2026 else None)
+        self.dc(lambda u, p: features([]))
+        self.assertEqual(streets.build_service(SQUARE, NOW), ([], ["https://sr"]))
+
+    def test_311_answers_are_paged(self):
+        self.patch_on(dcdata, "resolve_yearly_layer", lambda t, y: "https://sr" if y == 2026 else None)
+
+        def answer(url, p):
+            if "outStatistics" in p:
+                return features([])
+            i = p["resultOffset"]
+            return features([{"SERVICEREQUESTID": str(i), "SERVICECODEDESCRIPTION": "A", "ADDDATE": ms(-9), "RESOLUTIONDATE": ms(-9 + i),
+                              "LATITUDE": IN_LAT, "LONGITUDE": IN_LON}], exceededTransferLimit=i < 2)
+        self.dc(answer)
+        self.assertEqual(streets.build_service(SQUARE, NOW)[0], [{"type": "A", "median_days": 1, "city_median_days": None, "closed_n": 3}])
+
+    def test_quantiles_inside_a_boundary(self):
+        self.dc(lambda u, p: features([]))
+        streets._quantile_stats("L", "1=1", SQUARE)
+        self.assertIn("geometry", self.calls[0][1])
+
+    def test_check_more(self):
+        text = "\n".join(streets.check({"curb": {"upcoming": [{"block": "x"}] * (streets.UPCOMING_CAP + 1)}, "service": [{"type": "A", "median_days": -1}],
+                                        "trees": {"list": [{"APPLICANT": 1, "OWNER": 1, "OWNERNAME": 1, "OWNER_NAME": 1}]}}))
+        for want in ("over cap", "service A: bad median_days -1", "service A: bad city_median_days None", "forbidden key"):
+            self.assertIn(want, text)
+
 
 class Blocks(Case):
     def test_names(self):
@@ -214,6 +282,25 @@ class Blocks(Case):
         self.assertEqual(len(got["basemap"]["streets"]), 5)
         self.assertEqual(blocks.check(got), ["only 2 blocks"])
 
+    def test_a_school_without_an_address_keeps_its_zone_name_and_lists_are_paged(self):
+        def answer(url, p):
+            if url == f"{blocks.SCHOOLS}/query":
+                return features([])
+            got = self.answer(url, p)
+            if url.startswith(blocks.ROADWAY_BLOCKS):
+                i = p["resultOffset"]
+                return {"features": got["features"][i:i + 1], "exceededTransferLimit": i < 5}
+            return got
+        self.dc(answer)
+        got = blocks.build(SQUARE, {}, NOW)
+        self.assertEqual(len(got["items"]), 2)
+        self.assertEqual(got["schools"]["dcps_300"], {"name": "Powell", "address": None, "url": None, "grades": None})
+
+    def test_check(self):
+        text = "\n".join(blocks.check({"items": [{"key": "Bad Key"}, {"key": "Bad Key"}]}))
+        for want in ("missing basemap", "only 2 blocks", "duplicate block keys", "fewer streets", "bad key Bad Key"):
+            self.assertIn(want, text)
+
 
 class Transit(Case):
     def build(self, stops):
@@ -242,6 +329,9 @@ class Transit(Case):
 
     def test_check(self):
         self.assertEqual(transit.check({"bus_stops": [{"id": 1}, {"id": 1}]}), ["missing generated_at", "missing sources", "duplicate bus stop ids"])
+
+    def test_check_without_stops(self):
+        self.assertIn("no bus stops", transit.check({"generated_at": 1, "sources": 1}))
 
 
 class Crime(Case):

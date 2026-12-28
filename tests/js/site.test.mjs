@@ -5,12 +5,14 @@ import { hood, petworth, story } from "./hoods.mjs";
 
 const load = (name) => import(`../../site/src/lib/${name}.ts`);
 const data = await load("data"), blocks = await load("blocks"), front = await load("front"), c5 = await load("c5"), ics = await load("ics"), atlas = await load("atlas");
+const { basemap } = await load("basemap");
 const crime = await import("../../crime/src/lib/crime.ts");
 
 test("only live neighborhoods get pages", () => {
   assert.deepEqual(data.neighborhoods.map((n) => n.slug), ["anacostia", "columbiaheights", "petworth"]);
   assert.equal(data.hostOf("petworth"), "petworth.org");
   assert.equal(data.titleCase("UPSHUR STREET NW"), "Upshur Street NW");
+  assert.deepEqual(data.staticPaths().map((p) => [p.params.slug, p.props.n.name]), [["anacostia", "Anacostia"], ["columbiaheights", "Columbia Heights"], ["petworth", "Petworth"]]);
 });
 
 // ---- blocks
@@ -95,6 +97,84 @@ test("events, curb permits and projects", () => {
   assert.match(atlas.plate(n, layers), /<svg/);
 });
 
+test("front page parts with no data are left empty", () => {
+  const n = hood("x", "X", 0);
+  assert.deepEqual([front.eventPlaces(n, 14).soon, front.curbGroups(n), front.bigProjects(n), front.ownNews(n, 3)], [[], [], [], []]);
+});
+
+// ---- maps
+// A box 0.02 degrees wide, crossed by 9th St (north-south, three pieces) and Upshur St (east-west, three pieces).
+const ns = (a, b, over = {}) => ({ n: "9TH ST NW", k: "major", p: [[-77.02, a], [-77.02, b]], ...over });
+const ew = (a, b, over = {}) => ({ n: "UPSHUR ST NW", k: "major", p: [[a, 38.936], [b, 38.936]], ...over });
+const streets = [ns(38.931, 38.937), ns(38.937, 38.943, { b: "4200-9th-st-nw" }), ns(38.943, 38.949),
+  ew(-77.029, -77.0235), ew(-77.0235, -77.0165, { b: "800-upshur-st-nw" }), ew(-77.0165, -77.011),
+  ...[-77.029, -77.023, -77.017].map((w) => ({ n: "I-295 RAMP", k: "major", p: [[w, 38.946], [w + 0.006, 38.946]] })), { n: "A ST NW", k: "minor", p: [[-77.0291, 38.933], [-77.0289, 38.933]] }];
+const mapped = hood("petworth", "Petworth <DC>", -77.03, { blocks: { ...petworth.blocks, basemap: { bbox: [0, 0, 0, 0], streets } } });
+const none = { projects: [], minor: [], events: [], curb: [], requests: [], stations: [], docks: [] };
+const count = (s, re) => [...s.matchAll(re)].length;
+
+test("map squares", () => {
+  const pr = atlas.projection(petworth);
+  assert.deepEqual([pr.ref(38.9499, -77.0299), pr.ref(38.9301, -77.0101), pr.ref(39.5, -77.02)], ["A1", `F${pr.ROWS}`, null]);
+  const [x, y] = pr.P(38.94, -77.02);
+  assert.ok(Math.abs(x - pr.MW / 2) < 0.01 && Math.abs(y - pr.MH / 2) < 0.01); // the middle is in the middle
+});
+
+test("street names go on the map once, readable, without ramps", () => {
+  const svg = atlas.plate(mapped, none);
+  const names = [...svg.matchAll(/<text class="(avl|sl)" transform="translate\([^)]*\) rotate\(([-\d.]+)\)"[^>]*>([^<]*)</g)].map((m) => [m[3], Math.abs(+m[2])]);
+  assert.deepEqual(names.sort(), [["9th St", 90], ["Upshur St", 0]]);
+  assert.match(svg, /<title id="plate-t">Map of Petworth &lt;DC&gt;</);
+});
+
+test("everything on the map, and nothing outside it", () => {
+  const at = { lat: 38.94, lon: -77.021 }, away = { lat: 39.5, lon: -77.021 };
+  const svg = atlas.plate(mapped, { ...none,
+    projects: [{ id: "p1", ...at, label: "1", title: "1. House & garage", addr: "812 UPSHUR ST NW" }],
+    events: [{ id: "e1", ...at, label: "A", title: "A. Hall" }],
+    minor: [{ ...at, n: 1 }, { ...at, n: 5 }, { ...away, n: 1 }], requests: [{ ...at, n: 2 }, { ...away, n: 1 }],
+    stations: [{ name: "Georgia Ave", ...at }, { name: "Far", ...away }], docks: [{ name: "9th & Upshur", ...at }, { name: "Far", ...away }],
+    curb: [{ id: "c1", keys: ["800-upshur-st-nw"], title: "Moving" }, { id: "c2", keys: ["none"], title: "Dumpster", at }, { id: "c3", keys: [], title: "Unplaced" }],
+    then: { key: "4200-9th-st-nw", title: "5 buildings in 1926", year: 1926 } });
+  assert.deepEqual(["proj mk", "evt mk", "pm", "req", "metro", "dock", "curb mk", "curbdot mk", "thenb mk", "thenl"].map((c) => count(svg, new RegExp(`class="${c}"`, "g"))),
+    [1, 1, 2, 1, 1, 1, 1, 1, 1, 1]);
+  for (const t of ["1. House &amp; garage", "5 smaller permits", "1 smaller permit<", "2 recent 311 requests", "Metro: Georgia Ave", "9th &amp; Upshur", ">1926<", "8 building permit locations"]) assert.match(svg, new RegExp(t));
+  assert.doesNotMatch(svg, /Far|Unplaced|NaN|undefined/);
+  assert.match(svg, /Crime is not mapped/);
+});
+
+test("the featured block shows on the map only where the streets know it", () => {
+  const featured = (b) => ({ ...petworth, history: { buildings: { featured_block: { block: b, buildings: 5, year: 1926 } } }, requests: { recent: [{ lat: 1, lon: 2 }, { lat: 1, lon: 2 }, { lat: null, lon: null }] },
+    transit: { stations: [{ name: "S", lat: 1, lon: 1, lines: [] }], bike_docks: [{ name: "D", lat: 1, lon: 1 }] } });
+  const layers = (n) => front.mapLayers(n, [], front.eventPlaces(n, 1), []);
+  const got = layers(featured("800 block of Upshur St NW"));
+  assert.deepEqual(got.then, { key: "800-upshur-st-nw", title: "800 block of Upshur St NW: 5 buildings in 1926", year: 1926 });
+  assert.deepEqual([got.requests, got.stations.length, got.docks.length], [[{ lat: 1, lon: 2, n: 2 }], 1, 1]);
+  assert.equal(layers(featured("100 block of Upshur St NW")).then, undefined);
+});
+
+test("the street map behind the bus and 311 maps", () => {
+  const m = basemap(mapped);
+  assert.equal(m.W, 640);
+  assert.ok(Math.abs(m.x(-77.02) - 320) < 0.2 && Math.abs(m.y(38.94) - m.H / 2) < 1);
+  assert.ok(m.y(38.949) < m.y(38.931) && m.x(-77.029) < m.x(-77.011)); // north up, west left
+  assert.deepEqual(m.labels.map((l) => [l.name, Math.abs(l.a)]), [["9th St", 90], ["Upshur St", 0]]);
+  assert.equal(m.segs.length, streets.length);
+  assert.ok(m.inBox(-77.02, 38.94) && !m.inBox(-77.2, 38.94));
+  assert.ok(basemap(mapped, [[-77.0, 38.94]]).east > m.east); // makes room for an extra point
+  assert.deepEqual(basemap(hood("x", "X", -77.03)).segs, []);
+});
+
+test("the edge two districts share is not drawn", () => {
+  const box = (w, e) => [[w, 38.93], [w, 38.95], [e, 38.95], [e, 38.93], [w, 38.93]];
+  const two = { ...petworth, boundary: { source: "", rings: [box(-77.03, -77.02), box(-77.02, -77.01)] } };
+  const sides = (d) => count(d, /L/g);
+  assert.equal(sides(basemap(petworth).edge), 4);
+  assert.equal(sides(basemap(two).edge), 6); // eight sides, less the shared one from each
+  const bline = (n) => atlas.plate(n, none).match(/class="bline" d="([^"]*)"/)[1];
+  assert.deepEqual([sides(bline(petworth)), sides(bline(two))], [5, 8]); // each ring also closes on itself
+});
+
 test("neighborhood-wide lookups", () => {
   const got = front.lookups(petworth);
   assert.deepEqual([got.trash, got.snow, got.rpp], [[["Tuesday", 2], ["Friday", 1]], ["UPSHUR ST NW"], [["4", 1]]]);
@@ -121,6 +201,40 @@ test("dates are Washington dates", () => {
   assert.equal(c5.newsDate("2025-12-01T12:00:00Z", now), "Dec 1, 2025");
   assert.deepEqual(c5.eventDay("2026-12-22", "2026-12-21"), { label: "Tomorrow", sub: "Tue, Dec 22" });
   assert.deepEqual(c5.byDay([{ date: "a" }, { date: "a" }, { date: "b" }]).map((d) => d.items.length), [2, 1]);
+});
+
+test("arrows and bars", () => {
+  assert.match(c5.stateTag("easing"), /class="tag s-easing">.*Easing</);
+  assert.notEqual(c5.icon("rising"), c5.icon("easing"));
+  assert.match(c5.bar(25, 100, "fill"), /class="fill" width="25\.0"/);
+  assert.match(c5.bar(0, 0, "fill"), /width="0\.6"/); // a sliver, so zero still shows
+  const html = c5.pair("Now", 50, "50", "Before", 100, "100", "fill");
+  assert.match(html, /class="fill" width="50\.0".*class="prev" width="100\.0"/);
+});
+
+test("permit marks", () => {
+  assert.match(c5.glyph("num", "newc"), /gl-newc/);
+  assert.match(c5.glyph("num"), /gl-add/);
+  assert.equal(c5.glyph("unknown"), c5.glyph("small"));
+  assert.deepEqual(c5.groupCounts([{ group: "Additions" }, { group: "Additions" }, { group: "Other" }]), { Additions: 2, Other: 1 });
+});
+
+test("dates and times are shown in Washington time", () => {
+  const late = "2026-12-22T03:05:00Z"; // still Monday evening there
+  assert.equal(c5.asOf(late).replace(/\s/g, " "), "Dec 21, 2026, 10:05 PM ET");
+  assert.equal(c5.asOfDay(late), "Monday, December 21");
+  assert.deepEqual([c5.shortDate(late), c5.shortDate(null)], ["Dec 21", ""]);
+  assert.deepEqual([c5.eventDay("2026-12-21", "2026-12-21").label, c5.eventDay("2026-12-26", "2026-12-21").label], ["Today", "Sat, Dec 26"]);
+});
+
+test("the summary sentence", () => {
+  const of = (total, previous_total, by_type) => c5.model(hood("x", "X", 0, { requests: { total, previous_total, by_type, recent: [], open: 0 } }));
+  const up = { type: "DC Health Rodent & Vector Control", count: 60, previous: 40 }, down = { type: "Pothole", count: 20, previous: 90 };
+  assert.equal(of(500, 600, [down, up]).leadSentence, "Rodent complaints rose to 60 in the past 30 days, up from 40, even as total 311 requests in X fell from 600 to 500.");
+  assert.equal(of(500, 600, [down]).leadSentence, "Pothole requests fell to 20 in the past 30 days, down from 90, while total 311 requests in X fell from 600 to 500.");
+  assert.equal(of(5, 6, [{ type: "Pothole", count: 5, previous: 6 }]).leadSentence, "X residents filed 5 311 requests in the past 30 days.");
+  const got = c5.model(hood("x", "X", 0, { permits: [{ group: "Additions", issued: "2026-12-01" }, { group: "Demolition", issued: "2026-12-20" }, { group: "Other", issued: null }] }));
+  assert.deepEqual(got.projects.map((p) => [p.n, p.key, p.isNew]), [[1, "demo", true], [2, "add", false]]);
 });
 
 // ---- calendars

@@ -1,3 +1,4 @@
+import io
 import json
 import os
 import re
@@ -40,6 +41,9 @@ class Weeks(unittest.TestCase):
         self.assertEqual(history.week_label(date(1926, 12, 19), date(1926, 12, 25)), "December 19–25, 1926")
         self.assertEqual(history.week_label(date(1926, 11, 28), date(1926, 12, 4)), "November 28 – December 4, 1926")
         self.assertEqual(history.week_label(date(1926, 12, 26), date(1927, 1, 1)), "December 26, 1926 – January 1, 1927")
+
+    def test_leap_day(self):
+        self.assertEqual(history.week_100_years_ago(epoch(2000, 2, 29, 12))[0], date(1900, 2, 25))
 
 
 class Ocr(unittest.TestCase):
@@ -94,6 +98,29 @@ class Buildings(Case):
         self.patch_on(dcdata, "query_features", query)
         self.assertEqual(history.build_buildings(SQUARE)["records"], 1)
 
+    def test_a_connection_that_keeps_dropping_is_an_error(self):
+        self.patch_on(dcdata, "query_features", mock.Mock(side_effect=ConnectionResetError()))
+        with self.assertRaises(ConnectionResetError):
+            history.build_buildings(SQUARE)
+        self.assertEqual(self.slept, [3, 6])
+
+    def test_section_passes_its_own_check(self):
+        self.patch_on(dcdata, "query_features", lambda *a: [building(1200 + i) for i in range(4)])
+        empty = {"week_label": "w", "paper": "p", "terms": [], "clips": [], "note": "n"}
+        self.patch_on(history, "cached_archive", lambda slug, now: empty)
+        got = history.build(SQUARE, {"slug": "petworth"}, NOW)
+        self.assertEqual(history.check(got), [])
+
+        clip = {"url": "http://elsewhere", "text": f"a {history.SCREEN_TERMS[0]} b", "date": "1926-12-20"}
+        block = {**got["buildings"]["featured_block"], "builder": None, "largest_permit": {"buildings": 99}}
+        bad = {**got, "buildings": {**got["buildings"], "featured_block": block, "top_builders": []},
+               "archive": {"clips": [clip] * (history.MAX_CLIPS + 1)}, "OWNER": "x"}
+        text = "\n".join(history.check(bad))
+        for want in ("featured_block.builder missing", "covers more buildings", "architects/builders empty", "archive.paper missing",
+                     "bad clip http://elsewhere", "failed screening", "too many clips", "forbidden field $.OWNER"):
+            self.assertIn(want, text)
+        self.assertIn("history: missing archive", history.check({}))
+
 
 class Archive(Case):
     GOOD = "The new school in Petworth will open on Monday with a program of music."
@@ -141,6 +168,38 @@ class Archive(Case):
         self.assertEqual((history.UNCACHED, got["clips"], got["terms"]), (["petworth"], [], ["petworth"]))
         self.assertIn("have not been fetched yet", got["note"])
 
+    def test_unusable_clips_are_left_out(self):
+        self.patch_on(history, "ARCHIVE", {"petworth": {"terms": ["petworth"], "pattern": "Petworth", "local": "school", "reject": "football"}})
+        pages = {"soup": "Tbe Petworfh xq zz co;rner w4s q8 Petworth zx qv jj kk; w4s q8 zz xq.", "football": "The Petworth football team will play the game there on Monday afternoon.",
+                 "a": self.GOOD, "same": self.GOOD}
+        self.patch_on(history, "search", lambda *a: [{"id": f"https://www.loc.gov/{k}?sp=2", "date": "1926-12-20", "k": k} for k in pages] + [{"id": None}])
+        self.patch_on(history, "page_text", lambda r: pages[r["k"]])
+        got = history.build_archive("petworth", NOW)
+        self.assertEqual([c["url"] for c in got["clips"]], ["https://www.loc.gov/a?sp=2"])
+
+    def test_different_days_come_first(self):
+        def text(i):
+            return f"The new school in Petworth will open {'very ' * i}soon with a program of music."
+        rows = [{"id": f"https://www.loc.gov/{i}?sp=1", "date": "1926-12-20" if i < 8 else "1926-12-22", "i": i} for i in range(9)]
+        self.patch_on(history, "search", lambda *a: rows)
+        self.patch_on(history, "page_text", lambda r: text(r["i"]))
+        days = [c["date"] for c in history.build_archive("petworth", NOW)["clips"]]
+        self.assertEqual((len(days), days[-1]), (history.MAX_CLIPS, "1926-12-22"))
+
+    def test_time_budget(self):
+        self.patch_on(history, "ARCHIVE_BUDGET_S", -1)
+        self.patch_on(history, "search", lambda *a: [{"id": "x"}])
+        self.assertIn("1 pages would not load", history.build_archive("petworth", NOW)["note"])
+
+    def test_a_neighborhood_without_search_terms(self):
+        self.assertIn("No archive search terms", history.build_archive("elsewhere", NOW)["note"])
+
+    def test_away_from_github_it_searches(self):
+        self.patch_on(history, "search", lambda *a: [])
+        with mock.patch.dict(os.environ):
+            os.environ.pop("GITHUB_ACTIONS", None)
+            self.assertIn("No usable mentions", history.uncached_archive("petworth", NOW)["note"])
+
 
 class Configuration(unittest.TestCase):
     def test_every_search_pattern_compiles(self):
@@ -149,6 +208,43 @@ class Configuration(unittest.TestCase):
                 if cfg.get(key):
                     re.compile(cfg[key])
             self.assertTrue(cfg["terms"], slug)
+
+
+class Library(Case):
+    """loc.gov answers bursts with HTML, errors or an empty page."""
+
+    def serve(self, *answers):
+        self.asked, queue = [], list(answers)
+
+        def urlopen(req, timeout=None):
+            self.asked.append(req.full_url)
+            a = queue.pop(0)
+            if isinstance(a, Exception):
+                raise a
+            return io.BytesIO(a if isinstance(a, bytes) else json.dumps(a).encode())
+        self.patch("urllib.request.urlopen", urlopen)
+
+    WEEK = (date(1926, 12, 19), date(1926, 12, 25))
+
+    def test_retries_then_gives_up(self):
+        self.serve(b"<html>busy</html>", TimeoutError(), {"ok": 1})
+        self.assertEqual((history.get_json("https://x", {"a": 1}), self.slept), ({"ok": 1}, [4, 8]))
+        self.serve(*[TimeoutError()] * 3)
+        with self.assertRaises(TimeoutError):
+            history.get_json("https://x", {})
+
+    def test_search_asks_again_when_the_page_is_empty_but_the_count_is_not(self):
+        self.serve({"results": [], "pagination": {"of": 3}}, {"results": [{"id": "x"}]})
+        self.assertEqual(history.search("petworth", *self.WEEK), [{"id": "x"}])
+        self.assertIn("dates=1926-12-19%2F1926-12-25", self.asked[0])
+        self.serve({"results": [], "pagination": {"of": 0}})
+        self.assertEqual(history.search("petworth", *self.WEEK), [])  # a real zero is asked once
+
+    def test_page_text(self):
+        page = {"word_coordinates_url": "https://t/?segment=/a/b.xml&x=1"}
+        self.serve({"/a/b.xml": {"full_text": "words"}}, {"note": "none"})
+        self.assertEqual((history.page_text(page), history.page_text(page), history.page_text({})), ("words", "", ""))
+        self.assertIn("segment=%2Fa%2Fb.xml", self.asked[0])
 
 
 if __name__ == "__main__":

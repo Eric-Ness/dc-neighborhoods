@@ -103,3 +103,14 @@ test("the message that is sent", async () => {
   await worker.scheduled({ scheduledTime: Date.parse("2026-12-24T12:23:00Z") }, { ...env, EMAIL: { send: async (m) => sent.push(m) } });
   assert.deepEqual([sent.length, sent[0].from, sent[0].to], [1, "from@x.org", "to@x.org"]);
 });
+
+test("the preview page shows the same report without sending it", async () => {
+  globalThis.fetch = async () => Response.json({ data: { viewer: { accounts: [{ rows: good }] } } });
+  const get = async (url) => { const r = await worker.fetch(new Request(url), env); return [r.headers.get("content-type"), await r.text()]; };
+  const [htmlType, html] = await get("http://localhost/");
+  const [textType, text] = await get("http://localhost/?text");
+  assert.deepEqual([htmlType, textType], ["text/html; charset=utf-8", "text/plain; charset=utf-8"]);
+  assert.match(html, /<h2[^>]*>Traffic for /);
+  assert.match(text, /newsanalysis\.com: 855 visits/);
+  assert.doesNotMatch(text, /<h2/);
+});
