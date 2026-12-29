@@ -1,7 +1,7 @@
 {
  "slug": "vanness",
  "name": "Van Ness",
- "generated_at": "2026-12-28T07:39:47Z",
+ "generated_at": "2026-12-29T07:39:37Z",
  "boundary": {
   "source": "ANC single-member districts 3F01, 3F02 and 3F05 around the Van Ness-UDC Metro (Open Data DC). DC has no planning area named Van Ness.",
   "rings": [
@@ -3213,13 +3213,13 @@
   }
  ],
  "requests": {
-  "total": 143,
-  "previous_total": 230,
+  "total": 149,
+  "previous_total": 216,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 29,
-    "previous": 46
+    "count": 30,
+    "previous": 45
    },
    {
     "type": "Scheduled Yard Waste",
@@ -3228,23 +3228,18 @@
    },
    {
     "type": "Bulk Collection",
-    "count": 19,
-    "previous": 38
+    "count": 20,
+    "previous": 36
    },
    {
     "type": "Roadway Signs",
     "count": 6,
-    "previous": 6
-   },
-   {
-    "type": "OCTFME - Down Cable Wires",
-    "count": 4,
-    "previous": 0
+    "previous": 4
    },
    {
     "type": "DMV - Vehicle Registration Issues",
-    "count": 4,
-    "previous": 4
+    "count": 5,
+    "previous": 3
    },
    {
     "type": "Tree Inspection",
@@ -3262,6 +3257,11 @@
     "previous": 3
    },
    {
+    "type": "Abandoned Vehicle - On Public Property",
+    "count": 3,
+    "previous": 2
+   },
+   {
     "type": "Out of State Parking Violation (ROSA)",
     "count": 3,
     "previous": 2
@@ -3277,6 +3277,16 @@
     "previous": 1
    },
    {
+    "type": "OCTFME - Down Cable Wires",
+    "count": 2,
+    "previous": 2
+   },
+   {
+    "type": "Trash Collection - Missed",
+    "count": 2,
+    "previous": 9
+   },
+   {
     "type": "Public Space Inspection",
     "count": 2,
     "previous": 1
@@ -3285,11 +3295,6 @@
     "type": "Container Removal",
     "count": 2,
     "previous": 4
-   },
-   {
-    "type": "Abandoned Vehicle - On Public Property",
-    "count": 2,
-    "previous": 2
    },
    {
     "type": "DMV - Forms, Applications, and Manuals Request",
@@ -3327,14 +3332,19 @@
     "previous": 3
    },
    {
-    "type": "Trash Collection - Missed",
-    "count": 1,
-    "previous": 9
+    "type": "DOEE - Report Construction Erosion Runoff",
+    "count": 2,
+    "previous": 0
+   },
+   {
+    "type": "Traffic Lights and Pedestrian Walk Signals",
+    "count": 2,
+    "previous": 0
    },
    {
     "type": "Graffiti Removal",
     "count": 1,
-    "previous": 12
+    "previous": 5
    },
    {
     "type": "Roadway Markings / Pylons",
@@ -3377,11 +3387,6 @@
     "previous": 1
    },
    {
-    "type": "DOEE - Report Construction Erosion Runoff",
-    "count": 1,
-    "previous": 0
-   },
-   {
     "type": "Supercan - Delivery",
     "count": 1,
     "previous": 3
@@ -3392,8 +3397,98 @@
     "previous": 2
    }
   ],
-  "open": 55,
+  "open": 54,
   "recent": [
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-29T01:34:28Z",
+    "resolved": "2026-12-29T01:45:39Z",
+    "status": "Closed",
+    "block": "2900 block of VAN NESS STREET NW",
+    "lat": 38.943,
+    "lon": -77.061
+   },
+   {
+    "type": "Traffic Lights and Pedestrian Walk Signals",
+    "agency": "DDOT",
+    "added": "2026-12-29T00:40:04Z",
+    "resolved": null,
+    "status": "In-Progress",
+    "block": "VAN NESS STREET NW AND INTERNATIONAL DRIVE NW",
+    "lat": 38.943,
+    "lon": -77.065
+   },
+   {
+    "type": "DMV - Vehicle Registration Issues",
+    "agency": "DMV",
+    "added": "2026-12-28T20:28:22Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "4200 block of RENO ROAD NW",
+    "lat": 38.945,
+    "lon": -77.071
+   },
+   {
+    "type": "Scheduled Yard Waste",
+    "agency": "DPW",
+    "added": "2026-12-28T19:55:28Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "4300 block of RENO ROAD NW",
+    "lat": 38.946,
+    "lon": -77.072
+   },
+   {
+    "type": "Trash Collection - Missed",
+    "agency": "DPW",
+    "added": "2026-12-28T18:36:22Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "3600 block of VEAZEY STREET NW",
+    "lat": 38.944,
+    "lon": -77.071
+   },
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2026-12-28T16:51:31Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "3600 block of VAN NESS STREET NW",
+    "lat": 38.943,
+    "lon": -77.071
+   },
+   {
+    "type": "DOEE - Report Construction Erosion Runoff",
+    "agency": "DOEE",
+    "added": "2026-12-28T15:23:20Z",
+    "resolved": "2026-12-28T15:23:20Z",
+    "status": "Closed",
+    "block": "3000 block of ALBEMARLE STREET NW",
+    "lat": 38.949,
+    "lon": -77.063
+   },
+   {
+    "type": "Abandoned Vehicle - On Public Property",
+    "agency": "DPW",
+    "added": "2026-12-28T14:59:14Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "3100 block of BRANDYWINE STREET NW",
+    "lat": 38.949,
+    "lon": -77.063
+   },
+   {
+    "type": "Traffic Lights and Pedestrian Walk Signals",
+    "agency": "DDOT",
+    "added": "2026-12-28T11:46:09Z",
+    "resolved": null,
+    "status": "In-Progress",
+    "block": "VAN NESS STREET NW AND RENO ROAD NW",
+    "lat": 38.943,
+    "lon": -77.069
+   },
    {
     "type": "Parking Enforcement",
     "agency": "DPW",
@@ -3568,8 +3663,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-22T18:04:24Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-28T15:55:04Z",
+    "status": "Closed",
     "block": "4400 block of 35TH STREET NW",
     "lat": 38.947,
     "lon": -77.067
@@ -3578,8 +3673,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-22T18:01:57Z",
-    "resolved": null,
-    "status": "Open (Duplicate)",
+    "resolved": "2026-12-28T15:55:11Z",
+    "status": "Closed",
     "block": "3600 block of ALTON PLACE NW",
     "lat": 38.947,
     "lon": -77.071
@@ -3588,8 +3683,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-22T18:01:15Z",
-    "resolved": null,
-    "status": "Open (Duplicate)",
+    "resolved": "2026-12-28T15:55:19Z",
+    "status": "Closed",
     "block": "3600 block of ALTON PLACE NW",
     "lat": 38.947,
     "lon": -77.071
@@ -3598,8 +3693,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-22T18:01:09Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-28T15:55:26Z",
+    "status": "Closed",
     "block": "3600 block of ALTON PLACE NW",
     "lat": 38.947,
     "lon": -77.071
@@ -3628,8 +3723,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-20T22:27:52Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-28T15:53:44Z",
+    "status": "Closed",
     "block": "4500 block of RENO ROAD NW",
     "lat": 38.949,
     "lon": -77.072
@@ -3638,8 +3733,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-20T19:39:25Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-28T13:53:01Z",
+    "status": "Closed",
     "block": "2900 block of UPTON STREET NW",
     "lat": 38.942,
     "lon": -77.059
@@ -3778,8 +3873,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-18T13:44:39Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-28T15:52:32Z",
+    "status": "Closed",
     "block": "3600 block of APPLETON STREET NW",
     "lat": 38.949,
     "lon": -77.072
@@ -3803,110 +3898,23 @@
     "block": "4500 block of CONNECTICUT AVENUE NW",
     "lat": 38.949,
     "lon": -77.067
-   },
-   {
-    "type": "Leaf  Collection Missed",
-    "agency": "DPW",
-    "added": "2026-12-17T17:45:32Z",
-    "resolved": "2026-12-18T20:37:19Z",
-    "status": "Closed",
-    "block": "2900 block of BRANDYWINE STREET NW",
-    "lat": 38.949,
-    "lon": -77.059
-   },
-   {
-    "type": "Dockless Vehicle Parking Complaint",
-    "agency": "DDOT",
-    "added": "2026-12-17T14:47:29Z",
-    "resolved": "2026-12-17T14:55:57Z",
-    "status": "Closed",
-    "block": "4600 block of CONNECTICUT AVENUE NW",
-    "lat": 38.95,
-    "lon": -77.066
-   },
-   {
-    "type": "Missed Curbside Compost Collection",
-    "agency": "DPW",
-    "added": "2026-12-16T15:20:32Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "3500 block of ALBEMARLE STREET NW",
-    "lat": 38.948,
-    "lon": -77.069
-   },
-   {
-    "type": "Streetlight Repair Investigation",
-    "agency": "DDOT",
-    "added": "2026-12-16T13:56:59Z",
-    "resolved": "2026-12-16T14:46:14Z",
-    "status": "Closed",
-    "block": "3500 block of INTERNATIONAL PLACE NW",
-    "lat": 38.942,
-    "lon": -77.067
-   },
-   {
-    "type": "Tree Inspection",
-    "agency": "DDOT",
-    "added": "2026-12-15T20:27:03Z",
-    "resolved": "2026-12-15T22:50:59Z",
-    "status": "Closed",
-    "block": "3600 block of WARREN STREET NW",
-    "lat": 38.945,
-    "lon": -77.071
-   },
-   {
-    "type": "Scheduled Yard Waste",
-    "agency": "DPW",
-    "added": "2026-12-15T19:19:52Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "4600 block of 30TH STREET NW",
-    "lat": 38.951,
-    "lon": -77.063
-   },
-   {
-    "type": "Leaf  Collection Missed",
-    "agency": "DPW",
-    "added": "2026-12-15T15:03:03Z",
-    "resolved": "2026-12-16T21:45:40Z",
-    "status": "Closed",
-    "block": "4700 block of LINNEAN AVENUE NW",
-    "lat": 38.951,
-    "lon": -77.059
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-15T14:28:55Z",
-    "resolved": "2026-12-15T14:48:05Z",
-    "status": "Closed (Duplicate)",
-    "block": "4200 block of CONNECTICUT AVENUE NW",
-    "lat": 38.945,
-    "lon": -77.065
-   },
-   {
-    "type": "DMV - Drivers License/ID Issues",
-    "agency": "DMV",
-    "added": "2026-12-15T14:11:31Z",
-    "resolved": "2026-12-23T16:13:58Z",
-    "status": "Closed",
-    "block": "3600 block of VEAZEY STREET NW",
-    "lat": 38.944,
-    "lon": -77.071
    }
   ],
   "mapped": {
    "types": [
     "Parking Enforcement",
+    "Traffic Lights and Pedestrian Walk Signals",
     "DMV - Vehicle Registration Issues",
+    "Scheduled Yard Waste",
+    "Trash Collection - Missed",
     "Bulk Collection",
+    "DOEE - Report Construction Erosion Runoff",
+    "Abandoned Vehicle - On Public Property",
     "Dead Animal Collection",
     "Illegal Dumping",
     "Container Removal",
-    "Scheduled Yard Waste",
     "Tree Inspection",
     "Supercan - Delivery",
-    "DOEE - Report Construction Erosion Runoff",
     "Trash Cart Repair",
     "Roadway Signs",
     "Tree Planting",
@@ -3922,7 +3930,6 @@
     "Trash Cart - Delivery",
     "Parking Meter Repair",
     "Residential Parking Permit Violation",
-    "Abandoned Vehicle - On Public Property",
     "Alley Repair",
     "Out of State Parking Violation (ROSA)",
     "DGS - Overflowing Recycling Can",
@@ -3930,8 +3937,7 @@
     "Roadway Markings / Pylons",
     "Public Space Inspection",
     "OCTFME - Down Cable Wires",
-    "Graffiti Removal",
-    "Trash Collection - Missed"
+    "Graffiti Removal"
    ],
    "blocks": [
     {
@@ -3939,6 +3945,12 @@
      "lat": 38.943,
      "lon": -77.061,
      "r": [
+      [
+       0,
+       "2026-12-29",
+       "2026-12-29",
+       0
+      ],
       [
        0,
        "2026-12-28",
@@ -3960,12 +3972,152 @@
      ]
     },
     {
+     "block": "VAN NESS STREET NW AND INTERNATIONAL DRIVE NW",
+     "lat": 38.943,
+     "lon": -77.065,
+     "r": [
+      [
+       1,
+       "2026-12-29",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "4200 block of RENO ROAD NW",
+     "lat": 38.945,
+     "lon": -77.071,
+     "r": [
+      [
+       2,
+       "2026-12-28",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "4300 block of RENO ROAD NW",
+     "lat": 38.946,
+     "lon": -77.072,
+     "r": [
+      [
+       3,
+       "2026-12-28",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "3600 block of VEAZEY STREET NW",
+     "lat": 38.944,
+     "lon": -77.071,
+     "r": [
+      [
+       4,
+       "2026-12-28",
+       null,
+       1
+      ],
+      [
+       3,
+       "2026-12-19",
+       null,
+       1
+      ],
+      [
+       23,
+       "2026-12-15",
+       "2026-12-23",
+       0
+      ],
+      [
+       3,
+       "2026-12-13",
+       null,
+       1
+      ],
+      [
+       19,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3600 block of VAN NESS STREET NW",
+     "lat": 38.943,
+     "lon": -77.071,
+     "r": [
+      [
+       5,
+       "2026-12-28",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "3000 block of ALBEMARLE STREET NW",
+     "lat": 38.949,
+     "lon": -77.063,
+     "r": [
+      [
+       6,
+       "2026-12-28",
+       "2026-12-28",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "3100 block of BRANDYWINE STREET NW",
+     "lat": 38.949,
+     "lon": -77.063,
+     "r": [
+      [
+       7,
+       "2026-12-28",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-12-08",
+       "2026-12-08",
+       0
+      ],
+      [
+       7,
+       "2026-12-02",
+       "2026-12-04",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "VAN NESS STREET NW AND RENO ROAD NW",
+     "lat": 38.943,
+     "lon": -77.069,
+     "r": [
+      [
+       1,
+       "2026-12-28",
+       null,
+       1
+      ]
+     ]
+    },
+    {
      "block": "4200 block of CONNECTICUT AVENUE NW",
      "lat": 38.943,
      "lon": -77.063,
      "r": [
       [
-       1,
+       2,
        "2026-12-27",
        null,
        1
@@ -3978,13 +4130,13 @@
      "lon": -77.072,
      "r": [
       [
-       2,
+       5,
        "2026-12-27",
        null,
        1
       ],
       [
-       2,
+       5,
        "2026-12-06",
        "2026-12-14",
        0
@@ -3997,19 +4149,19 @@
      "lon": -77.072,
      "r": [
       [
-       2,
+       5,
        "2026-12-26",
        null,
        1
       ],
       [
-       2,
+       5,
        "2026-12-14",
        "2026-12-18",
        0
       ],
       [
-       24,
+       27,
        "2026-12-11",
        "2026-12-12",
        0
@@ -4022,7 +4174,7 @@
      "lon": -77.067,
      "r": [
       [
-       3,
+       8,
        "2026-12-25",
        "2026-12-26",
        0
@@ -4041,13 +4193,13 @@
        0
       ],
       [
-       22,
+       25,
        "2026-12-07",
-       null,
-       1
+       "2026-12-28",
+       0
       ],
       [
-       32,
+       34,
        "2026-11-30",
        "2026-11-30",
        0
@@ -4060,7 +4212,7 @@
      "lon": -77.058,
      "r": [
       [
-       4,
+       9,
        "2026-12-24",
        null,
        1
@@ -4073,7 +4225,7 @@
      "lon": -77.059,
      "r": [
       [
-       4,
+       9,
        "2026-12-24",
        null,
        1
@@ -4092,7 +4244,7 @@
        0
       ],
       [
-       30,
+       32,
        "2026-12-03",
        "2026-12-10",
        0
@@ -4148,7 +4300,7 @@
        0
       ],
       [
-       1,
+       2,
        "2026-12-14",
        "2026-12-14",
        0
@@ -4161,13 +4313,13 @@
      "lon": -77.068,
      "r": [
       [
-       5,
+       10,
        "2026-12-23",
        null,
        1
       ],
       [
-       5,
+       10,
        "2026-12-02",
        "2026-12-21",
        0
@@ -4186,7 +4338,7 @@
      "lon": -77.072,
      "r": [
       [
-       6,
+       3,
        "2026-12-23",
        null,
        1
@@ -4199,19 +4351,19 @@
      "lon": -77.067,
      "r": [
       [
-       1,
+       2,
        "2026-12-23",
        "2026-12-23",
        0
       ],
       [
-       14,
+       17,
        "2026-12-18",
        null,
        1
       ],
       [
-       16,
+       19,
        "2026-12-17",
        "2026-12-23",
        0
@@ -4237,7 +4389,7 @@
      "lon": -77.062,
      "r": [
       [
-       7,
+       11,
        "2026-12-23",
        "2026-12-23",
        0
@@ -4250,37 +4402,37 @@
      "lon": -77.071,
      "r": [
       [
-       8,
+       12,
        "2026-12-22",
        null,
        1
       ],
       [
-       2,
+       5,
        "2026-12-22",
-       null,
-       1
+       "2026-12-28",
+       0
       ],
       [
-       2,
+       5,
        "2026-12-22",
-       null,
-       1
+       "2026-12-28",
+       0
       ],
       [
-       2,
+       5,
        "2026-12-22",
-       null,
-       1
+       "2026-12-28",
+       0
       ],
       [
-       2,
+       5,
        "2026-12-09",
        "2026-12-14",
        0
       ],
       [
-       6,
+       3,
        "2026-12-06",
        null,
        1
@@ -4293,10 +4445,10 @@
      "lon": -77.067,
      "r": [
       [
-       2,
+       5,
        "2026-12-22",
-       null,
-       1
+       "2026-12-28",
+       0
       ]
      ]
     },
@@ -4306,7 +4458,7 @@
      "lon": -77.071,
      "r": [
       [
-       9,
+       6,
        "2026-12-21",
        "2026-12-21",
        0
@@ -4319,7 +4471,7 @@
      "lon": -77.064,
      "r": [
       [
-       6,
+       3,
        "2026-12-21",
        null,
        1
@@ -4332,10 +4484,10 @@
      "lon": -77.072,
      "r": [
       [
-       2,
+       5,
        "2026-12-20",
-       null,
-       1
+       "2026-12-28",
+       0
       ]
      ]
     },
@@ -4345,25 +4497,25 @@
      "lon": -77.059,
      "r": [
       [
-       2,
+       5,
        "2026-12-20",
-       null,
-       1
+       "2026-12-28",
+       0
       ],
       [
-       6,
+       3,
        "2026-12-11",
        null,
        1
       ],
       [
-       1,
+       2,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       6,
+       3,
        "2026-11-29",
        "2026-12-22",
        0
@@ -4376,7 +4528,7 @@
      "lon": -77.071,
      "r": [
       [
-       10,
+       13,
        "2026-12-20",
        null,
        1
@@ -4389,7 +4541,7 @@
      "lon": -77.072,
      "r": [
       [
-       6,
+       3,
        "2026-12-20",
        null,
        1
@@ -4408,7 +4560,7 @@
      "lon": -77.066,
      "r": [
       [
-       11,
+       14,
        "2026-12-20",
        null,
        1
@@ -4421,13 +4573,13 @@
      "lon": -77.069,
      "r": [
       [
-       12,
+       15,
        "2026-12-19",
        null,
        1
       ],
       [
-       6,
+       3,
        "2026-12-03",
        null,
        1
@@ -4452,7 +4604,7 @@
        0
       ],
       [
-       24,
+       27,
        "2026-11-30",
        "2026-11-30",
        0
@@ -4485,37 +4637,6 @@
      ]
     },
     {
-     "block": "3600 block of VEAZEY STREET NW",
-     "lat": 38.944,
-     "lon": -77.071,
-     "r": [
-      [
-       6,
-       "2026-12-19",
-       null,
-       1
-      ],
-      [
-       20,
-       "2026-12-15",
-       "2026-12-23",
-       0
-      ],
-      [
-       6,
-       "2026-12-13",
-       null,
-       1
-      ],
-      [
-       16,
-       "2026-12-03",
-       "2026-12-03",
-       0
-      ]
-     ]
-    },
-    {
      "block": "3500 block of APPLETON STREET NW",
      "lat": 38.949,
      "lon": -77.068,
@@ -4527,7 +4648,7 @@
        0
       ],
       [
-       2,
+       5,
        "2026-12-04",
        "2026-12-08",
        0
@@ -4540,7 +4661,7 @@
      "lon": -77.072,
      "r": [
       [
-       13,
+       16,
        "2026-12-18",
        "2026-12-21",
        0
@@ -4553,16 +4674,16 @@
      "lon": -77.072,
      "r": [
       [
-       6,
+       3,
        "2026-12-18",
        null,
        1
       ],
       [
-       2,
+       5,
        "2026-12-18",
-       null,
-       1
+       "2026-12-28",
+       0
       ]
      ]
     },
@@ -4572,13 +4693,13 @@
      "lon": -77.067,
      "r": [
       [
-       15,
+       18,
        "2026-12-18",
        "2026-12-18",
        0
       ],
       [
-       15,
+       18,
        "2026-12-16",
        "2026-12-16",
        0
@@ -4591,13 +4712,13 @@
      "lon": -77.059,
      "r": [
       [
-       17,
+       20,
        "2026-12-17",
        "2026-12-18",
        0
       ],
       [
-       6,
+       3,
        "2026-12-08",
        null,
        1
@@ -4610,7 +4731,7 @@
      "lon": -77.066,
      "r": [
       [
-       18,
+       21,
        "2026-12-17",
        "2026-12-17",
        0
@@ -4629,7 +4750,7 @@
      "lon": -77.069,
      "r": [
       [
-       19,
+       22,
        "2026-12-16",
        null,
        1
@@ -4642,25 +4763,25 @@
      "lon": -77.071,
      "r": [
       [
-       7,
+       11,
        "2026-12-15",
        "2026-12-15",
        0
       ],
       [
-       21,
+       24,
        "2026-12-15",
        "2026-12-24",
        0
       ],
       [
-       7,
+       11,
        "2026-12-15",
        "2026-12-15",
        0
       ],
       [
-       6,
+       3,
        "2026-12-13",
        null,
        1
@@ -4673,7 +4794,7 @@
      "lon": -77.063,
      "r": [
       [
-       6,
+       3,
        "2026-12-15",
        null,
        1
@@ -4686,7 +4807,7 @@
      "lon": -77.059,
      "r": [
       [
-       17,
+       20,
        "2026-12-15",
        "2026-12-16",
        0
@@ -4711,7 +4832,7 @@
        0
       ],
       [
-       25,
+       7,
        "2026-12-08",
        "2026-12-09",
        0
@@ -4724,7 +4845,7 @@
      "lon": -77.062,
      "r": [
       [
-       21,
+       24,
        "2026-12-14",
        null,
        1
@@ -4737,7 +4858,7 @@
      "lon": -77.062,
      "r": [
       [
-       6,
+       3,
        "2026-12-14",
        null,
        1
@@ -4750,13 +4871,13 @@
      "lon": -77.067,
      "r": [
       [
-       22,
+       25,
        "2026-12-14",
        "2026-12-22",
        0
       ],
       [
-       31,
+       33,
        "2026-12-03",
        "2026-12-09",
        0
@@ -4769,7 +4890,7 @@
      "lon": -77.058,
      "r": [
       [
-       6,
+       3,
        "2026-12-14",
        null,
        1
@@ -4782,13 +4903,13 @@
      "lon": -77.061,
      "r": [
       [
-       2,
+       5,
        "2026-12-13",
        "2026-12-18",
        0
       ],
       [
-       6,
+       3,
        "2026-12-06",
        null,
        1
@@ -4801,13 +4922,13 @@
      "lon": -77.071,
      "r": [
       [
-       2,
+       5,
        "2026-12-13",
        "2026-12-18",
        0
       ],
       [
-       32,
+       34,
        "2026-12-02",
        "2026-12-02",
        0
@@ -4820,7 +4941,7 @@
      "lon": -77.065,
      "r": [
       [
-       23,
+       26,
        "2026-12-12",
        "2026-12-14",
        0
@@ -4833,7 +4954,7 @@
      "lon": -77.062,
      "r": [
       [
-       17,
+       20,
        "2026-12-11",
        "2026-12-16",
        0
@@ -4846,13 +4967,13 @@
      "lon": -77.071,
      "r": [
       [
-       7,
+       11,
        "2026-12-11",
        "2026-12-11",
        0
       ],
       [
-       17,
+       20,
        "2026-12-11",
        "2026-12-16",
        0
@@ -4865,13 +4986,13 @@
      "lon": -77.071,
      "r": [
       [
-       2,
+       5,
        "2026-12-10",
        "2026-12-14",
        0
       ],
       [
-       6,
+       3,
        "2026-12-03",
        "2026-12-08",
        1
@@ -4884,13 +5005,13 @@
      "lon": -77.064,
      "r": [
       [
-       11,
+       14,
        "2026-12-10",
        null,
        1
       ],
       [
-       11,
+       14,
        "2026-12-08",
        null,
        1
@@ -4903,7 +5024,7 @@
      "lon": -77.065,
      "r": [
       [
-       23,
+       26,
        "2026-12-10",
        "2026-12-17",
        0
@@ -4929,13 +5050,13 @@
      "lon": -77.065,
      "r": [
       [
-       19,
+       22,
        "2026-12-09",
        null,
        1
       ],
       [
-       6,
+       3,
        "2026-11-30",
        "2026-12-22",
        0
@@ -4948,7 +5069,7 @@
      "lon": -77.064,
      "r": [
       [
-       4,
+       9,
        "2026-12-09",
        "2026-12-17",
        0
@@ -4961,7 +5082,7 @@
      "lon": -77.068,
      "r": [
       [
-       20,
+       23,
        "2026-12-09",
        "2026-12-17",
        0
@@ -4974,7 +5095,7 @@
      "lon": -77.066,
      "r": [
       [
-       24,
+       27,
        "2026-12-09",
        "2026-12-09",
        0
@@ -4987,29 +5108,10 @@
      "lon": -77.069,
      "r": [
       [
-       6,
+       3,
        "2026-12-09",
        null,
        1
-      ]
-     ]
-    },
-    {
-     "block": "3100 block of BRANDYWINE STREET NW",
-     "lat": 38.949,
-     "lon": -77.063,
-     "r": [
-      [
-       0,
-       "2026-12-08",
-       "2026-12-08",
-       0
-      ],
-      [
-       25,
-       "2026-12-02",
-       "2026-12-04",
-       0
       ]
      ]
     },
@@ -5019,7 +5121,7 @@
      "lon": -77.066,
      "r": [
       [
-       26,
+       28,
        "2026-12-08",
        null,
        1
@@ -5038,7 +5140,7 @@
        0
       ],
       [
-       6,
+       3,
        "2026-12-01",
        "2026-12-15",
        0
@@ -5051,7 +5153,7 @@
      "lon": -77.064,
      "r": [
       [
-       23,
+       26,
        "2026-12-08",
        "2026-12-08",
        0
@@ -5076,7 +5178,7 @@
        0
       ],
       [
-       28,
+       30,
        "2026-12-04",
        null,
        1
@@ -5089,13 +5191,13 @@
      "lon": -77.064,
      "r": [
       [
-       27,
+       29,
        "2026-12-07",
        "2026-12-08",
        0
       ],
       [
-       27,
+       29,
        "2026-12-07",
        "2026-12-07",
        1
@@ -5108,7 +5210,7 @@
      "lon": -77.065,
      "r": [
       [
-       27,
+       29,
        "2026-12-07",
        "2026-12-08",
        0
@@ -5121,7 +5223,7 @@
      "lon": -77.066,
      "r": [
       [
-       18,
+       21,
        "2026-12-06",
        "2026-12-06",
        0
@@ -5134,7 +5236,7 @@
      "lon": -77.072,
      "r": [
       [
-       6,
+       3,
        "2026-12-06",
        null,
        1
@@ -5147,7 +5249,7 @@
      "lon": -77.07,
      "r": [
       [
-       6,
+       3,
        "2026-12-06",
        null,
        1
@@ -5160,7 +5262,7 @@
      "lon": -77.06,
      "r": [
       [
-       6,
+       3,
        "2026-12-05",
        null,
        1
@@ -5186,7 +5288,7 @@
      "lon": -77.064,
      "r": [
       [
-       11,
+       14,
        "2026-12-04",
        null,
        1
@@ -5199,7 +5301,7 @@
      "lon": -77.063,
      "r": [
       [
-       11,
+       14,
        "2026-12-04",
        null,
        1
@@ -5212,7 +5314,7 @@
      "lon": -77.058,
      "r": [
       [
-       29,
+       31,
        "2026-12-04",
        "2026-12-22",
        0
@@ -5225,7 +5327,7 @@
      "lon": -77.063,
      "r": [
       [
-       11,
+       14,
        "2026-12-04",
        null,
        1
@@ -5238,7 +5340,7 @@
      "lon": -77.065,
      "r": [
       [
-       6,
+       3,
        "2026-12-03",
        null,
        1
@@ -5251,7 +5353,7 @@
      "lon": -77.064,
      "r": [
       [
-       6,
+       3,
        "2026-12-03",
        null,
        1
@@ -5264,7 +5366,7 @@
      "lon": -77.07,
      "r": [
       [
-       6,
+       3,
        "2026-12-01",
        "2026-12-22",
        0
@@ -5277,25 +5379,25 @@
      "lon": -77.063,
      "r": [
       [
-       2,
+       5,
        "2026-12-01",
        "2026-12-08",
        0
       ],
       [
-       34,
+       4,
        "2026-11-30",
        "2026-12-01",
        0
       ],
       [
-       6,
+       3,
        "2026-11-30",
        "2026-12-22",
        0
       ],
       [
-       2,
+       5,
        "2026-11-30",
        "2026-12-08",
        0
@@ -5308,7 +5410,7 @@
      "lon": -77.07,
      "r": [
       [
-       31,
+       33,
        "2026-12-01",
        null,
        1
@@ -5321,7 +5423,7 @@
      "lon": -77.065,
      "r": [
       [
-       33,
+       35,
        "2026-11-30",
        "2026-12-15",
        0
@@ -5334,48 +5436,9 @@
      "lon": -77.068,
      "r": [
       [
-       2,
+       5,
        "2026-11-29",
        "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "4600 block of 30TH STREET NW",
-     "lat": 38.951,
-     "lon": -77.062,
-     "r": [
-      [
-       32,
-       "2026-11-28",
-       "2026-11-28",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "BRANDYWINE STREET NW AND RENO ROAD NW",
-     "lat": 38.95,
-     "lon": -77.072,
-     "r": [
-      [
-       32,
-       "2026-11-28",
-       "2026-11-28",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3000 block of GRANT ROAD NW",
-     "lat": 38.951,
-     "lon": -77.063,
-     "r": [
-      [
-       6,
-       "2026-11-28",
-       "2026-12-22",
        0
       ]
      ]
@@ -5384,8 +5447,8 @@
   }
  },
  "crime": {
-  "total": 10,
-  "previous_total": 10,
+  "total": 9,
+  "previous_total": 11,
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
@@ -5393,19 +5456,19 @@
     "previous": 7
    },
    {
-    "offense": "BURGLARY",
-    "count": 1,
-    "previous": 1
-   },
-   {
     "offense": "THEFT F/AUTO",
     "count": 1,
     "previous": 2
    },
    {
-    "offense": "ROBBERY",
+    "offense": "BURGLARY",
     "count": 1,
-    "previous": 0
+    "previous": 1
+   },
+   {
+    "offense": "ROBBERY",
+    "count": 0,
+    "previous": 1
    }
   ],
   "note": "Preliminary MPD counts by DC Code offense; not FBI NIBRS totals."
@@ -5438,7 +5501,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-28T07:39:47Z",
+  "generated_at": "2026-12-29T07:39:37Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -5453,7 +5516,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Van Ness through OTR assessment neighborhoods Forest Hills, Wakefield and North Cleveland Park in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Van Ness boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-28): 46% of the 3,957 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Van Ness through OTR assessment neighborhoods Forest Hills, Wakefield and North Cleveland Park in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Van Ness boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-29): 46% of the 3,957 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -5474,7 +5537,7 @@
    "area_parcels": 3957,
    "area_share_inside": 0.455,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-28"
+   "measured": "2026-12-29"
   },
   "primary": "house",
   "house": {
@@ -5490,10 +5553,10 @@
    "count_prev_12mo": 46
   },
   "last_60d": {
-   "median": 1500000,
-   "count": 8,
-   "median_ppsf": 780,
-   "ppsf_count": 8
+   "median": 1515000,
+   "count": 7,
+   "median_ppsf": 803,
+   "ppsf_count": 7
   },
   "above_assessment_12mo": {
    "n": 67,
@@ -5679,20 +5742,11 @@
     "beds": null,
     "sqft": null,
     "assessed": 311040
-   },
-   {
-    "address": "4430 Grant Rd NW",
-    "date": "2026-10-29",
-    "price": 760000,
-    "kind": "house",
-    "beds": 2,
-    "sqft": 1408,
-    "assessed": 1030050
    }
   ]
  },
  "streets": {
-  "generated_at": "2026-12-28T07:39:47Z",
+  "generated_at": "2026-12-29T07:39:37Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -5713,10 +5767,10 @@
   ],
   "curb": {
    "active_this_week": 34,
-   "starting_next_7d": 0,
+   "starting_next_7d": 1,
    "reserved_ft": 2464,
    "long_running_90d": 6,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-28: newest permit issued 2026-12-28, newest record update 2026-12-28, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-29: newest permit issued 2026-12-28, newest record update 2026-12-28, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Dumpsters",
@@ -5735,7 +5789,16 @@
      "count": 15
     }
    ],
-   "upcoming": []
+   "upcoming": [
+    {
+     "type": "Construction staging",
+     "block": "3500 block of Cumberland Street NW",
+     "start": "2027-01-05",
+     "end": "2027-03-02",
+     "ft": 220,
+     "hours": "7 am\u20135 pm"
+    }
+   ]
   },
   "trees": {
    "total": 1752,
@@ -5817,20 +5880,20 @@
    {
     "type": "Scheduled Yard Waste",
     "median_days": 7.79,
-    "city_median_days": 9.55,
+    "city_median_days": 9.6,
     "closed_n": 479
+   },
+   {
+    "type": "Bulk Collection",
+    "median_days": 7.76,
+    "city_median_days": 6.9,
+    "closed_n": 377
    },
    {
     "type": "Parking Enforcement",
     "median_days": 0.04,
     "city_median_days": 0.05,
-    "closed_n": 375
-   },
-   {
-    "type": "Bulk Collection",
-    "median_days": 7.77,
-    "city_median_days": 6.9,
-    "closed_n": 371
+    "closed_n": 376
    },
    {
     "type": "Trash Collection - Missed",
@@ -5859,14 +5922,14 @@
    {
     "type": "Missed Curbside Compost Collection",
     "median_days": 48.48,
-    "city_median_days": 4.7,
+    "city_median_days": 4.69,
     "closed_n": 40
    }
   ],
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-28T07:39:47Z",
+  "generated_at": "2026-12-29T07:39:37Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -5999,7 +6062,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-28T07:39:47Z",
+  "generated_at": "2026-12-29T07:39:37Z",
   "archive_days": 180,
   "sources": [
    {
@@ -6603,8 +6666,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-28T07:39:47Z",
-  "today": "2026-12-28",
+  "generated_at": "2026-12-29T07:39:37Z",
+  "today": "2026-12-29",
   "days_ahead": 30,
   "sources": [
    {
@@ -6767,7 +6830,7 @@
   ]
  },
  "blocks": {
-  "generated_at": "2026-12-28T07:39:47Z",
+  "generated_at": "2026-12-29T07:39:37Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -16787,7 +16850,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-28T07:39:47Z",
+  "generated_at": "2026-12-29T07:39:37Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
