@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-30T07:39:40Z",
+ "generated_at": "2026-12-31T07:39:51Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1071,49 +1071,26 @@
    "lat": 38.88271,
    "lon": -76.97573,
    "smd": "7F08"
-  },
-  {
-   "id": "SB2600178",
-   "issued": "2026-12-01T05:00:00Z",
-   "group": "Renovation & repair",
-   "type": "CONSTRUCTION",
-   "subtype": "MISCELLANEOUS",
-   "address": "2400 EAST CAPITOL ST SE 20003",
-   "work": "CFA/H\r\n\r\nGeophysical Boring for soil sample collection for RFK stadium Road Project. Boring will be drilled to 10 feet maximum. Backfilled, grouted and Asphalt patched. All cuttings will be contanerized and tested for hazardous materials.",
-   "zoning": "UNZONED",
-   "lat": 38.88979,
-   "lon": -76.9719,
-   "smd": "7D05"
   }
  ],
  "requests": {
-  "total": 38,
+  "total": 37,
   "previous_total": 35,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 14,
-    "previous": 15
+    "count": 15,
+    "previous": 14
    },
    {
     "type": "Bulk Collection",
     "count": 4,
-    "previous": 2
+    "previous": 1
    },
    {
     "type": "Dead Animal Collection",
     "count": 3,
     "previous": 0
-   },
-   {
-    "type": "Traffic Lights and Pedestrian Walk Signals",
-    "count": 2,
-    "previous": 5
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "count": 2,
-    "previous": 1
    },
    {
     "type": "Public Space Litter Can-Collection",
@@ -1124,6 +1101,16 @@
     "type": "Pothole",
     "count": 2,
     "previous": 2
+   },
+   {
+    "type": "DOEE - LIHEAP",
+    "count": 1,
+    "previous": 2
+   },
+   {
+    "type": "Traffic Lights and Pedestrian Walk Signals",
+    "count": 1,
+    "previous": 6
    },
    {
     "type": "Dockless Vehicle Parking Complaint",
@@ -1171,8 +1158,18 @@
     "previous": 1
    }
   ],
-  "open": 12,
+  "open": 9,
   "recent": [
+   {
+    "type": "Parking Enforcement",
+    "agency": "DPW",
+    "added": "2026-12-30T18:34:09Z",
+    "resolved": "2026-12-30T19:33:13Z",
+    "status": "Closed",
+    "block": "1900 block of INDEPENDENCE AVENUE SE",
+    "lat": 38.887,
+    "lon": -76.977
+   },
    {
     "type": "Parking Enforcement",
     "agency": "DPW",
@@ -1197,8 +1194,8 @@
     "type": "Trash Collection - Missed",
     "agency": "DPW",
     "added": "2026-12-29T16:11:45Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-30T13:25:12Z",
+    "status": "Closed",
     "block": "1800 block of POTOMAC AVENUE SE",
     "lat": 38.883,
     "lon": -76.978
@@ -1217,8 +1214,8 @@
     "type": "Bulk Collection",
     "agency": "DPW",
     "added": "2026-12-26T13:08:09Z",
-    "resolved": null,
-    "status": "Open",
+    "resolved": "2026-12-30T18:22:38Z",
+    "status": "Closed",
     "block": "1800 block of POTOMAC AVENUE SE",
     "lat": 38.883,
     "lon": -76.978
@@ -1532,26 +1529,6 @@
     "block": "1900 block of D STREET SE",
     "lat": 38.883,
     "lon": -76.976
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-11-30T21:10:15Z",
-    "resolved": "2026-11-30T21:10:15Z",
-    "status": "Closed",
-    "block": "1900 block of C STREET SE",
-    "lat": 38.885,
-    "lon": -76.977
-   },
-   {
-    "type": "Traffic Lights and Pedestrian Walk Signals",
-    "agency": "DDOT",
-    "added": "2026-11-30T17:29:05Z",
-    "resolved": null,
-    "status": "In-Progress",
-    "block": "100 block of 19TH STREET SE",
-    "lat": 38.886,
-    "lon": -76.977
    }
   ],
   "mapped": {
@@ -1574,6 +1551,19 @@
     "DOEE - LIHEAP"
    ],
    "blocks": [
+    {
+     "block": "1900 block of INDEPENDENCE AVENUE SE",
+     "lat": 38.887,
+     "lon": -76.977,
+     "r": [
+      [
+       0,
+       "2026-12-30",
+       "2026-12-30",
+       0
+      ]
+     ]
+    },
     {
      "block": "1900 block of C STREET SE",
      "lat": 38.885,
@@ -1620,12 +1610,6 @@
        "2026-12-03",
        "2026-12-04",
        0
-      ],
-      [
-       15,
-       "2026-11-30",
-       "2026-11-30",
-       0
       ]
      ]
     },
@@ -1643,14 +1627,14 @@
       [
        2,
        "2026-12-29",
-       null,
-       1
+       "2026-12-30",
+       0
       ],
       [
        1,
        "2026-12-26",
-       null,
-       1
+       "2026-12-30",
+       0
       ],
       [
        6,
@@ -1893,19 +1877,6 @@
        0
       ]
      ]
-    },
-    {
-     "block": "100 block of 19TH STREET SE",
-     "lat": 38.886,
-     "lon": -76.977,
-     "r": [
-      [
-       14,
-       "2026-11-30",
-       null,
-       1
-      ]
-     ]
     }
    ]
   }
@@ -1925,11 +1896,6 @@
     "previous": 0
    },
    {
-    "offense": "THEFT/OTHER",
-    "count": 0,
-    "previous": 3
-   },
-   {
     "offense": "BURGLARY",
     "count": 0,
     "previous": 1
@@ -1938,6 +1904,11 @@
     "offense": "THEFT F/AUTO",
     "count": 0,
     "previous": 1
+   },
+   {
+    "offense": "THEFT/OTHER",
+    "count": 0,
+    "previous": 3
    }
   ],
   "note": "Preliminary MPD counts by DC Code offense; not FBI NIBRS totals."
@@ -1970,7 +1941,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-30T07:39:40Z",
+  "generated_at": "2026-12-31T07:39:51Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -1985,7 +1956,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-30): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-31): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -2002,7 +1973,7 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-30"
+   "measured": "2026-12-31"
   },
   "primary": "house",
   "house": {
@@ -2166,7 +2137,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-30T07:39:40Z",
+  "generated_at": "2026-12-31T07:39:51Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2190,7 +2161,7 @@
    "starting_next_7d": 0,
    "reserved_ft": 1144,
    "long_running_90d": 4,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-30: newest permit issued 2026-12-29, newest record update 2026-12-29, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-31: newest permit issued 2026-12-29, newest record update 2026-12-29, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -2286,7 +2257,7 @@
   "service": [
    {
     "type": "Parking Enforcement",
-    "median_days": 0.07,
+    "median_days": 0.06,
     "city_median_days": 0.05,
     "closed_n": 154
    },
@@ -2299,13 +2270,13 @@
    {
     "type": "Illegal Dumping",
     "median_days": 3.48,
-    "city_median_days": 3.88,
+    "city_median_days": 3.87,
     "closed_n": 27
    },
    {
     "type": "Pothole",
     "median_days": 6.06,
-    "city_median_days": 3.34,
+    "city_median_days": 3.37,
     "closed_n": 26
    },
    {
@@ -2317,26 +2288,26 @@
    {
     "type": "Sanitation Enforcement",
     "median_days": 3.15,
-    "city_median_days": 1.09,
+    "city_median_days": 1.1,
     "closed_n": 15
    },
    {
     "type": "Dead Animal Collection",
     "median_days": 1.57,
-    "city_median_days": 1.76,
+    "city_median_days": 1.77,
     "closed_n": 12
    },
    {
-    "type": "Tree Inspection",
-    "median_days": 1.0,
-    "city_median_days": 0.61,
+    "type": "Bulk Collection",
+    "median_days": 5.19,
+    "city_median_days": 6.89,
     "closed_n": 12
    }
   ],
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-30T07:39:40Z",
+  "generated_at": "2026-12-31T07:39:51Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2450,7 +2421,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-30T07:39:40Z",
+  "generated_at": "2026-12-31T07:39:51Z",
   "archive_days": 180,
   "sources": [
    {
@@ -2599,7 +2570,7 @@
     "name": "Mayor's office",
     "url": "https://mayor.dc.gov/newsroom",
     "state": "ok",
-    "matched": 1,
+    "matched": 3,
     "fetched": 1
    },
    {
@@ -2618,6 +2589,20 @@
    }
   ],
   "items": [
+   {
+    "title": "Looking Back at 12 Years of Big Deals and Economic Progress",
+    "url": "https://mayor.dc.gov/release/looking-back-12-years-big-deals-and-economic-progress",
+    "source": "Mayor's office",
+    "published": "2026-12-30T17:07:23Z",
+    "first_seen": "2026-12-31T07:39:51Z"
+   },
+   {
+    "title": "Looking Back at 12 Years of Driving Down Homelessness and Getting DC Residents the Right Care at the Right Time",
+    "url": "https://mayor.dc.gov/release/looking-back-12-years-driving-down-homelessness-and-getting-dc-residents-right-care-right",
+    "source": "Mayor's office",
+    "published": "2026-12-30T17:07:18Z",
+    "first_seen": "2026-12-31T07:39:51Z"
+   },
    {
     "title": "DDOT Announces Completion of Pennsylvania and Potomac Avenues, SE Intersection Improvement Project",
     "url": "https://ddot.dc.gov/release/ddot-announces-completion-pennsylvania-and-potomac-avenues-se-intersection-improvement",
@@ -2968,8 +2953,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-30T07:39:40Z",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T07:39:51Z",
+  "today": "2026-12-31",
   "days_ahead": 30,
   "sources": [
    {
@@ -3030,7 +3015,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-30T07:39:40Z",
+  "generated_at": "2026-12-31T07:39:51Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -14534,7 +14519,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-30T07:39:40Z",
+  "generated_at": "2026-12-31T07:39:51Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
