@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2026-12-31T07:39:51Z",
+ "generated_at": "2027-01-01T07:39:07Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1075,12 +1075,12 @@
  ],
  "requests": {
   "total": 37,
-  "previous_total": 35,
+  "previous_total": 36,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 15,
-    "previous": 14
+    "count": 14,
+    "previous": 15
    },
    {
     "type": "Bulk Collection",
@@ -1101,6 +1101,11 @@
     "type": "Pothole",
     "count": 2,
     "previous": 2
+   },
+   {
+    "type": "Trash Collection - Missed",
+    "count": 2,
+    "previous": 1
    },
    {
     "type": "DOEE - LIHEAP",
@@ -1151,15 +1156,20 @@
     "type": "Bicycle Services",
     "count": 1,
     "previous": 0
-   },
-   {
-    "type": "Trash Collection - Missed",
-    "count": 1,
-    "previous": 1
    }
   ],
   "open": 9,
   "recent": [
+   {
+    "type": "Trash Collection - Missed",
+    "agency": "DPW",
+    "added": "2026-12-31T18:34:59Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "1800 block of POTOMAC AVENUE SE",
+    "lat": 38.883,
+    "lon": -76.978
+   },
    {
     "type": "Parking Enforcement",
     "agency": "DPW",
@@ -1234,8 +1244,8 @@
     "type": "Pothole",
     "agency": "DDOT",
     "added": "2026-12-24T05:36:48Z",
-    "resolved": null,
-    "status": "In-Progress",
+    "resolved": "2026-12-31T15:36:00Z",
+    "status": "Closed",
     "block": "BARNEY CIRCLE",
     "lat": 38.879,
     "lon": -76.981
@@ -1519,23 +1529,13 @@
     "block": "1900 block of C STREET SE",
     "lat": 38.886,
     "lon": -76.976
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-01T11:42:02Z",
-    "resolved": "2026-12-01T15:38:41Z",
-    "status": "Closed",
-    "block": "1900 block of D STREET SE",
-    "lat": 38.883,
-    "lon": -76.976
    }
   ],
   "mapped": {
    "types": [
+    "Trash Collection - Missed",
     "Parking Enforcement",
     "Bulk Collection",
-    "Trash Collection - Missed",
     "Bicycle Services",
     "Pothole",
     "DC How Am I Driving?",
@@ -1552,12 +1552,49 @@
    ],
    "blocks": [
     {
+     "block": "1800 block of POTOMAC AVENUE SE",
+     "lat": 38.883,
+     "lon": -76.978,
+     "r": [
+      [
+       0,
+       "2026-12-31",
+       null,
+       1
+      ],
+      [
+       2,
+       "2026-12-29",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-12-29",
+       "2026-12-30",
+       0
+      ],
+      [
+       2,
+       "2026-12-26",
+       "2026-12-30",
+       0
+      ],
+      [
+       6,
+       "2026-12-21",
+       "2026-12-28",
+       0
+      ]
+     ]
+    },
+    {
      "block": "1900 block of INDEPENDENCE AVENUE SE",
      "lat": 38.887,
      "lon": -76.977,
      "r": [
       [
-       0,
+       1,
        "2026-12-30",
        "2026-12-30",
        0
@@ -1570,13 +1607,13 @@
      "lon": -76.977,
      "r": [
       [
-       0,
+       1,
        "2026-12-30",
        "2026-12-30",
        0
       ],
       [
-       1,
+       2,
        "2026-12-28",
        null,
        1
@@ -1588,13 +1625,13 @@
        1
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
       ],
       [
-       1,
+       2,
        "2026-12-06",
        "2026-12-10",
        0
@@ -1606,40 +1643,9 @@
        0
       ],
       [
-       0,
+       1,
        "2026-12-03",
        "2026-12-04",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "1800 block of POTOMAC AVENUE SE",
-     "lat": 38.883,
-     "lon": -76.978,
-     "r": [
-      [
-       1,
-       "2026-12-29",
-       null,
-       1
-      ],
-      [
-       2,
-       "2026-12-29",
-       "2026-12-30",
-       0
-      ],
-      [
-       1,
-       "2026-12-26",
-       "2026-12-30",
-       0
-      ],
-      [
-       6,
-       "2026-12-21",
-       "2026-12-28",
        0
       ]
      ]
@@ -1665,8 +1671,8 @@
       [
        4,
        "2026-12-24",
-       null,
-       1
+       "2026-12-31",
+       0
       ],
       [
        5,
@@ -1688,7 +1694,7 @@
      "lon": -76.973,
      "r": [
       [
-       0,
+       1,
        "2026-12-22",
        "2026-12-22",
        0
@@ -1700,19 +1706,19 @@
        0
       ],
       [
-       0,
+       1,
        "2026-12-17",
        "2026-12-17",
        0
       ],
       [
-       0,
+       1,
        "2026-12-16",
        "2026-12-16",
        0
       ],
       [
-       0,
+       1,
        "2026-12-10",
        "2026-12-10",
        0
@@ -1724,19 +1730,19 @@
        0
       ],
       [
-       0,
+       1,
        "2026-12-09",
        "2026-12-09",
        0
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        1
       ],
       [
-       0,
+       1,
        "2026-12-08",
        "2026-12-08",
        0
@@ -1748,7 +1754,7 @@
        0
       ],
       [
-       0,
+       1,
        "2026-12-03",
        "2026-12-03",
        0
@@ -1832,7 +1838,7 @@
      "lon": -76.968,
      "r": [
       [
-       0,
+       1,
        "2026-12-03",
        "2026-12-04",
        0
@@ -1858,22 +1864,9 @@
      "lon": -76.976,
      "r": [
       [
-       0,
+       1,
        "2026-12-02",
        "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "1900 block of D STREET SE",
-     "lat": 38.883,
-     "lon": -76.976,
-     "r": [
-      [
-       0,
-       "2026-12-01",
-       "2026-12-01",
        0
       ]
      ]
@@ -1883,22 +1876,17 @@
  },
  "crime": {
   "total": 5,
-  "previous_total": 7,
+  "previous_total": 5,
   "by_offense": [
    {
     "offense": "ASSAULT W/DANGEROUS WEAPON",
     "count": 4,
-    "previous": 2
+    "previous": 1
    },
    {
     "offense": "MOTOR VEHICLE THEFT",
     "count": 1,
     "previous": 0
-   },
-   {
-    "offense": "BURGLARY",
-    "count": 0,
-    "previous": 1
    },
    {
     "offense": "THEFT F/AUTO",
@@ -1941,7 +1929,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2026-12-31T07:39:51Z",
+  "generated_at": "2027-01-01T07:39:07Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -1956,7 +1944,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2026-12-31): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2027-01-01): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -1973,7 +1961,7 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2026-12-31"
+   "measured": "2027-01-01"
   },
   "primary": "house",
   "house": {
@@ -1999,11 +1987,6 @@
    "of": 66
   },
   "by_month": [
-   {
-    "month": "2026-01",
-    "median": 1300000,
-    "count": 3
-   },
    {
     "month": "2026-02",
     "median": 901000,
@@ -2058,6 +2041,11 @@
     "month": "2026-12",
     "median": null,
     "count": 2
+   },
+   {
+    "month": "2027-01",
+    "median": null,
+    "count": 0
    }
   ],
   "by_month_basis": "houses only; calendar months, the last one in progress; median null when under 3 sales",
@@ -2137,7 +2125,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2026-12-31T07:39:51Z",
+  "generated_at": "2027-01-01T07:39:07Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2149,11 +2137,11 @@
    },
    {
     "name": "311 City Service Requests (OUC), layer 1 of 2",
-    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/18"
+    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/21"
    },
    {
     "name": "311 City Service Requests (OUC), layer 2 of 2",
-    "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/21"
+    "url": "https://maps2.dcgis.dc.gov/arcgis/rest/services/DCGIS_DATA/ServiceRequests/FeatureServer/22"
    }
   ],
   "curb": {
@@ -2161,7 +2149,7 @@
    "starting_next_7d": 0,
    "reserved_ft": 1144,
    "long_running_90d": 4,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2026-12-31: newest permit issued 2026-12-29, newest record update 2026-12-29, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2027-01-01: newest permit issued 2026-12-29, newest record update 2026-12-29, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -2275,20 +2263,20 @@
    },
    {
     "type": "Pothole",
-    "median_days": 6.06,
-    "city_median_days": 3.37,
-    "closed_n": 26
+    "median_days": 6.08,
+    "city_median_days": 3.46,
+    "closed_n": 27
    },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
     "median_days": 0.24,
-    "city_median_days": 0.21,
+    "city_median_days": 0.22,
     "closed_n": 22
    },
    {
     "type": "Sanitation Enforcement",
     "median_days": 3.15,
-    "city_median_days": 1.1,
+    "city_median_days": 1.09,
     "closed_n": 15
    },
    {
@@ -2307,7 +2295,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2026-12-31T07:39:51Z",
+  "generated_at": "2027-01-01T07:39:07Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2421,7 +2409,7 @@
   }
  },
  "news": {
-  "generated_at": "2026-12-31T07:39:51Z",
+  "generated_at": "2027-01-01T07:39:07Z",
   "archive_days": 180,
   "sources": [
    {
@@ -2500,7 +2488,7 @@
     "name": "Hill Rag",
     "url": "https://www.hillrag.com/",
     "state": "ok",
-    "matched": 5,
+    "matched": 6,
     "fetched": 1
    },
    {
@@ -2589,6 +2577,13 @@
    }
   ],
   "items": [
+   {
+    "title": "A 2026 Hill News Round-Up",
+    "url": "https://www.hillrag.com/2026/12/31/a-2026-hill-news-round-up/",
+    "source": "Hill Rag",
+    "published": "2026-12-31T14:53:39Z",
+    "first_seen": "2027-01-01T07:39:07Z"
+   },
    {
     "title": "Looking Back at 12 Years of Big Deals and Economic Progress",
     "url": "https://mayor.dc.gov/release/looking-back-12-years-big-deals-and-economic-progress",
@@ -2953,8 +2948,8 @@
   }
  },
  "events": {
-  "generated_at": "2026-12-31T07:39:51Z",
-  "today": "2026-12-31",
+  "generated_at": "2027-01-01T07:39:07Z",
+  "today": "2027-01-01",
   "days_ahead": 30,
   "sources": [
    {
@@ -3015,7 +3010,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2026-12-31T07:39:51Z",
+  "generated_at": "2027-01-01T07:39:07Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -14519,7 +14514,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2026-12-31T07:39:51Z",
+  "generated_at": "2027-01-01T07:39:07Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
