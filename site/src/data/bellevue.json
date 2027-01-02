@@ -1,7 +1,7 @@
 {
  "slug": "bellevue",
  "name": "Bellevue",
- "generated_at": "2027-01-01T07:39:07Z",
+ "generated_at": "2027-01-02T07:39:13Z",
  "boundary": {
   "source": "ANC single-member districts 8D01, 8D03, 8D05, 8D06, 8E07, 8E08 and 8E09, the homes in DC's BELLEVUE planning area (Open Data DC). 8D04 is left out: it is mostly the empty land at DC's southern tip.",
   "rings": [
@@ -8376,6 +8376,19 @@
    "smd": "8D06"
   },
   {
+   "id": "F2700162",
+   "issued": "2026-12-09T05:00:00Z",
+   "group": "Renovation & repair",
+   "type": "CONSTRUCTION",
+   "subtype": "FENCE",
+   "address": "3606 BROTHERS PL SE 20032",
+   "work": "Replace existing fence with new 6 ft white solid vinyl privacy fence with 1 ft diagonal lattice top, about 135 linear ft plus a 10 ft vinyl double gate, in the side and rear yards (runs A 16 ft, B 5 ft, gate C 10 ft, D 34 ft, E 80 ft), each run 0.08 to 1.96 ft inside the lot line. Remove and haul away the existing fence. Neighbors notified by certified mail. Contractor Ergeon Inc.",
+   "zoning": "R-2",
+   "lat": 38.83964,
+   "lon": -77.00594,
+   "smd": "8D01"
+  },
+  {
    "id": "M2700928",
    "issued": "2026-12-09T05:00:00Z",
    "group": "Electrical, plumbing & mechanical",
@@ -8402,19 +8415,6 @@
    "smd": "8E09"
   },
   {
-   "id": "F2700162",
-   "issued": "2026-12-09T05:00:00Z",
-   "group": "Renovation & repair",
-   "type": "CONSTRUCTION",
-   "subtype": "FENCE",
-   "address": "3606 BROTHERS PL SE 20032",
-   "work": "Replace existing fence with new 6 ft white solid vinyl privacy fence with 1 ft diagonal lattice top, about 135 linear ft plus a 10 ft vinyl double gate, in the side and rear yards (runs A 16 ft, B 5 ft, gate C 10 ft, D 34 ft, E 80 ft), each run 0.08 to 1.96 ft inside the lot line. Remove and haul away the existing fence. Neighbors notified by certified mail. Contractor Ergeon Inc.",
-   "zoning": "R-2",
-   "lat": 38.83964,
-   "lon": -77.00594,
-   "smd": "8D01"
-  },
-  {
    "id": "SOL2600327-EXT-1",
    "issued": "2026-12-08T05:00:00Z",
    "group": "Renovation & repair",
@@ -8426,19 +8426,6 @@
    "lat": 38.82389,
    "lon": -77.00321,
    "smd": "8D03"
-  },
-  {
-   "id": "P2702128",
-   "issued": "2026-12-07T05:00:00Z",
-   "group": "Electrical, plumbing & mechanical",
-   "type": "SUPPLEMENTAL",
-   "subtype": "PLUMBING AND GAS",
-   "address": "4112 MARTIN LUTHER KING JR AVE SW 20032",
-   "work": "",
-   "zoning": "R-2",
-   "lat": 38.82898,
-   "lon": -77.01218,
-   "smd": "8D01"
   },
   {
    "id": "E2702310",
@@ -8480,37 +8467,37 @@
    "smd": "8D01"
   },
   {
-   "id": "B2701619",
-   "issued": "2026-12-03T05:00:00Z",
-   "group": "Renovation & repair",
-   "type": "CONSTRUCTION",
-   "subtype": "ALTERATION AND REPAIR",
-   "address": "153 CHESAPEAKE ST SW 20032",
-   "work": "REMOVE AND REPLACE 11 WINDOWS, RENEWAL by ANDERSEN, NO STRUCTURAL CHANGES, NO WIDENING OF EXISTING OPENINGS",
+   "id": "P2702128",
+   "issued": "2026-12-07T05:00:00Z",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "PLUMBING AND GAS",
+   "address": "4112 MARTIN LUTHER KING JR AVE SW 20032",
+   "work": "",
    "zoning": "R-2",
-   "lat": 38.82889,
-   "lon": -77.01074,
+   "lat": 38.82898,
+   "lon": -77.01218,
    "smd": "8D01"
   }
  ],
  "requests": {
-  "total": 355,
-  "previous_total": 417,
+  "total": 349,
+  "previous_total": 409,
   "by_type": [
    {
     "type": "Bulk Collection",
-    "count": 68,
-    "previous": 75
+    "count": 70,
+    "previous": 71
    },
    {
     "type": "DOEE - LIHEAP",
-    "count": 54,
-    "previous": 102
+    "count": 51,
+    "previous": 103
    },
    {
     "type": "Parking Enforcement",
-    "count": 45,
-    "previous": 52
+    "count": 43,
+    "previous": 51
    },
    {
     "type": "Illegal Dumping",
@@ -8518,14 +8505,14 @@
     "previous": 18
    },
    {
-    "type": "Scheduled Yard Waste",
-    "count": 15,
-    "previous": 24
-   },
-   {
     "type": "DMV - Drivers License/ID Issues",
     "count": 15,
-    "previous": 6
+    "previous": 5
+   },
+   {
+    "type": "Scheduled Yard Waste",
+    "count": 14,
+    "previous": 22
    },
    {
     "type": "Abandoned Vehicle - On Public Property",
@@ -8534,7 +8521,7 @@
    },
    {
     "type": "Tree Inspection",
-    "count": 11,
+    "count": 12,
     "previous": 2
    },
    {
@@ -8555,12 +8542,7 @@
    {
     "type": "Sanitation Enforcement",
     "count": 7,
-    "previous": 19
-   },
-   {
-    "type": "Leaf  Collection Missed",
-    "count": 6,
-    "previous": 4
+    "previous": 18
    },
    {
     "type": "DMV - Vehicle Registration Issues",
@@ -8568,24 +8550,19 @@
     "previous": 2
    },
    {
-    "type": "DC Health Rodent & Vector Control",
-    "count": 5,
-    "previous": 4
-   },
-   {
-    "type": "Dead Animal Collection",
-    "count": 5,
-    "previous": 9
-   },
-   {
     "type": "Recycling Collection - Missed",
     "count": 5,
     "previous": 0
    },
    {
+    "type": "Leaf  Collection Missed",
+    "count": 5,
+    "previous": 5
+   },
+   {
     "type": "Out of State Parking Violation (ROSA)",
     "count": 5,
-    "previous": 9
+    "previous": 8
    },
    {
     "type": "Pothole",
@@ -8598,9 +8575,19 @@
     "previous": 3
    },
    {
+    "type": "DC Health Rodent & Vector Control",
+    "count": 4,
+    "previous": 5
+   },
+   {
+    "type": "Dead Animal Collection",
+    "count": 4,
+    "previous": 10
+   },
+   {
     "type": "Tree Pruning",
     "count": 3,
-    "previous": 1
+    "previous": 0
    },
    {
     "type": "Rat Replacement Containers",
@@ -8718,8 +8705,48 @@
     "previous": 2
    }
   ],
-  "open": 61,
+  "open": 65,
   "recent": [
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2027-01-01T19:02:29Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "Unit block of MISSISSIPPI AVENUE SE",
+    "lat": 38.832,
+    "lon": -77.007
+   },
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2027-01-01T18:54:46Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "Unit block of MISSISSIPPI AVENUE SE",
+    "lat": 38.833,
+    "lon": -77.006
+   },
+   {
+    "type": "Tree Inspection",
+    "agency": "DDOT",
+    "added": "2027-01-01T18:32:09Z",
+    "resolved": null,
+    "status": "In-Progress",
+    "block": "MARTIN LUTHER KING JR AVENUE SW AND FORRESTER STREET SW",
+    "lat": 38.825,
+    "lon": -77.013
+   },
+   {
+    "type": "Bulk Collection",
+    "agency": "DPW",
+    "added": "2027-01-01T07:32:54Z",
+    "resolved": null,
+    "status": "Open",
+    "block": "3800 block of 1ST STREET SE",
+    "lat": 38.834,
+    "lon": -77.006
+   },
    {
     "type": "Scheduled Yard Waste",
     "agency": "DPW",
@@ -9179,58 +9206,18 @@
     "block": "3800 block of 1ST STREET SE",
     "lat": 38.834,
     "lon": -77.006
-   },
-   {
-    "type": "DOEE - LIHEAP",
-    "agency": "DOEE",
-    "added": "2026-12-28T14:29:57Z",
-    "resolved": "2026-12-28T14:29:57Z",
-    "status": "Closed",
-    "block": "800 block of SOUTHERN AVENUE SE",
-    "lat": 38.828,
-    "lon": -76.992
-   },
-   {
-    "type": "Bulk Collection",
-    "agency": "DPW",
-    "added": "2026-12-28T13:28:46Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "4200 block of 6TH STREET SE",
-    "lat": 38.827,
-    "lon": -76.998
-   },
-   {
-    "type": "Illegal Dumping",
-    "agency": "DPW",
-    "added": "2026-12-28T12:35:00Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "700 block of BRANDYWINE STREET SE",
-    "lat": 38.83,
-    "lon": -76.995
-   },
-   {
-    "type": "DMV - Drivers License/ID Issues",
-    "agency": "DMV",
-    "added": "2026-12-28T02:17:55Z",
-    "resolved": null,
-    "status": "Open",
-    "block": "700 block of YUMA STREET SE",
-    "lat": 38.832,
-    "lon": -76.995
    }
   ],
   "mapped": {
    "types": [
-    "Scheduled Yard Waste",
     "Bulk Collection",
+    "Tree Inspection",
+    "Scheduled Yard Waste",
     "Roadway Signs",
     "Public Space Inspection",
     "Rat Replacement Containers",
     "Parking Enforcement",
     "Illegal Dumping",
-    "Tree Inspection",
     "OCTFME - Down Cable Wires",
     "DC Government Information",
     "DOEE - LIHEAP",
@@ -9270,12 +9257,124 @@
    ],
    "blocks": [
     {
+     "block": "Unit block of MISSISSIPPI AVENUE SE",
+     "lat": 38.832,
+     "lon": -77.007,
+     "r": [
+      [
+       0,
+       "2027-01-01",
+       null,
+       1
+      ],
+      [
+       6,
+       "2026-12-31",
+       "2026-12-31",
+       0
+      ],
+      [
+       6,
+       "2026-12-23",
+       "2026-12-23",
+       0
+      ],
+      [
+       6,
+       "2026-12-21",
+       "2026-12-21",
+       0
+      ],
+      [
+       6,
+       "2026-12-07",
+       "2026-12-07",
+       0
+      ],
+      [
+       6,
+       "2026-12-03",
+       "2026-12-03",
+       0
+      ]
+     ]
+    },
+    {
+     "block": "Unit block of MISSISSIPPI AVENUE SE",
+     "lat": 38.833,
+     "lon": -77.006,
+     "r": [
+      [
+       0,
+       "2027-01-01",
+       null,
+       1
+      ],
+      [
+       40,
+       "2026-12-11",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "MARTIN LUTHER KING JR AVENUE SW AND FORRESTER STREET SW",
+     "lat": 38.825,
+     "lon": -77.013,
+     "r": [
+      [
+       1,
+       "2027-01-01",
+       null,
+       1
+      ]
+     ]
+    },
+    {
+     "block": "3800 block of 1ST STREET SE",
+     "lat": 38.834,
+     "lon": -77.006,
+     "r": [
+      [
+       0,
+       "2027-01-01",
+       null,
+       1
+      ],
+      [
+       0,
+       "2026-12-28",
+       null,
+       1
+      ],
+      [
+       32,
+       "2026-12-15",
+       null,
+       1
+      ],
+      [
+       33,
+       "2026-12-15",
+       null,
+       1
+      ],
+      [
+       34,
+       "2026-12-15",
+       "2026-12-21",
+       0
+      ]
+     ]
+    },
+    {
      "block": "600 block of DARRINGTON STREET SE",
      "lat": 38.826,
      "lon": -76.998,
      "r": [
       [
-       0,
+       2,
        "2026-12-31",
        null,
        1
@@ -9288,7 +9387,7 @@
      "lon": -77.012,
      "r": [
       [
-       1,
+       0,
        "2026-12-31",
        null,
        1
@@ -9301,13 +9400,13 @@
      "lon": -76.998,
      "r": [
       [
-       1,
+       0,
        "2026-12-31",
        null,
        1
       ],
       [
-       6,
+       7,
        "2026-12-21",
        null,
        1
@@ -9319,19 +9418,19 @@
        0
       ],
       [
-       1,
+       0,
        "2026-12-18",
        "2026-12-22",
        0
       ],
       [
-       6,
+       7,
        "2026-12-10",
        null,
        1
       ],
       [
-       1,
+       0,
        "2026-12-09",
        "2026-12-16",
        0
@@ -9344,13 +9443,13 @@
      "lon": -77.012,
      "r": [
       [
-       2,
+       3,
        "2026-12-31",
        "2026-12-31",
        0
       ],
       [
-       1,
+       0,
        "2026-12-30",
        null,
        1
@@ -9362,7 +9461,7 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-21",
        "2026-12-21",
        0
@@ -9375,13 +9474,13 @@
      "lon": -77.009,
      "r": [
       [
-       3,
+       4,
        "2026-12-31",
        null,
        1
       ],
       [
-       7,
+       1,
        "2026-12-30",
        "2026-12-31",
        0
@@ -9393,25 +9492,25 @@
        0
       ],
       [
-       1,
+       0,
        "2026-12-14",
        "2026-12-22",
        0
       ],
       [
-       0,
+       2,
        "2026-12-11",
        "2026-12-24",
        0
       ],
       [
-       1,
+       0,
        "2026-12-08",
        "2026-12-16",
        0
       ],
       [
-       0,
+       2,
        "2026-12-04",
        "2026-12-17",
        0
@@ -9424,7 +9523,7 @@
      "lon": -76.993,
      "r": [
       [
-       4,
+       5,
        "2026-12-31",
        null,
        1
@@ -9443,7 +9542,7 @@
      "lon": -77.008,
      "r": [
       [
-       5,
+       6,
        "2026-12-31",
        "2026-12-31",
        0
@@ -9465,49 +9564,6 @@
        "2026-12-14",
        "2026-12-14",
        0
-      ],
-      [
-       10,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of MISSISSIPPI AVENUE SE",
-     "lat": 38.832,
-     "lon": -77.007,
-     "r": [
-      [
-       5,
-       "2026-12-31",
-       "2026-12-31",
-       0
-      ],
-      [
-       5,
-       "2026-12-23",
-       "2026-12-23",
-       0
-      ],
-      [
-       5,
-       "2026-12-21",
-       "2026-12-21",
-       0
-      ],
-      [
-       5,
-       "2026-12-07",
-       "2026-12-07",
-       0
-      ],
-      [
-       5,
-       "2026-12-03",
-       "2026-12-03",
-       0
       ]
      ]
     },
@@ -9517,13 +9573,13 @@
      "lon": -76.993,
      "r": [
       [
-       6,
+       7,
        "2026-12-31",
        null,
        1
       ],
       [
-       4,
+       5,
        "2026-12-29",
        null,
        1
@@ -9535,13 +9591,13 @@
        1
       ],
       [
-       5,
+       6,
        "2026-12-24",
        "2026-12-24",
        0
       ],
       [
-       5,
+       6,
        "2026-12-07",
        "2026-12-07",
        0
@@ -9554,13 +9610,13 @@
      "lon": -77.005,
      "r": [
       [
-       2,
+       3,
        "2026-12-31",
        null,
        1
       ],
       [
-       2,
+       3,
        "2026-12-30",
        "2026-12-30",
        0
@@ -9585,7 +9641,7 @@
      "lon": -77.007,
      "r": [
       [
-       1,
+       0,
        "2026-12-31",
        null,
        1
@@ -9597,19 +9653,19 @@
        1
       ],
       [
-       2,
+       3,
        "2026-12-29",
        "2026-12-29",
        0
       ],
       [
-       5,
+       6,
        "2026-12-24",
        "2026-12-24",
        0
       ],
       [
-       1,
+       0,
        "2026-12-23",
        "2026-12-30",
        0
@@ -9634,7 +9690,7 @@
      "lon": -77.0,
      "r": [
       [
-       1,
+       0,
        "2026-12-30",
        null,
        1
@@ -9647,13 +9703,13 @@
      "lon": -76.998,
      "r": [
       [
-       1,
+       0,
        "2026-12-30",
        null,
        1
       ],
       [
-       1,
+       0,
        "2026-12-18",
        "2026-12-22",
        0
@@ -9710,13 +9766,13 @@
      "lon": -76.994,
      "r": [
       [
-       5,
+       6,
        "2026-12-30",
        null,
        1
       ],
       [
-       5,
+       6,
        "2026-12-03",
        "2026-12-04",
        0
@@ -9748,7 +9804,7 @@
      "lon": -77.009,
      "r": [
       [
-       7,
+       1,
        "2026-12-30",
        "2026-12-30",
        0
@@ -9767,7 +9823,7 @@
        1
       ],
       [
-       1,
+       0,
        "2026-12-29",
        null,
        1
@@ -9779,7 +9835,7 @@
        0
       ],
       [
-       7,
+       1,
        "2026-12-14",
        "2026-12-15",
        0
@@ -9791,7 +9847,7 @@
        0
       ],
       [
-       7,
+       1,
        "2026-12-14",
        "2026-12-15",
        0
@@ -9823,13 +9879,13 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-20",
        "2026-12-20",
        0
       ],
       [
-       6,
+       7,
        "2026-12-15",
        null,
        1
@@ -9842,7 +9898,7 @@
      "lon": -77.005,
      "r": [
       [
-       1,
+       0,
        "2026-12-29",
        null,
        1
@@ -9972,13 +10028,13 @@
      "lon": -76.994,
      "r": [
       [
-       2,
+       3,
        "2026-12-29",
        null,
        1
       ],
       [
-       5,
+       6,
        "2026-12-14",
        "2026-12-14",
        0
@@ -9990,7 +10046,7 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-08",
        "2026-12-08",
        0
@@ -10002,7 +10058,7 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-03",
        "2026-12-03",
        0
@@ -10015,25 +10071,25 @@
      "lon": -76.993,
      "r": [
       [
-       1,
+       0,
        "2026-12-29",
        null,
        1
       ],
       [
-       1,
+       0,
        "2026-12-10",
        "2026-12-16",
        0
       ],
       [
-       1,
+       0,
        "2026-12-04",
        "2026-12-10",
        0
       ],
       [
-       6,
+       7,
        "2026-12-03",
        "2026-12-04",
        0
@@ -10046,13 +10102,13 @@
      "lon": -77.01,
      "r": [
       [
-       1,
+       0,
        "2026-12-28",
        null,
        1
       ],
       [
-       7,
+       1,
        "2026-12-24",
        "2026-12-24",
        0
@@ -10065,7 +10121,7 @@
      "lon": -77.009,
      "r": [
       [
-       4,
+       5,
        "2026-12-28",
        null,
        1
@@ -10078,7 +10134,7 @@
      "lon": -76.992,
      "r": [
       [
-       1,
+       0,
        "2026-12-28",
        null,
        1
@@ -10109,7 +10165,7 @@
        0
       ],
       [
-       1,
+       0,
        "2026-12-27",
        "2026-12-30",
        0
@@ -10122,13 +10178,13 @@
      "lon": -77.007,
      "r": [
       [
-       5,
+       6,
        "2026-12-28",
        "2026-12-28",
        0
       ],
       [
-       5,
+       6,
        "2026-12-21",
        "2026-12-21",
        0
@@ -10141,7 +10197,7 @@
      "lon": -77.007,
      "r": [
       [
-       6,
+       7,
        "2026-12-28",
        null,
        1
@@ -10175,37 +10231,6 @@
       [
        25,
        "2026-12-10",
-       "2026-12-21",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "3800 block of 1ST STREET SE",
-     "lat": 38.834,
-     "lon": -77.006,
-     "r": [
-      [
-       1,
-       "2026-12-28",
-       null,
-       1
-      ],
-      [
-       32,
-       "2026-12-15",
-       null,
-       1
-      ],
-      [
-       33,
-       "2026-12-15",
-       null,
-       1
-      ],
-      [
-       34,
-       "2026-12-15",
        "2026-12-21",
        0
       ]
@@ -10247,7 +10272,7 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-20",
        "2026-12-20",
        0
@@ -10284,7 +10309,7 @@
      "lon": -76.998,
      "r": [
       [
-       1,
+       0,
        "2026-12-28",
        null,
        1
@@ -10315,7 +10340,7 @@
      "lon": -76.995,
      "r": [
       [
-       6,
+       7,
        "2026-12-28",
        null,
        1
@@ -10353,7 +10378,7 @@
      "lon": -77.01,
      "r": [
       [
-       1,
+       0,
        "2026-12-28",
        "2026-12-30",
        0
@@ -10366,7 +10391,7 @@
      "lon": -77.012,
      "r": [
       [
-       5,
+       6,
        "2026-12-27",
        "2026-12-28",
        0
@@ -10385,25 +10410,25 @@
        0
       ],
       [
-       1,
+       0,
        "2026-12-18",
        "2026-12-22",
        0
       ],
       [
-       1,
+       0,
        "2026-12-14",
        "2026-12-22",
        0
       ],
       [
-       1,
+       0,
        "2026-12-10",
        "2026-12-16",
        0
       ],
       [
-       1,
+       0,
        "2026-12-07",
        "2026-12-10",
        0
@@ -10416,13 +10441,13 @@
      "lon": -77.011,
      "r": [
       [
-       1,
+       0,
        "2026-12-26",
        "2026-12-30",
        0
       ],
       [
-       1,
+       0,
        "2026-12-14",
        "2026-12-22",
        0
@@ -10447,7 +10472,7 @@
        0
       ],
       [
-       0,
+       2,
        "2026-12-18",
        "2026-12-31",
        0
@@ -10466,19 +10491,19 @@
      "lon": -77.012,
      "r": [
       [
-       7,
+       1,
        "2026-12-26",
        "2026-12-28",
        0
       ],
       [
-       1,
+       0,
        "2026-12-08",
        "2026-12-16",
        0
       ],
       [
-       5,
+       6,
        "2026-12-03",
        "2026-12-03",
        0
@@ -10543,13 +10568,13 @@
      "lon": -76.999,
      "r": [
       [
-       1,
+       0,
        "2026-12-26",
        "2026-12-30",
        0
       ],
       [
-       7,
+       1,
        "2026-12-09",
        "2026-12-10",
        0
@@ -10562,7 +10587,7 @@
      "lon": -77.011,
      "r": [
       [
-       0,
+       2,
        "2026-12-24",
        null,
        1
@@ -10575,7 +10600,7 @@
      "lon": -77.005,
      "r": [
       [
-       7,
+       1,
        "2026-12-24",
        "2026-12-24",
        0
@@ -10588,25 +10613,25 @@
      "lon": -77.006,
      "r": [
       [
-       5,
+       6,
        "2026-12-24",
        "2026-12-24",
        0
       ],
       [
-       6,
+       7,
        "2026-12-22",
        null,
        1
       ],
       [
-       5,
+       6,
        "2026-12-14",
        "2026-12-14",
        0
       ],
       [
-       5,
+       6,
        "2026-12-14",
        "2026-12-14",
        0
@@ -10618,31 +10643,31 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-14",
        "2026-12-14",
        0
       ],
       [
-       5,
+       6,
        "2026-12-14",
        "2026-12-14",
        0
       ],
       [
-       5,
+       6,
        "2026-12-13",
        "2026-12-13",
        0
       ],
       [
-       5,
+       6,
        "2026-12-12",
        "2026-12-12",
        0
       ],
       [
-       5,
+       6,
        "2026-12-12",
        "2026-12-12",
        0
@@ -10654,7 +10679,7 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-12",
        "2026-12-12",
        0
@@ -10679,19 +10704,19 @@
        1
       ],
       [
-       1,
+       0,
        "2026-12-23",
        "2026-12-30",
        0
       ],
       [
-       1,
+       0,
        "2026-12-18",
        "2026-12-22",
        0
       ],
       [
-       1,
+       0,
        "2026-12-03",
        "2026-12-10",
        0
@@ -10704,19 +10729,19 @@
      "lon": -77.007,
      "r": [
       [
-       1,
+       0,
        "2026-12-23",
        "2026-12-30",
        0
       ],
       [
-       6,
+       7,
        "2026-12-14",
        null,
        1
       ],
       [
-       1,
+       0,
        "2026-12-14",
        "2026-12-22",
        0
@@ -10774,25 +10799,25 @@
      "lon": -76.996,
      "r": [
       [
-       6,
+       7,
        "2026-12-23",
        "2026-12-29",
        0
       ],
       [
-       1,
+       0,
        "2026-12-21",
        "2026-12-30",
        0
       ],
       [
-       1,
+       0,
        "2026-12-18",
        "2026-12-21",
        1
       ],
       [
-       7,
+       1,
        "2026-12-04",
        "2026-12-04",
        0
@@ -10843,7 +10868,7 @@
      "lon": -76.996,
      "r": [
       [
-       1,
+       0,
        "2026-12-22",
        "2026-12-30",
        0
@@ -10887,19 +10912,19 @@
      "lon": -77.012,
      "r": [
       [
-       0,
+       2,
        "2026-12-22",
        "2026-12-31",
        0
       ],
       [
-       6,
+       7,
        "2026-12-15",
        null,
        1
       ],
       [
-       0,
+       2,
        "2026-12-10",
        "2026-12-24",
        0
@@ -10912,7 +10937,7 @@
      "lon": -76.997,
      "r": [
       [
-       1,
+       0,
        "2026-12-22",
        "2026-12-30",
        0
@@ -10925,7 +10950,7 @@
      "lon": -77.01,
      "r": [
       [
-       1,
+       0,
        "2026-12-21",
        "2026-12-30",
        0
@@ -10944,19 +10969,19 @@
        0
       ],
       [
-       0,
+       2,
        "2026-12-08",
        "2026-12-24",
        0
       ],
       [
-       1,
+       0,
        "2026-12-08",
        "2026-12-16",
        0
       ],
       [
-       6,
+       7,
        "2026-12-04",
        "2026-12-15",
        0
@@ -10969,7 +10994,7 @@
      "lon": -77.012,
      "r": [
       [
-       1,
+       0,
        "2026-12-21",
        "2026-12-30",
        0
@@ -10994,7 +11019,7 @@
        1
       ],
       [
-       1,
+       0,
        "2026-12-04",
        "2026-12-10",
        0
@@ -11045,7 +11070,7 @@
      "lon": -77.011,
      "r": [
       [
-       1,
+       0,
        "2026-12-21",
        "2026-12-30",
        0
@@ -11058,7 +11083,7 @@
      "lon": -77.009,
      "r": [
       [
-       6,
+       7,
        "2026-12-21",
        "2026-12-23",
        0
@@ -11084,19 +11109,19 @@
      "lon": -77.012,
      "r": [
       [
-       1,
+       0,
        "2026-12-20",
        "2026-12-30",
        0
       ],
       [
-       0,
+       2,
        "2026-12-19",
        "2026-12-31",
        0
       ],
       [
-       0,
+       2,
        "2026-12-11",
        "2026-12-24",
        0
@@ -11134,7 +11159,7 @@
      "lon": -77.007,
      "r": [
       [
-       5,
+       6,
        "2026-12-20",
        "2026-12-20",
        0
@@ -11172,13 +11197,13 @@
      "lon": -77.012,
      "r": [
       [
-       0,
+       2,
        "2026-12-19",
        "2026-12-31",
        0
       ],
       [
-       1,
+       0,
        "2026-12-19",
        "2026-12-22",
        0
@@ -11255,13 +11280,13 @@
      "lon": -76.998,
      "r": [
       [
-       1,
+       0,
        "2026-12-18",
        "2026-12-22",
        0
       ],
       [
-       1,
+       0,
        "2026-12-10",
        "2026-12-16",
        0
@@ -11280,7 +11305,7 @@
        0
       ],
       [
-       1,
+       0,
        "2026-12-17",
        "2026-12-22",
        0
@@ -11302,12 +11327,6 @@
        10,
        "2026-12-15",
        "2026-12-15",
-       0
-      ],
-      [
-       31,
-       "2026-12-02",
-       "2026-12-02",
        0
       ]
      ]
@@ -11406,13 +11425,13 @@
      "lon": -77.006,
      "r": [
       [
-       5,
+       6,
        "2026-12-18",
        "2026-12-18",
        0
       ],
       [
-       5,
+       6,
        "2026-12-18",
        "2026-12-18",
        0
@@ -11450,7 +11469,7 @@
        0
       ],
       [
-       7,
+       1,
        "2026-12-09",
        "2026-12-10",
        0
@@ -11514,13 +11533,13 @@
      "lon": -76.997,
      "r": [
       [
-       6,
+       7,
        "2026-12-16",
        null,
        1
       ],
       [
-       6,
+       7,
        "2026-12-11",
        null,
        1
@@ -11564,7 +11583,7 @@
        0
       ],
       [
-       5,
+       6,
        "2026-12-14",
        "2026-12-14",
        0
@@ -11577,7 +11596,7 @@
      "lon": -76.997,
      "r": [
       [
-       1,
+       0,
        "2026-12-15",
        "2026-12-22",
        0
@@ -11596,7 +11615,7 @@
      "lon": -77.011,
      "r": [
       [
-       1,
+       0,
        "2026-12-15",
        "2026-12-22",
        0
@@ -11609,7 +11628,7 @@
      "lon": -76.993,
      "r": [
       [
-       6,
+       7,
        "2026-12-15",
        null,
        1
@@ -11635,7 +11654,7 @@
      "lon": -76.999,
      "r": [
       [
-       1,
+       0,
        "2026-12-15",
        "2026-12-22",
        0
@@ -11648,7 +11667,7 @@
      "lon": -77.007,
      "r": [
       [
-       5,
+       6,
        "2026-12-15",
        "2026-12-15",
        0
@@ -11693,7 +11712,7 @@
      "lon": -77.007,
      "r": [
       [
-       6,
+       7,
        "2026-12-14",
        "2026-12-15",
        0
@@ -11738,7 +11757,7 @@
        0
       ],
       [
-       0,
+       2,
        "2026-12-08",
        "2026-12-24",
        0
@@ -11751,7 +11770,7 @@
      "lon": -77.01,
      "r": [
       [
-       1,
+       0,
        "2026-12-14",
        "2026-12-16",
        0
@@ -11764,27 +11783,15 @@
      "lon": -76.997,
      "r": [
       [
-       1,
+       0,
        "2026-12-13",
        "2026-12-16",
        0
       ],
       [
-       1,
+       0,
        "2026-12-03",
        "2026-12-10",
-       0
-      ],
-      [
-       5,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       5,
-       "2026-12-02",
-       "2026-12-02",
        0
       ]
      ]
@@ -11795,7 +11802,7 @@
      "lon": -77.008,
      "r": [
       [
-       5,
+       6,
        "2026-12-13",
        "2026-12-13",
        0
@@ -11821,7 +11828,7 @@
      "lon": -77.011,
      "r": [
       [
-       1,
+       0,
        "2026-12-12",
        "2026-12-16",
        0
@@ -11847,7 +11854,7 @@
      "lon": -76.991,
      "r": [
       [
-       0,
+       2,
        "2026-12-12",
        "2026-12-24",
        0
@@ -11911,7 +11918,7 @@
      "lon": -76.991,
      "r": [
       [
-       1,
+       0,
        "2026-12-11",
        "2026-12-16",
        0
@@ -11957,25 +11964,12 @@
      ]
     },
     {
-     "block": "Unit block of MISSISSIPPI AVENUE SE",
-     "lat": 38.833,
-     "lon": -77.006,
-     "r": [
-      [
-       40,
-       "2026-12-11",
-       null,
-       1
-      ]
-     ]
-    },
-    {
      "block": "3900 block of SOUTH CAPITOL STREET SW",
      "lat": 38.832,
      "lon": -77.009,
      "r": [
       [
-       6,
+       7,
        "2026-12-11",
        "2026-12-11",
        0
@@ -11988,7 +11982,7 @@
      "lon": -77.003,
      "r": [
       [
-       5,
+       6,
        "2026-12-10",
        "2026-12-10",
        0
@@ -12007,7 +12001,7 @@
      "lon": -77.004,
      "r": [
       [
-       6,
+       7,
        "2026-12-10",
        "2026-12-11",
        0
@@ -12033,7 +12027,7 @@
      "lon": -77.01,
      "r": [
       [
-       1,
+       0,
        "2026-12-10",
        "2026-12-16",
        0
@@ -12046,7 +12040,7 @@
      "lon": -77.008,
      "r": [
       [
-       5,
+       6,
        "2026-12-10",
        "2026-12-10",
        0
@@ -12085,7 +12079,7 @@
      "lon": -77.008,
      "r": [
       [
-       6,
+       7,
        "2026-12-08",
        "2026-12-14",
        0
@@ -12098,7 +12092,7 @@
      "lon": -77.007,
      "r": [
       [
-       5,
+       6,
        "2026-12-08",
        "2026-12-08",
        0
@@ -12127,12 +12121,6 @@
        42,
        "2026-12-08",
        "2026-12-14",
-       0
-      ],
-      [
-       0,
-       "2026-12-02",
-       "2026-12-17",
        0
       ]
      ]
@@ -12182,7 +12170,7 @@
      "lon": -77.01,
      "r": [
       [
-       1,
+       0,
        "2026-12-08",
        "2026-12-10",
        0
@@ -12195,7 +12183,7 @@
      "lon": -76.998,
      "r": [
       [
-       5,
+       6,
        "2026-12-08",
        "2026-12-08",
        0
@@ -12208,7 +12196,7 @@
      "lon": -77.01,
      "r": [
       [
-       1,
+       0,
        "2026-12-07",
        "2026-12-10",
        0
@@ -12246,7 +12234,7 @@
        0
       ],
       [
-       1,
+       0,
        "2026-12-06",
        "2026-12-10",
        0
@@ -12259,7 +12247,7 @@
      "lon": -77.012,
      "r": [
       [
-       7,
+       1,
        "2026-12-07",
        "2026-12-07",
        0
@@ -12276,18 +12264,6 @@
        "2026-12-07",
        "2026-12-09",
        0
-      ],
-      [
-       10,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       10,
-       "2026-12-02",
-       "2026-12-02",
-       0
       ]
      ]
     },
@@ -12297,7 +12273,7 @@
      "lon": -76.996,
      "r": [
       [
-       1,
+       0,
        "2026-12-07",
        "2026-12-10",
        0
@@ -12336,7 +12312,7 @@
      "lon": -76.99,
      "r": [
       [
-       1,
+       0,
        "2026-12-07",
        "2026-12-10",
        0
@@ -12353,12 +12329,6 @@
        "2026-12-07",
        "2026-12-07",
        0
-      ],
-      [
-       30,
-       "2026-12-02",
-       "2026-12-04",
-       0
       ]
      ]
     },
@@ -12368,7 +12338,7 @@
      "lon": -77.002,
      "r": [
       [
-       0,
+       2,
        "2026-12-06",
        "2026-12-24",
        0
@@ -12420,20 +12390,14 @@
      "lon": -77.011,
      "r": [
       [
-       1,
+       0,
        "2026-12-05",
        "2026-12-10",
        0
       ],
       [
-       1,
+       0,
        "2026-12-04",
-       "2026-12-10",
-       0
-      ],
-      [
-       1,
-       "2026-12-02",
        "2026-12-10",
        0
       ]
@@ -12445,7 +12409,7 @@
      "lon": -76.992,
      "r": [
       [
-       1,
+       0,
        "2026-12-04",
        "2026-12-10",
        0
@@ -12458,13 +12422,13 @@
      "lon": -77.0,
      "r": [
       [
-       5,
+       6,
        "2026-12-04",
        "2026-12-04",
        1
       ],
       [
-       5,
+       6,
        "2026-12-04",
        "2026-12-04",
        0
@@ -12477,7 +12441,7 @@
      "lon": -77.0,
      "r": [
       [
-       5,
+       6,
        "2026-12-03",
        "2026-12-03",
        0
@@ -12542,7 +12506,7 @@
      "lon": -77.008,
      "r": [
       [
-       6,
+       7,
        "2026-12-03",
        null,
        1
@@ -12561,36 +12525,23 @@
        0
       ]
      ]
-    },
-    {
-     "block": "Unit block of BRANDYWINE STREET SW",
-     "lat": 38.829,
-     "lon": -77.01,
-     "r": [
-      [
-       22,
-       "2026-12-02",
-       "2026-12-09",
-       0
-      ]
-     ]
     }
    ]
   }
  },
  "crime": {
-  "total": 36,
-  "previous_total": 27,
+  "total": 33,
+  "previous_total": 30,
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
-    "count": 14,
-    "previous": 7
+    "count": 12,
+    "previous": 9
    },
    {
     "offense": "THEFT F/AUTO",
-    "count": 7,
-    "previous": 2
+    "count": 6,
+    "previous": 3
    },
    {
     "offense": "BURGLARY",
@@ -12672,7 +12623,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -12687,7 +12638,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Bellevue through OTR assessment sub-areas Congress Heights A and C in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Bellevue boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2027-01-01): 64% of the 2,419 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 79% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Bellevue through OTR assessment sub-areas Congress Heights A and C in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Bellevue boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2027-01-02): 64% of the 2,419 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 79% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -12704,7 +12655,7 @@
    "area_parcels": 2419,
    "area_share_inside": 0.64,
    "boundary_share_in_area": 0.791,
-   "measured": "2027-01-01"
+   "measured": "2027-01-02"
   },
   "primary": "house",
   "house": {
@@ -12722,8 +12673,8 @@
   "last_60d": {
    "median": 273000,
    "count": 2,
-   "median_ppsf": 278,
-   "ppsf_count": 2
+   "median_ppsf": null,
+   "ppsf_count": 0
   },
   "above_assessment_12mo": {
    "n": 26,
@@ -12798,8 +12749,8 @@
     "date": "2026-12-08",
     "price": 155000,
     "kind": "house",
-    "beds": 2,
-    "sqft": 918,
+    "beds": null,
+    "sqft": null,
     "assessed": 304600
    },
    {
@@ -12807,14 +12758,14 @@
     "date": "2026-12-01",
     "price": 391000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1008,
+    "beds": null,
+    "sqft": null,
     "assessed": 393810
    }
   ]
  },
  "streets": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -12834,11 +12785,11 @@
    }
   ],
   "curb": {
-   "active_this_week": 28,
-   "starting_next_7d": 3,
-   "reserved_ft": 1518,
+   "active_this_week": 30,
+   "starting_next_7d": 5,
+   "reserved_ft": 1650,
    "long_running_90d": 20,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2027-01-01: newest permit issued 2026-12-29, newest record update 2026-12-29, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2027-01-02: newest permit issued 2027-01-02, newest record update 2027-01-02, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
@@ -12851,6 +12802,10 @@
     {
      "type": "Utility & DDOT work",
      "count": 18
+    },
+    {
+     "type": "Events & reserved parking",
+     "count": 2
     }
    ],
    "upcoming": [
@@ -12877,6 +12832,22 @@
      "end": "2027-03-01",
      "ft": 88,
      "hours": "8 am\u20135:30 pm"
+    },
+    {
+     "type": "Events & reserved parking",
+     "block": "Unit block of Mississippi Avenue SE",
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "ft": 66,
+     "hours": "9:30 am\u20133:30 pm"
+    },
+    {
+     "type": "Events & reserved parking",
+     "block": "Unit block of Mississippi Avenue SE",
+     "start": "2027-01-08",
+     "end": "2027-01-08",
+     "ft": 66,
+     "hours": "9:30 am\u20133:30 pm"
     }
    ]
   },
@@ -12924,7 +12895,7 @@
      "count": 83
     },
     {
-     "name": "Japanese zelkova",
+     "name": "Eastern redbud",
      "count": 81
     }
    ],
@@ -12962,13 +12933,13 @@
     "type": "Bulk Collection",
     "median_days": 6.62,
     "city_median_days": 6.89,
-    "closed_n": 833
+    "closed_n": 832
    },
    {
     "type": "Parking Enforcement",
     "median_days": 0.04,
     "city_median_days": 0.05,
-    "closed_n": 633
+    "closed_n": 632
    },
    {
     "type": "DC Government Information",
@@ -12997,7 +12968,7 @@
    {
     "type": "Abandoned Vehicle - On Public Property",
     "median_days": 2.99,
-    "city_median_days": 2.96,
+    "city_median_days": 2.95,
     "closed_n": 209
    },
    {
@@ -13010,7 +12981,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -13119,9 +13090,9 @@
    }
   },
   "archive": {
-   "week_label": "December 26, 1926 \u2013 January 1, 1927",
-   "week_start": "1926-12-26",
-   "week_end": "1927-01-01",
+   "week_label": "January 2\u20138, 1927",
+   "week_start": "1927-01-02",
+   "week_end": "1927-01-08",
    "paper": "Evening Star",
    "terms": [
     "Bellevue",
@@ -13129,11 +13100,11 @@
    ],
    "clips": [],
    "screened": 0,
-   "note": "No usable mentions in the Evening Star for December 26, 1926 \u2013 January 1, 1927 (5 matching pages searched). Some weeks a neighborhood just isn't in the paper. Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
+   "note": "No usable mentions in the Evening Star for January 2\u20138, 1927 (0 matching pages searched). Some weeks a neighborhood just isn't in the paper. Clips are machine-read text (OCR) from scanned Evening Star pages on the Library of Congress's Chronicling America, lightly cleaned (line-break hyphens rejoined, stray symbols removed); misspellings are the scanner's. Newspapers this old are public domain. Each clip links to its page at loc.gov. Clips that mention race, covenants, deed restrictions or slurs are skipped automatically (keyword list: race, races, racial, colored, coloured, negro, negroes, white only, whites only, for whites, white people, white persons, white residents, caucasian, segregation, segregated, covenant, covenants, restricted, restriction, restrictions, plus a list of slurs), because they need an editor's context; legal notices and lists of private individuals are skipped too."
   }
  },
  "news": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "archive_days": 180,
   "sources": [
    {
@@ -13344,8 +13315,8 @@
   }
  },
  "events": {
-  "generated_at": "2027-01-01T07:39:07Z",
-  "today": "2027-01-01",
+  "generated_at": "2027-01-02T07:39:13Z",
+  "today": "2027-01-02",
   "days_ahead": 30,
   "sources": [
    {
@@ -13470,7 +13441,7 @@
   ]
  },
  "blocks": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -13504,7 +13475,7 @@
   "lookup_errors": [],
   "leaf_status": {
    "8C": "The first pass for leaf collection in Section C in Wards 1\u20138 is complete.",
-   "8B": "The first pass for leaf collection in Section B in Wards 1-8 is complete."
+   "8B": "Collection in Section B has been delayed one week and will now begin Monday, January 11, 2027.Section B residents, please have your leaves at the tree box or curbside by Sunday, January 10."
   },
   "schools": {
    "dcps_266.0": {
@@ -30597,7 +30568,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",

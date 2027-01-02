@@ -1,7 +1,7 @@
 {
  "slug": "noma",
  "name": "NoMa",
- "generated_at": "2027-01-01T07:39:07Z",
+ "generated_at": "2027-01-02T07:39:13Z",
  "boundary": {
   "source": "NoMa Business Improvement District boundary (Open Data DC). DC has no planning area for NoMa.",
   "rings": [
@@ -439,6 +439,45 @@
  },
  "permits": [
   {
+   "id": "P2702795",
+   "issued": "2026-12-30T05:00:00Z",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "PLUMBING AND GAS",
+   "address": "750 1ST ST NE 20002",
+   "work": "",
+   "zoning": "D-5",
+   "lat": 38.89989,
+   "lon": -77.00744,
+   "smd": "6E07"
+  },
+  {
+   "id": "B2605364",
+   "issued": "2026-12-30T05:00:00Z",
+   "group": "Renovation & repair",
+   "type": "CONSTRUCTION",
+   "subtype": "ALTERATION AND REPAIR",
+   "address": "131 M ST NE 20002",
+   "work": "Interior Tenant Alteration to 807SqFt on the 1st floor to establish a Security Entry area",
+   "zoning": "D-5",
+   "lat": 38.90516,
+   "lon": -77.00467,
+   "smd": "6E06"
+  },
+  {
+   "id": "P2702796",
+   "issued": "2026-12-30T05:00:00Z",
+   "group": "Electrical, plumbing & mechanical",
+   "type": "SUPPLEMENTAL",
+   "subtype": "PLUMBING AND GAS",
+   "address": "750 1ST ST NE 20002",
+   "work": "",
+   "zoning": "D-5",
+   "lat": 38.89989,
+   "lon": -77.00744,
+   "smd": "6E07"
+  },
+  {
    "id": "E2702934",
    "issued": "2026-12-29T05:00:00Z",
    "group": "Electrical, plumbing & mechanical",
@@ -557,18 +596,18 @@
   }
  ],
  "requests": {
-  "total": 303,
-  "previous_total": 400,
+  "total": 276,
+  "previous_total": 410,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 115,
+    "count": 110,
     "previous": 132
    },
    {
     "type": "DOEE - LIHEAP",
-    "count": 38,
-    "previous": 69
+    "count": 37,
+    "previous": 65
    },
    {
     "type": "Dockless Vehicle Parking Complaint",
@@ -577,38 +616,28 @@
    },
    {
     "type": "Out of State Parking Violation (ROSA)",
-    "count": 13,
-    "previous": 17
+    "count": 12,
+    "previous": 18
    },
    {
     "type": "DC Health Rodent & Vector Control",
-    "count": 10,
-    "previous": 5
-   },
-   {
-    "type": "Roadway Signs",
     "count": 9,
-    "previous": 13
-   },
-   {
-    "type": "Sidewalk Repair",
-    "count": 8,
-    "previous": 9
-   },
-   {
-    "type": "Streetlight Repair Investigation",
-    "count": 8,
-    "previous": 8
+    "previous": 6
    },
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
     "count": 8,
-    "previous": 26
+    "previous": 24
    },
    {
-    "type": "DC Government Information",
+    "type": "Roadway Signs",
+    "count": 7,
+    "previous": 15
+   },
+   {
+    "type": "Sidewalk Repair",
     "count": 6,
-    "previous": 2
+    "previous": 11
    },
    {
     "type": "Illegal Dumping",
@@ -621,9 +650,14 @@
     "previous": 5
    },
    {
-    "type": "DMV - Drivers License/ID Issues",
-    "count": 4,
-    "previous": 8
+    "type": "DC Government Information",
+    "count": 5,
+    "previous": 3
+   },
+   {
+    "type": "Streetlight Repair Investigation",
+    "count": 5,
+    "previous": 11
    },
    {
     "type": "Leaf  Collection Missed",
@@ -636,16 +670,6 @@
     "previous": 0
    },
    {
-    "type": "Graffiti Removal",
-    "count": 3,
-    "previous": 2
-   },
-   {
-    "type": "Tree Inspection",
-    "count": 3,
-    "previous": 2
-   },
-   {
     "type": "DC How Am I Driving?",
     "count": 3,
     "previous": 0
@@ -656,6 +680,11 @@
     "previous": 4
    },
    {
+    "type": "DMV - Drivers License/ID Issues",
+    "count": 3,
+    "previous": 9
+   },
+   {
     "type": "DMV - Vehicle Registration Issues",
     "count": 3,
     "previous": 4
@@ -664,21 +693,6 @@
     "type": "Pothole",
     "count": 3,
     "previous": 1
-   },
-   {
-    "type": "DOB - Vacant Private Property Inspection",
-    "count": 2,
-    "previous": 0
-   },
-   {
-    "type": "Public Space Litter Can-Collection",
-    "count": 2,
-    "previous": 4
-   },
-   {
-    "type": "Traffic Safety Input",
-    "count": 2,
-    "previous": 4
    },
    {
     "type": "Recycling Collection - Missed",
@@ -693,7 +707,7 @@
    {
     "type": "DMV - Driver and Vehicle Services Refund",
     "count": 2,
-    "previous": 1
+    "previous": 0
    },
    {
     "type": "Bicycle Services",
@@ -703,22 +717,7 @@
    {
     "type": "DMV - Online Processing Issues",
     "count": 2,
-    "previous": 3
-   },
-   {
-    "type": "Roadway Markings / Pylons",
-    "count": 1,
-    "previous": 0
-   },
-   {
-    "type": "Tree Planting",
-    "count": 1,
-    "previous": 2
-   },
-   {
-    "type": "Bulk Collection",
-    "count": 1,
-    "previous": 3
+    "previous": 1
    },
    {
     "type": "Parking Meter Repair",
@@ -731,9 +730,24 @@
     "previous": 1
    },
    {
+    "type": "Tree Inspection",
+    "count": 1,
+    "previous": 4
+   },
+   {
     "type": "Illegal Poster",
     "count": 1,
     "previous": 4
+   },
+   {
+    "type": "Graffiti Removal",
+    "count": 1,
+    "previous": 4
+   },
+   {
+    "type": "DOB - Vacant Private Property Inspection",
+    "count": 1,
+    "previous": 1
    },
    {
     "type": "DC Dog Park Maintenance (DGS)",
@@ -751,19 +765,29 @@
     "previous": 0
    },
    {
+    "type": "Traffic Safety Input",
+    "count": 1,
+    "previous": 5
+   },
+   {
     "type": "Residential Parking Permit Violation",
     "count": 1,
     "previous": 2
    },
    {
+    "type": "Public Space Litter Can-Collection",
+    "count": 1,
+    "previous": 5
+   },
+   {
     "type": "Public Space Inspection",
     "count": 1,
-    "previous": 1
+    "previous": 0
    },
    {
     "type": "Tree Removal",
     "count": 1,
-    "previous": 5
+    "previous": 4
    },
    {
     "type": "Container Removal",
@@ -776,7 +800,7 @@
     "previous": 0
    }
   ],
-  "open": 36,
+  "open": 33,
   "recent": [
    {
     "type": "Bicycle Services",
@@ -1320,10 +1344,7 @@
     "Illegal Poster",
     "Tree Inspection",
     "DFHV - For Hire Vehicle Concerns",
-    "Parking Meter Repair",
-    "Bulk Collection",
-    "Tree Planting",
-    "Roadway Markings / Pylons"
+    "Parking Meter Repair"
    ],
    "blocks": [
     {
@@ -1585,24 +1606,6 @@
        "2026-12-07",
        "2026-12-07",
        0
-      ],
-      [
-       6,
-       "2026-12-03",
-       "2026-12-03",
-       0
-      ],
-      [
-       6,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       6,
-       "2026-12-02",
-       "2026-12-02",
-       0
       ]
      ]
     },
@@ -1768,12 +1771,6 @@
        24,
        "2026-12-04",
        "2026-12-04",
-       0
-      ],
-      [
-       4,
-       "2026-12-02",
-       "2026-12-02",
        0
       ]
      ]
@@ -1964,12 +1961,6 @@
        "2026-12-08",
        "2026-12-15",
        0
-      ],
-      [
-       2,
-       "2026-12-02",
-       null,
-       1
       ]
      ]
     },
@@ -2037,12 +2028,6 @@
        "2026-12-07",
        "2026-12-07",
        0
-      ],
-      [
-       6,
-       "2026-12-02",
-       "2026-12-02",
-       0
       ]
      ]
     },
@@ -2097,12 +2082,6 @@
        6,
        "2026-12-03",
        "2026-12-03",
-       0
-      ],
-      [
-       24,
-       "2026-12-02",
-       "2026-12-02",
        0
       ]
      ]
@@ -2357,12 +2336,6 @@
        11,
        "2026-12-10",
        "2026-12-10",
-       0
-      ],
-      [
-       11,
-       "2026-12-03",
-       "2026-12-03",
        0
       ]
      ]
@@ -2720,12 +2693,6 @@
        "2026-12-03",
        "2026-12-03",
        0
-      ],
-      [
-       6,
-       "2026-12-03",
-       "2026-12-03",
-       0
       ]
      ]
     },
@@ -2807,18 +2774,6 @@
        "2026-12-15",
        null,
        1
-      ],
-      [
-       42,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       17,
-       "2026-12-02",
-       "2026-12-10",
-       0
       ]
      ]
     },
@@ -3214,12 +3169,6 @@
        "2026-12-14",
        "2026-12-14",
        0
-      ],
-      [
-       35,
-       "2026-12-02",
-       "2026-12-07",
-       0
       ]
      ]
     },
@@ -3417,12 +3366,6 @@
        "2026-12-05",
        "2026-12-11",
        0
-      ],
-      [
-       40,
-       "2026-12-02",
-       "2026-12-08",
-       0
       ]
      ]
     },
@@ -3435,12 +3378,6 @@
        34,
        "2026-12-10",
        "2026-12-14",
-       0
-      ],
-      [
-       13,
-       "2026-12-02",
-       "2026-12-02",
        0
       ]
      ]
@@ -3616,147 +3553,6 @@
        "2026-12-03",
        "2026-12-03",
        0
-      ],
-      [
-       2,
-       "2026-12-02",
-       null,
-       1
-      ],
-      [
-       32,
-       "2026-12-02",
-       "2026-12-08",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "200 block of K STREET NE",
-     "lat": 38.903,
-     "lon": -77.003,
-     "r": [
-      [
-       16,
-       "2026-12-03",
-       "2026-12-03",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "Unit block of NEW YORK AVENUE NE",
-     "lat": 38.908,
-     "lon": -77.009,
-     "r": [
-      [
-       27,
-       "2026-12-03",
-       "2026-12-03",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "1ST STREET NE AND G STREET NE",
-     "lat": 38.899,
-     "lon": -77.007,
-     "r": [
-      [
-       18,
-       "2026-12-02",
-       "2026-12-03",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "G STREET NE AND 1ST STREET NE",
-     "lat": 38.899,
-     "lon": -77.007,
-     "r": [
-      [
-       34,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       37,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "G STREET NE AND NORTH CAPITOL STREET",
-     "lat": 38.899,
-     "lon": -77.009,
-     "r": [
-      [
-       37,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "NORTH CAPITOL STREET AND G PLACE NE",
-     "lat": 38.9,
-     "lon": -77.009,
-     "r": [
-      [
-       13,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "700 block of NORTH CAPITOL STREET NE",
-     "lat": 38.9,
-     "lon": -77.009,
-     "r": [
-      [
-       13,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ],
-      [
-       41,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "800 block of NORTH CAPITOL STREET NW",
-     "lat": 38.901,
-     "lon": -77.01,
-     "r": [
-      [
-       17,
-       "2026-12-02",
-       "2026-12-10",
-       0
-      ]
-     ]
-    },
-    {
-     "block": "K STREET NW AND NORTH CAPITOL STREET",
-     "lat": 38.903,
-     "lon": -77.009,
-     "r": [
-      [
-       34,
-       "2026-12-02",
-       "2026-12-02",
-       0
       ]
      ]
     }
@@ -3764,33 +3560,33 @@
   }
  },
  "crime": {
-  "total": 53,
-  "previous_total": 75,
+  "total": 50,
+  "previous_total": 74,
   "by_offense": [
    {
     "offense": "THEFT/OTHER",
-    "count": 28,
-    "previous": 44
+    "count": 27,
+    "previous": 45
    },
    {
     "offense": "THEFT F/AUTO",
     "count": 11,
-    "previous": 20
-   },
-   {
-    "offense": "ASSAULT W/DANGEROUS WEAPON",
-    "count": 4,
-    "previous": 1
-   },
-   {
-    "offense": "ROBBERY",
-    "count": 3,
-    "previous": 3
+    "previous": 18
    },
    {
     "offense": "MOTOR VEHICLE THEFT",
     "count": 3,
-    "previous": 5
+    "previous": 4
+   },
+   {
+    "offense": "ASSAULT W/DANGEROUS WEAPON",
+    "count": 3,
+    "previous": 2
+   },
+   {
+    "offense": "ROBBERY",
+    "count": 2,
+    "previous": 4
    },
    {
     "offense": "SEX ABUSE",
@@ -3800,7 +3596,7 @@
    {
     "offense": "BURGLARY",
     "count": 2,
-    "previous": 2
+    "previous": 1
    }
   ],
   "note": "Preliminary MPD counts by DC Code offense; not FBI NIBRS totals."
@@ -3833,7 +3629,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -3848,7 +3644,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to NoMa through OTR assessment sub-area Eckington B in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the NoMa boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2027-01-01): 28% of the 1,744 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 64% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to NoMa through OTR assessment sub-area Eckington B in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the NoMa boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2027-01-02): 28% of the 1,744 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 64% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -3861,7 +3657,7 @@
    "area_parcels": 1744,
    "area_share_inside": 0.283,
    "boundary_share_in_area": 0.642,
-   "measured": "2027-01-01"
+   "measured": "2027-01-02"
   },
   "primary": "all",
   "all": {
@@ -3885,8 +3681,8 @@
   "last_60d": {
    "median": 660000,
    "count": 3,
-   "median_ppsf": 555,
-   "ppsf_count": 2
+   "median_ppsf": null,
+   "ppsf_count": 0
   },
   "above_assessment_12mo": {
    "n": 16,
@@ -3961,8 +3757,8 @@
     "date": "2026-12-09",
     "price": 659000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1536,
+    "beds": null,
+    "sqft": null,
     "assessed": 834390
    },
    {
@@ -3970,8 +3766,8 @@
     "date": "2026-11-18",
     "price": 735000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1080,
+    "beds": null,
+    "sqft": null,
     "assessed": 751270
    },
    {
@@ -3986,7 +3782,7 @@
   ]
  },
  "streets": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -4006,12 +3802,16 @@
    }
   ],
   "curb": {
-   "active_this_week": 24,
-   "starting_next_7d": 1,
-   "reserved_ft": 1298,
+   "active_this_week": 25,
+   "starting_next_7d": 2,
+   "reserved_ft": 1386,
    "long_running_90d": 3,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2027-01-01: newest permit issued 2026-12-29, newest record update 2026-12-29, so the layer is current to within a day or two.",
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2027-01-02: newest permit issued 2027-01-01, newest record update 2027-01-01, so the layer is current to within a day or two.",
    "by_type": [
+    {
+     "type": "Moving & storage",
+     "count": 1
+    },
     {
      "type": "Construction staging",
      "count": 15
@@ -4037,6 +3837,14 @@
      "end": "2027-02-02",
      "ft": 66,
      "hours": "9:30 am\u20133:30 pm"
+    },
+    {
+     "type": "Moving & storage",
+     "block": "800 block of 1st Street NW",
+     "start": "2027-01-09",
+     "end": "2027-01-09",
+     "ft": 88,
+     "hours": ""
     }
    ]
   },
@@ -4128,7 +3936,7 @@
     "type": "DC Government Information",
     "median_days": 0.0,
     "city_median_days": 0.0,
-    "closed_n": 284
+    "closed_n": 282
    },
    {
     "type": "Illegal Dumping",
@@ -4139,7 +3947,7 @@
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
     "median_days": 0.24,
-    "city_median_days": 0.22,
+    "city_median_days": 0.21,
     "closed_n": 178
    },
    {
@@ -4170,7 +3978,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -4287,9 +4095,9 @@
    }
   },
   "archive": {
-   "week_label": "December 26, 1926 \u2013 January 1, 1927",
-   "week_start": "1926-12-26",
-   "week_end": "1927-01-01",
+   "week_label": "January 2\u20138, 1927",
+   "week_start": "1927-01-02",
+   "week_end": "1927-01-08",
    "paper": "Evening Star",
    "terms": [
     "\"Sibley Hospital\"",
@@ -4299,16 +4107,10 @@
    ],
    "clips": [
     {
-     "date": "1926-12-27",
-     "page": 2,
-     "text": "A passing automobilist carried Vail to Sibley Hospital, but the injured man died shortly after reaching there.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-27/ed-1/?sp=2"
-    },
-    {
-     "date": "1926-12-28",
-     "page": 9,
-     "text": "\u2026 and Mrs. Frederick Havelwood, Buffalo, N. Y. Funeral services will be held tomor row morning at the late residence, conducted by Rev. H. B. Wooding, pastor of Eckington Presbyterian Church.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-28/ed-1/?sp=9"
+     "date": "1927-01-02",
+     "page": 6,
+     "text": "Thompson 'a fttli St. NAV. next t* kkiths* First New Year Washingtonian Arrives at 12:02 A boy born to Mr. and Mrs. John Epner Sawyer of 2211 Naylor road southeast, in Sibley Hospital, two minutes past midnight, yesterday morning, was probably the first person to become a native Wash inglonian in the year 1927.",
+     "url": "https://www.loc.gov/resource/sn83045462/1927-01-02/ed-1/?sp=6"
     }
    ],
    "screened": 0,
@@ -4316,7 +4118,7 @@
   }
  },
  "news": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "archive_days": 180,
   "sources": [
    {
@@ -4785,8 +4587,8 @@
   }
  },
  "events": {
-  "generated_at": "2027-01-01T07:39:07Z",
-  "today": "2027-01-01",
+  "generated_at": "2027-01-02T07:39:13Z",
+  "today": "2027-01-02",
   "days_ahead": 30,
   "sources": [
    {
@@ -4845,7 +4647,7 @@
   ]
  },
  "blocks": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -4878,8 +4680,8 @@
   ],
   "lookup_errors": [],
   "leaf_status": {
-   "6A": "The first pass for leaf collection in Section A in Wards 1-8 is complete.",
-   "5D": "The first pass for leaf collection in Section D in Wards 1\u20138 is underway.",
+   "6A": "The second pass for leaf collection in Section A is underway! Due to heavy rains and strong winds from the recent nor'easter, along with the New Year's holiday, collection in Section A will continue through the week of January 4, 2027.",
+   "5D": "The first pass for leaf collection in Section D in Wards 1\u20138 is complete.",
    "5C": "The first pass for leaf collection in Section C in Wards 1\u20138 is complete."
   },
   "schools": {
@@ -16198,7 +16000,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",

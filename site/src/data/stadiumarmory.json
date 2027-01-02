@@ -1,7 +1,7 @@
 {
  "slug": "stadiumarmory",
  "name": "Stadium-Armory",
- "generated_at": "2027-01-01T07:39:07Z",
+ "generated_at": "2027-01-02T07:39:13Z",
  "boundary": {
   "source": "DC Health Planning Neighborhoods (Open Data DC)",
   "rings": [
@@ -1074,12 +1074,12 @@
   }
  ],
  "requests": {
-  "total": 37,
+  "total": 36,
   "previous_total": 36,
   "by_type": [
    {
     "type": "Parking Enforcement",
-    "count": 14,
+    "count": 13,
     "previous": 15
    },
    {
@@ -1519,16 +1519,6 @@
     "block": "200 block of 19TH STREET SE",
     "lat": 38.886,
     "lon": -76.977
-   },
-   {
-    "type": "Parking Enforcement",
-    "agency": "DPW",
-    "added": "2026-12-02T19:26:12Z",
-    "resolved": "2026-12-02T20:06:05Z",
-    "status": "Closed",
-    "block": "1900 block of C STREET SE",
-    "lat": 38.886,
-    "lon": -76.976
    }
   ],
   "mapped": {
@@ -1857,19 +1847,6 @@
        0
       ]
      ]
-    },
-    {
-     "block": "1900 block of C STREET SE",
-     "lat": 38.886,
-     "lon": -76.976,
-     "r": [
-      [
-       1,
-       "2026-12-02",
-       "2026-12-02",
-       0
-      ]
-     ]
     }
    ]
   }
@@ -1929,7 +1906,7 @@
   "license": "CC BY 4.0"
  },
  "homes": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "Integrated Tax System Public Extract (OTR) via Open Data DC",
@@ -1944,7 +1921,7 @@
     "url": "https://maps2.dcgis.dc.gov/dcgis/rest/services/DCGIS_DATA/Location_WebMercator/MapServer/0"
    }
   ],
-  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2027-01-01): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
+  "area_note": "Sales are tied to Stadium-Armory through OTR assessment sub-areas Old City 1 A and B, the rowhouse blocks just west of the stadium grounds in OTR's Integrated Tax System Public Extract, not through the DC Health planning-area boundary used elsewhere on this site, because the tax extract has no coordinates. The two areas overlap but do not match exactly. Fit with the Stadium-Armory boundary, measured this run by tax square (a square counts as inside if any DC address point on it falls inside the DC Health polygon, so edge squares make these upper bounds; measured 2027-01-02): 7% of the 2,431 house and condo parcels in the OTR area(s) sit on squares inside the boundary, and 100% of house and condo parcels on in-boundary squares belong to the OTR area(s).",
   "sales_note": "Only deeds OTR codes \"Market Sale\" at $75,000 or more are counted (same filter as the prototypes); foreclosures, buyer=seller transfers, speculative, tax-deed, unusual and multi-parcel sales are excluded. \"house\" = row, semi-detached and detached (use codes 011-013); \"condo\" = use codes 016-017. Dates are deed sale dates; deeds reach the extract a few weeks after closing, so the newest weeks undercount. The extract keeps only each parcel's most recent sale, so a home that resold within 24 months counts once, in its later window. \"Assessed\" is OTR's current total assessment (NEWTOTAL), which may postdate the sale. Building area and bedrooms are from CAMA Residential (houses only).",
   "otr_neighborhoods": [
    {
@@ -1961,7 +1938,7 @@
    "area_parcels": 2431,
    "area_share_inside": 0.07,
    "boundary_share_in_area": 1.0,
-   "measured": "2027-01-01"
+   "measured": "2027-01-02"
   },
   "primary": "house",
   "house": {
@@ -1979,8 +1956,8 @@
   "last_60d": {
    "median": 780000,
    "count": 7,
-   "median_ppsf": 652,
-   "ppsf_count": 7
+   "median_ppsf": null,
+   "ppsf_count": 0
   },
   "above_assessment_12mo": {
    "n": 46,
@@ -2064,8 +2041,8 @@
     "date": "2026-12-09",
     "price": 414950,
     "kind": "house",
-    "beds": 2,
-    "sqft": 910,
+    "beds": null,
+    "sqft": null,
     "assessed": 666160
    },
    {
@@ -2073,8 +2050,8 @@
     "date": "2026-12-02",
     "price": 787000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1060,
+    "beds": null,
+    "sqft": null,
     "assessed": 745890
    },
    {
@@ -2082,8 +2059,8 @@
     "date": "2026-11-25",
     "price": 450000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1498,
+    "beds": null,
+    "sqft": null,
     "assessed": 817790
    },
    {
@@ -2091,8 +2068,8 @@
     "date": "2026-11-16",
     "price": 835000,
     "kind": "house",
-    "beds": 2,
-    "sqft": 1280,
+    "beds": null,
+    "sqft": null,
     "assessed": 832030
    },
    {
@@ -2100,8 +2077,8 @@
     "date": "2026-11-12",
     "price": 1520000,
     "kind": "house",
-    "beds": 4,
-    "sqft": 2074,
+    "beds": null,
+    "sqft": null,
     "assessed": 1256990
    },
    {
@@ -2109,8 +2086,8 @@
     "date": "2026-11-06",
     "price": 475000,
     "kind": "house",
-    "beds": 3,
-    "sqft": 1376,
+    "beds": null,
+    "sqft": null,
     "assessed": 732870
    },
    {
@@ -2118,14 +2095,14 @@
     "date": "2026-11-04",
     "price": 780000,
     "kind": "house",
-    "beds": 2,
-    "sqft": 1008,
+    "beds": null,
+    "sqft": null,
     "assessed": 770960
    }
   ]
  },
  "streets": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DDOT TOPS: Occupancy Permits (Open Data DC)",
@@ -2145,15 +2122,15 @@
    }
   ],
   "curb": {
-   "active_this_week": 9,
-   "starting_next_7d": 0,
-   "reserved_ft": 1144,
-   "long_running_90d": 4,
-   "freshness_note": "DDOT TOPS occupancy layer, checked 2027-01-01: newest permit issued 2026-12-29, newest record update 2026-12-29, so the layer is current to within a day or two.",
+   "active_this_week": 10,
+   "starting_next_7d": 1,
+   "reserved_ft": 1364,
+   "long_running_90d": 5,
+   "freshness_note": "DDOT TOPS occupancy layer, checked 2027-01-02: newest permit issued 2027-01-02, newest record update 2027-01-02, so the layer is current to within a day or two.",
    "by_type": [
     {
      "type": "Construction staging",
-     "count": 6
+     "count": 7
     },
     {
      "type": "Lead pipe replacement",
@@ -2164,7 +2141,16 @@
      "count": 1
     }
    ],
-   "upcoming": []
+   "upcoming": [
+    {
+     "type": "Construction staging",
+     "block": "1900 block of Independence Avenue SE",
+     "start": "2027-01-09",
+     "end": "2027-07-07",
+     "ft": 220,
+     "hours": ""
+    }
+   ]
   },
   "trees": {
    "total": 872,
@@ -2270,7 +2256,7 @@
    {
     "type": "Traffic Lights and Pedestrian Walk Signals",
     "median_days": 0.24,
-    "city_median_days": 0.22,
+    "city_median_days": 0.21,
     "closed_n": 22
    },
    {
@@ -2295,7 +2281,7 @@
   "service_note": "Median days from request to closure for requests opened in the last 12 months and already closed, computed from request and resolution timestamps only (exact here; citywide from server-side quantiles). When the window spans two yearly layers the citywide median is merged from each layer's quantiles (accurate to a few percent). Requests still open are excluded, which biases recent months toward faster closes, equally here and citywide."
  },
  "history": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DC Historic Preservation Office, Historic Data on DC Buildings (HistoryQuest), CC BY 4.0",
@@ -2356,9 +2342,9 @@
    }
   },
   "archive": {
-   "week_label": "December 26, 1926 \u2013 January 1, 1927",
-   "week_start": "1926-12-26",
-   "week_end": "1927-01-01",
+   "week_label": "January 2\u20138, 1927",
+   "week_start": "1927-01-02",
+   "week_end": "1927-01-08",
    "paper": "Evening Star",
    "terms": [
     "\"Congressional Cemetery\"",
@@ -2368,40 +2354,34 @@
    ],
    "clips": [
     {
-     "date": "1926-12-26",
-     "page": 5,
-     "text": "December 27. at 2 p.m. In terment Congressional Cemetery.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-26/ed-1/?sp=5"
+     "date": "1927-01-02",
+     "page": 1,
+     "text": "Dr. Knutt Houck, psychia trist at St. Elizabeth\u2019s, who now is a patient at Gallinger Hospital, held for investigation, while the where abouts of his wife are sought.",
+     "url": "https://www.loc.gov/resource/sn83045462/1927-01-02/ed-1/?sp=1"
     },
     {
-     "date": "1926-12-27",
-     "page": 4,
-     "text": "During this time it became necessary to transfer him to Gallinger Hospital for treatment.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-27/ed-1/?sp=4"
-    },
-    {
-     "date": "1926-12-29",
-     "page": 9,
-     "text": "Malinda Rucker, 60, 908 Westminister st William Butler. 60. 2568 Sherman ave. Moses W. D. Norman. 58. 1933 13th st. Benjamin Scott. 37. Gallinger Hospital.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-29/ed-1/?sp=9"
-    },
-    {
-     "date": "1926-12-30",
+     "date": "1927-01-02",
      "page": 7,
-     "text": "An accu rate description of the ornament was obtained from Dr. Houck at Gallinger Hospital by Detective Kuehling this morning in an interview.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-30/ed-1/?sp=7"
+     "text": "Departed this life Wednesday Deccmher 29. 1926. at Gallinger Hospital VARDY, beloved husband of Queen Esther Griffin.",
+     "url": "https://www.loc.gov/resource/sn83045462/1927-01-02/ed-1/?sp=7"
     },
     {
-     "date": "1926-12-31",
+     "date": "1927-01-03",
+     "page": 1,
+     "text": "After being returned to Washington he was confined to Gallinger Hospital and has improved steadily since.",
+     "url": "https://www.loc.gov/resource/sn83045462/1927-01-03/ed-1/?sp=1"
+    },
+    {
+     "date": "1927-01-07",
      "page": 9,
-     "text": "Departed this life Wednesday, December 29. 1926, at Gallinger Hospital, VARDY, beloved husband of Queen Esther Griffin.",
-     "url": "https://www.loc.gov/resource/sn83045462/1926-12-31/ed-1/?sp=9"
+     "text": "Carlton Keys. 43, Gallinger Hospital Kenney Day,, 42. 1430 Rhode Island are.",
+     "url": "https://www.loc.gov/resource/sn83045462/1927-01-07/ed-1/?sp=9"
     },
     {
-     "date": "1927-01-01",
-     "page": 4,
-     "text": "The girls were taken to Gallinger Hospital for treatment.",
-     "url": "https://www.loc.gov/resource/sn83045462/1927-01-01/ed-1/?sp=4"
+     "date": "1927-01-08",
+     "page": 7,
+     "text": "Louise Smith. 36, 313 14th st. James White. 39. Gallinger Hospital.",
+     "url": "https://www.loc.gov/resource/sn83045462/1927-01-08/ed-1/?sp=7"
     }
    ],
    "screened": 0,
@@ -2409,7 +2389,7 @@
   }
  },
  "news": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "archive_days": 180,
   "sources": [
    {
@@ -2948,8 +2928,8 @@
   }
  },
  "events": {
-  "generated_at": "2027-01-01T07:39:07Z",
-  "today": "2027-01-01",
+  "generated_at": "2027-01-02T07:39:13Z",
+  "today": "2027-01-02",
   "days_ahead": 30,
   "sources": [
    {
@@ -3010,7 +2990,7 @@
   "anc_meetings": []
  },
  "blocks": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "DDOT Roadway Blocks (Open Data DC)",
@@ -3044,8 +3024,8 @@
   "lookup_errors": [],
   "leaf_status": {
    "7C": "The first pass for leaf collection in Section C in Wards 1\u20138 is complete.",
-   "6B": "The first pass for leaf collection in Section B in Wards 1-8 is complete.",
-   "5D": "The first pass for leaf collection in Section D in Wards 1\u20138 is underway."
+   "6B": "Collection in Section B has been delayed one week and will now begin Monday, January 11, 2027.Section B residents, please have your leaves at the tree box or curbside by Sunday, January 10.",
+   "5D": "The first pass for leaf collection in Section D in Wards 1\u20138 is complete."
   },
   "schools": {
    "dcps_280.0": {
@@ -14514,7 +14494,7 @@
   ]
  },
  "transit": {
-  "generated_at": "2027-01-01T07:39:07Z",
+  "generated_at": "2027-01-02T07:39:13Z",
   "sources": [
    {
     "name": "Metro stations (Open Data DC)",
